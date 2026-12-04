@@ -1,0 +1,562 @@
+{
+  "_說明": "呢個檔係網站所有內容嘅唯一來源。改文字、天賦、里程、來源：直接改對應位置；加新一節：喺 sections 加一項；加副本：喺 dungeons 加一項。詳見 README.md。",
+  "meta": {
+    "title": "Vintharos Warlock 攻略速查（WoW: Forever）",
+    "summary": "Vintharos Shadowjudge（Orc Warlock，而家 Lv 25 Affliction）喺 WoW: Forever 嘅練級速查：天賦 1–60、打怪 flow、升級要學嘅技能、Legacy 同副本攻略。",
+    "lastUpdated": "2026-12-04",
+    "character": "Vintharos Shadowjudge",
+    "level": 25,
+    "spec": "Affliction",
+    "calloutLead": "而家 Lv 25",
+    "calloutBody": "下一個 talent 係 Improved Drains 2/3 同 3/3（26–27 級）。殺怪用 Succubus、Bane of Agony、Corruption，再用 wand 收尾。Drain Life 暫時只用嚟回血，30 級 Rank 3 先轉做主力。",
+    "footer": "內容整理自 Forever 專用攻略來源（見「來源」），唔用 Classic 資料庫。遊戲資料以遊戲內為準。"
+  },
+  "sections": [
+    {
+      "id": "talents",
+      "heading": "天賦路線 1–60",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "等級",
+            "天賦點",
+            "累計",
+            "狀態"
+          ],
+          "numericColumns": [
+            2
+          ],
+          "statusColumn": 3,
+          "rows": [
+            {
+              "cells": [
+                "10–14",
+                "Improved Corruption 1→5/5",
+                "5",
+                "done"
+              ],
+              "status": "done"
+            },
+            {
+              "cells": [
+                "15–17",
+                "Suppression 1→3/5",
+                "8",
+                "done"
+              ],
+              "status": "done"
+            },
+            {
+              "cells": [
+                "18–22",
+                "Unholy Power 1→5/5",
+                "13",
+                "done"
+              ],
+              "status": "done"
+            },
+            {
+              "cells": [
+                "23–24",
+                "Demonic Energies 1→2/2",
+                "15",
+                "done"
+              ],
+              "status": "done"
+            },
+            {
+              "cells": [
+                "25",
+                "Improved Drains 1/3",
+                "16",
+                "here"
+              ],
+              "status": "here"
+            },
+            {
+              "cells": [
+                "26–27",
+                "Improved Drains 2→3/3",
+                "18",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "28",
+                "Amplify Curse",
+                "19",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "29–30",
+                "Improved Bane of Agony 1→2/2",
+                "21",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "31–32",
+                "Suppression 4→5/5",
+                "23",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "33–35",
+                "Pandemic 1→3/3",
+                "26",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "36",
+                "Improved Life Tap 1/2",
+                "27",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "37",
+                "Siphon Life",
+                "28",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "38–40",
+                "Soul Siphon 1→3/3",
+                "31",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "41",
+                "Improved Life Tap 2/2",
+                "32",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "42–46",
+                "Shadow Mastery 1→5/5",
+                "37",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "47",
+                "Wrack",
+                "38",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "48–52",
+                "Malevolence 1→5/5",
+                "43",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "53–55",
+                "Fel Concentration 1→3/3",
+                "46",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "56–57",
+                "Nightfall 1→2/2",
+                "48",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "58–60",
+                "Improved Shadow Bolt 1→3/5",
+                "51",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "依 Warcraft Tavern Forever 同 Wowhead Forever 嘅 Affliction 練級 build，兩邊次序一致，中途唔使 respec。第一點係 10 級，每級一點，60 級共 51 點（Affliction 41、Demonology 7、Destruction 3）。Improved Corruption 5/5 係 14 級滿，唔係 15 級。Siphon Life 故意留到 37 級先攞，因為第一階要等其他天賦透好先夠力。表入面嘅等級係未計 Legacy 嘅 Talented perk 時嘅最早等級。"
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "lead": "40 級 respec 選項",
+          "text": "提早 Wrack。Wrack 要 Affliction 30 點同 Siphon Life，跟上面條線要到 47 級先有。如果想早 7 級用 Wrack，40 級可以 reset，31 點全放 Affliction。代價係 demon 傷害同被治療會減少，要 41–45 級先攞返 Unholy Power，46–47 級先攞返 Demonic Energies。48 級之後跟返上面嘅表。兩個來源都話最後都係同一個 Lv 60 build。"
+        },
+        {
+          "type": "subheading",
+          "text": "可以換嘅天賦（視乎你點打）"
+        },
+        {
+          "type": "list",
+          "items": [
+            "如果 mob 經常打斷 Drain Life，可以提早攞 Fel Concentration。",
+            "如果常用 Rank 1 Drain Soul 收尾，可以把點數放 Soul Harvest。",
+            "如果好少用 Shadow Bolt，可以把 Nightfall 同 Improved Shadow Bolt 換成 Improved Sayaad 或者 Demonic Embrace。",
+            "如果 wand 傷害高過 Drain Life，可以繼續 wand，轉用 drain 嗰陣先點 Improved Drains。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flow",
+      "heading": "而家嘅打怪 flow（Lv25–29）",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "單隻怪"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "叫 Succubus 先打",
+              "detail": "有 Unholy Power 5/5，pet 傷害多 10%，又會幫你拉住怪。"
+            },
+            {
+              "title": "上 Bane of Agony",
+              "detail": "Instant 又便宜，但要遲啲先痛，所以要最早放。"
+            },
+            {
+              "title": "再上 Corruption",
+              "detail": "有天賦變咗 instant，短戰裏面最穩陣。"
+            },
+            {
+              "title": "用 wand 打到死",
+              "detail": "唔使 mana，25 級最快就係用 wand 做 filler。"
+            },
+            {
+              "title": "要回血先用 Drain Life",
+              "detail": "Rank 2 用嚟殺怪太慢，留嚟回血。"
+            },
+            {
+              "title": "一邊行去下一隻，一邊 Life Tap",
+              "detail": "用多出嚟嘅血換 mana，減少停低喊水。"
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "兩隻怪"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "第一隻上 Bane of Agony 同 Corruption，然後 Fear 佢",
+              "detail": "DoT 會繼續跳，你可以轉去打第二隻。"
+            },
+            {
+              "title": "第二隻交俾 Succubus，一樣上兩隻 DoT，再用 wand 收",
+              "detail": "跟單隻怪同一套流程。"
+            },
+            {
+              "title": "第一隻 Fear 完就再 Fear",
+              "detail": "唔好打緊被 Fear 嗰隻。Shadow Bolt 同 Immolate 嘅第一下可能打破 Fear。"
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "三隻或以上、或者啲怪好痛"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "換 Voidwalker",
+              "detail": "三隻或以上、或者啲怪好痛嗰陣用。"
+            },
+            {
+              "title": "用 Suffering 拉晒 hate",
+              "detail": "讓 Voidwalker 頂住，你照樣上 DoT。"
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "點解咁打"
+        },
+        {
+          "type": "text",
+          "text": "短戰裏面，Bane of Agony 後段最痛嘅 tick 未必打得及；開場加 curse 同 Immolate 會再慢幾個 GCD。Forever 嘅 wand 傷害唔吃 Spell Power，所以 filler 靠把 wand 本身嘅 DPS。而家支 wand 約 20 DPS（Lv 21 item），25 級夠用。"
+        },
+        {
+          "type": "text",
+          "text": "Curse of Recklessness 只用喺會跑嘅怪；Immolate 只用喺血厚或 elite；Shadow Bolt 多數慢過 wand。"
+        },
+        {
+          "type": "subheading",
+          "text": "之後會變"
+        },
+        {
+          "type": "list",
+          "items": [
+            "30 級起：學到 Drain Life Rank 3 之後，用 drain 做 filler，取代 wand。滿血就先 Life Tap；怪快死先轉返 wand。",
+            "37 級起：Siphon Life 用喺會活夠久嘅怪。",
+            "40 級起：Curse of the Elements Rank 3（+8% Magic damage taken）用喺血多嘅怪。",
+            "47 級起（或 40 級 respec 之後）：health 同 mana 都夠、唔使靠 Drain Life 回血時，先用 Wrack。channel 期間 Corruption、Bane of Agony 同 Siphon Life 會跳快一倍。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "milestones",
+      "heading": "升級時要做乜",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "等級",
+            "解鎖 / 去 trainer 學",
+            "其他事"
+          ],
+          "rows": [
+            [
+              "26",
+              "Curse of Tongues、Detect Invisibility",
+              "Life Tap Rank 3、Consume Shadows Rank 2、Seduction 書：Forever rank 表未核實，去 trainer 睇"
+            ],
+            [
+              "28",
+              "Banish、Create Firestone",
+              "Bane of Agony Rank 3：Forever rank 表未核實，去 trainer 睇"
+            ],
+            [
+              "30",
+              "Summon Felhunter、Subjugate Demon、Hellfire",
+              "Felhunter class quest（Seeking Strahad，Orgrimmar）。Drain Life Rank 3：兩個 Forever guide 正文都提到 30 級用嚟做 filler；未見獨立 rank 表，去 trainer 睇"
+            ],
+            [
+              "32",
+              "Shadow Ward",
+              ""
+            ],
+            [
+              "35",
+              "Artisan Professions",
+              ""
+            ],
+            [
+              "36",
+              "Create Spellstone",
+              ""
+            ],
+            [
+              "40",
+              "Apprentice Riding、Summon Felsteed、Dual Talent Specialization、Howl of Terror",
+              "Felsteed 係短 class quest，免費。"
+            ],
+            [
+              "42",
+              "Death Coil",
+              ""
+            ],
+            [
+              "50",
+              "Inferno",
+              ""
+            ],
+            [
+              "60",
+              "Ritual of Doom、Summon Dreadsteed、Bane of Doom",
+              "Dreadsteed 係長 class quest chain。"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "以上解鎖等級來自 Warcraft Tavern Forever 嘅 Warlock Leveling Guide。有標註嘅 skill rank 喺 Forever 來源未見獨立 rank 表，去 trainer 核對。"
+        },
+        {
+          "type": "subheading",
+          "text": "Wand 升級",
+          "id": "wands"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "物品",
+            "來源",
+            "備註"
+          ],
+          "rows": [
+            [
+              "Gravestone Scepter",
+              "BFD 任務 Blackfathom Villainy",
+              "而家最就手嘅升級"
+            ],
+            [
+              "Dancing Flame",
+              "Lv 26，Horde quest reward",
+              "Warcraft Tavern"
+            ],
+            [
+              "White Obsidian Wand",
+              "Lv 39",
+              "Warcraft Tavern"
+            ],
+            [
+              "Peacekeeper Wand",
+              "Lv 43",
+              "Warcraft Tavern"
+            ],
+            [
+              "Wand of Biting Cold",
+              "Lv 51，quest reward",
+              "Warcraft Tavern"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "而家支 wand 約 20 DPS（Lv 21 item），25 級夠用。Forever 嘅 wand 傷害唔吃 Spell Power，升級睇把 wand 本身 DPS。"
+        }
+      ]
+    },
+    {
+      "id": "legacy",
+      "heading": "Legacy 點分配",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "主號優先頂 Well Rested，再 Talented，然後算 Thrill of Adventure。Bountiful Harvest 留到之後 farm gold 先考慮。而家 Well Rested 已放咗 1 點。每個角色最多用 16 點；整個 Legacy 系統共 65 個 challenge。"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Well Rested 5/5",
+              "detail": "練級優先攞完。而家已放咗 1 點。"
+            },
+            {
+              "title": "Talented 5/5",
+              "detail": "天賦可以提早最多 5 級解鎖。上面嘅天賦表係未計呢個 perk 嘅最早等級。"
+            },
+            {
+              "title": "Thrill of Adventure",
+              "detail": "對 Warlock 優先度較低，排第三。"
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "點賺 Legacy 點數"
+        },
+        {
+          "type": "list",
+          "items": [
+            "每個 class 喺 25、45、60 各 1 點（新號 Priest 去到 25 就多 1 點；主號 45 同 60）",
+            "生產 profession（只計 crafting）150、225、300。銀行號嘅 Enchanting 計入內",
+            "副本 band：打完 15–25、26–45、46–60 各 band 全部 final boss，每個 band 1 點",
+            "PvP、探索、raid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dungeons",
+      "heading": "副本攻略",
+      "blocks": [
+        {
+          "type": "links",
+          "source": "dungeons"
+        },
+        {
+          "type": "text",
+          "text": "以後有新嘅副本攻略，會加落呢一節。加法見 README：喺 `dungeons/` 放新 html，再喺 `data.json` 嘅 `dungeons` 加一項。"
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "heading": "來源",
+      "blocks": [
+        {
+          "type": "links",
+          "source": "sources",
+          "numbered": true
+        }
+      ]
+    }
+  ],
+  "dungeons": [
+    {
+      "title": "Shadowfang Keep（SFK）準備＋攻略",
+      "site": "Horde Warlock · Lv 24 · Silverpine Forest",
+      "href": "dungeons/sfk.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Warlock Leveling Guide",
+      "site": "Warcraft Tavern Forever",
+      "href": "https://www.warcrafttavern.com/forever/guides/warlock-leveling/"
+    },
+    {
+      "title": "Affliction Warlock Leveling Guide",
+      "site": "Wowhead Forever",
+      "href": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/dps-leveling-tips",
+      "date": "2026-11-11"
+    },
+    {
+      "title": "Warlock Leveling Guide (1-60)",
+      "site": "Wowhead Forever",
+      "href": "https://www.wowhead.com/forever/guide/classes/warlock/leveling-guide",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "Best Affliction Warlock Talent Tree Builds",
+      "site": "Wowhead Forever",
+      "href": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/talent-builds-pve-dps"
+    },
+    {
+      "title": "Affliction Warlock DPS Guide",
+      "site": "Wowhead Forever",
+      "href": "https://www.wowhead.com/forever/guide/classes/warlock/affliction/overview-pve-dps"
+    },
+    {
+      "title": "Affliction Leveling",
+      "site": "Forever Guides",
+      "href": "https://theforeverguides.com/classes/warlock/affliction-leveling/"
+    }
+  ]
+}
