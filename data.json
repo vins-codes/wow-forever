@@ -2,13 +2,13 @@
   "_說明": "呢個檔係網站所有內容嘅唯一來源。改文字、天賦、里程、來源：直接改對應位置；加新一節：喺 sections 加一項；加副本：喺 dungeons 加一項。詳見 README.md。",
   "meta": {
     "title": "Vintharos Warlock 攻略速查（WoW: Forever）",
-    "summary": "Vintharos Shadowjudge（Orc Warlock，而家 Lv 25 Affliction）喺 WoW: Forever 嘅練級速查：天賦 1–60、打怪 flow、升級要學嘅技能、Legacy 同副本攻略。",
-    "lastUpdated": "2026-12-04",
+    "summary": "Vintharos Shadowjudge（Orc Warlock，而家 Lv 28 Affliction）喺 WoW: Forever 嘅練級速查：天賦 1–60、打怪 flow、升級要學嘅技能、Legacy 同副本攻略。",
+    "lastUpdated": "2026-12-05",
     "character": "Vintharos Shadowjudge",
-    "level": 25,
+    "level": 28,
     "spec": "Affliction",
-    "calloutLead": "而家 Lv 25",
-    "calloutBody": "下一個 talent 係 Improved Drains 2/3 同 3/3（26–27 級）。殺怪用 Succubus、Bane of Agony、Corruption，再用 wand 收尾。Drain Life 暫時只用嚟回血，30 級 Rank 3 先轉做主力。",
+    "calloutLead": "而家 Lv 28",
+    "calloutBody": "下一點係 Improved Bane of Agony 2/2（29 級）。跟住 30–31 級點 Pandemic，32–33 級點 Nightfall（32 級係最早合法等級）。已經跳過 Amplify Curse。60 級最終係 40/7/4。",
     "footer": "內容整理自 Forever 專用攻略來源（見「來源」），唔用 Classic 資料庫。遊戲資料以遊戲內為準。"
   },
   "sections": [
@@ -67,62 +67,62 @@
             },
             {
               "cells": [
-                "25",
-                "Improved Drains 1/3",
-                "16",
+                "25–27",
+                "Improved Drains 1→3/3",
+                "18",
+                "done"
+              ],
+              "status": "done"
+            },
+            {
+              "cells": [
+                "28",
+                "Improved Bane of Agony 1/2",
+                "19",
                 "here"
               ],
               "status": "here"
             },
             {
               "cells": [
-                "26–27",
-                "Improved Drains 2→3/3",
-                "18",
+                "29",
+                "Improved Bane of Agony 2/2",
+                "20",
                 "upcoming"
               ],
               "status": "upcoming"
             },
             {
               "cells": [
-                "28",
-                "Amplify Curse",
-                "19",
+                "30–31",
+                "Pandemic 1→2/3",
+                "22",
                 "upcoming"
               ],
               "status": "upcoming"
             },
             {
               "cells": [
-                "29–30",
-                "Improved Bane of Agony 1→2/2",
-                "21",
+                "32–33",
+                "Nightfall 1→2/2",
+                "24",
                 "upcoming"
               ],
               "status": "upcoming"
             },
             {
               "cells": [
-                "31–32",
+                "34",
+                "Pandemic 3/3",
+                "25",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "35–36",
                 "Suppression 4→5/5",
-                "23",
-                "upcoming"
-              ],
-              "status": "upcoming"
-            },
-            {
-              "cells": [
-                "33–35",
-                "Pandemic 1→3/3",
-                "26",
-                "upcoming"
-              ],
-              "status": "upcoming"
-            },
-            {
-              "cells": [
-                "36",
-                "Improved Life Tap 1/2",
                 "27",
                 "upcoming"
               ],
@@ -148,17 +148,17 @@
             },
             {
               "cells": [
-                "41",
-                "Improved Life Tap 2/2",
-                "32",
+                "41–45",
+                "Shadow Mastery 1→5/5",
+                "36",
                 "upcoming"
               ],
               "status": "upcoming"
             },
             {
               "cells": [
-                "42–46",
-                "Shadow Mastery 1→5/5",
+                "46",
+                "Improved Life Tap 1/2",
                 "37",
                 "upcoming"
               ],
@@ -175,35 +175,35 @@
             },
             {
               "cells": [
-                "48–52",
-                "Malevolence 1→5/5",
-                "43",
-                "upcoming"
-              ],
-              "status": "upcoming"
-            },
-            {
-              "cells": [
-                "53–55",
-                "Fel Concentration 1→3/3",
-                "46",
-                "upcoming"
-              ],
-              "status": "upcoming"
-            },
-            {
-              "cells": [
-                "56–57",
-                "Nightfall 1→2/2",
                 "48",
+                "Improved Life Tap 2/2",
+                "39",
                 "upcoming"
               ],
               "status": "upcoming"
             },
             {
               "cells": [
-                "58–60",
-                "Improved Shadow Bolt 1→3/5",
+                "49–51",
+                "Fel Concentration 1→3/3",
+                "42",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "52–56",
+                "Malevolence 1→5/5",
+                "47",
+                "upcoming"
+              ],
+              "status": "upcoming"
+            },
+            {
+              "cells": [
+                "57–60",
+                "Improved Shadow Bolt 1→4/5",
                 "51",
                 "upcoming"
               ],
@@ -213,13 +213,13 @@
         },
         {
           "type": "text",
-          "text": "依 Warcraft Tavern Forever 同 Wowhead Forever 嘅 Affliction 練級 build，兩邊次序一致，中途唔使 respec。第一點係 10 級，每級一點，60 級共 51 點（Affliction 41、Demonology 7、Destruction 3）。Improved Corruption 5/5 係 14 級滿，唔係 15 級。Siphon Life 故意留到 37 級先攞，因為第一階要等其他天賦透好先夠力。表入面嘅等級係未計 Legacy 嘅 Talented perk 時嘅最早等級。"
+          "text": "呢條係比較咗 5 個 Forever Affliction 練級 build 之後嘅最終計劃。已經跳過 Amplify Curse。Nightfall 最早合法等級係 32（第 4 行要 15 點 Affliction）。Wrack 喺保留 7 點 Demonology、唔 respec 嘅情況下最早係 47 級。60 級共 51 點，最終係 40/7/4（Affliction 40、Demonology 7、Destruction 4）。表入面嘅等級係未計 Legacy 嘅 Talented perk 時嘅最早等級。"
         },
         {
           "type": "callout",
           "tone": "info",
           "lead": "40 級 respec 選項",
-          "text": "提早 Wrack。Wrack 要 Affliction 30 點同 Siphon Life，跟上面條線要到 47 級先有。如果想早 7 級用 Wrack，40 級可以 reset，31 點全放 Affliction。代價係 demon 傷害同被治療會減少，要 41–45 級先攞返 Unholy Power，46–47 級先攞返 Demonic Energies。48 級之後跟返上面嘅表。兩個來源都話最後都係同一個 Lv 60 build。"
+          "text": "可選：40 級 reset，31 點全放 Affliction，就可以喺 40 級拎到 Wrack（早 7 級）。代價係暫時冇 Unholy Power 同 Demonic Energies，demon 傷害同被治療會減少，之後要再攞返呢 7 點。"
         },
         {
           "type": "subheading",
@@ -230,8 +230,8 @@
           "items": [
             "如果 mob 經常打斷 Drain Life，可以提早攞 Fel Concentration。",
             "如果常用 Rank 1 Drain Soul 收尾，可以把點數放 Soul Harvest。",
-            "如果好少用 Shadow Bolt，可以把 Nightfall 同 Improved Shadow Bolt 換成 Improved Sayaad 或者 Demonic Embrace。",
-            "如果 wand 傷害高過 Drain Life，可以繼續 wand，轉用 drain 嗰陣先點 Improved Drains。"
+            "如果好少用 Shadow Bolt，可以把 Improved Shadow Bolt 換成 Improved Sayaad 或者 Demonic Embrace。Nightfall 已經提早喺 32–33 級攞，建議保留。",
+            "如果 wand 傷害仍然高過 Drain Life，可以繼續 wand；Improved Drains 已經點滿。"
           ]
         }
       ]
