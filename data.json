@@ -3,7 +3,7 @@
   "meta": {
     "title": "Vintharos Warlock 攻略速查（WoW: Forever）",
     "summary": "Vintharos Shadowjudge（Orc Warlock，而家 Lv 28 Affliction）喺 WoW: Forever 嘅練級速查：天賦 1–60、打怪 flow、升級要學嘅技能、Legacy 同副本攻略。",
-    "lastUpdated": "2026-12-05",
+    "lastUpdated": "2026-12-07",
     "character": "Vintharos Shadowjudge",
     "level": 28,
     "spec": "Affliction",
@@ -507,6 +507,20 @@
       ]
     },
     {
+      "id": "professions",
+      "heading": "專業技能",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vincent 計劃 **40 級之後**先練 Fishing 同 Cooking。而家得 Fishing 攻略；之後加 Cooking 會一併列喺呢一節。"
+        },
+        {
+          "type": "links",
+          "source": "professions"
+        }
+      ]
+    },
+    {
       "id": "sources",
       "heading": "來源",
       "blocks": [
@@ -567,6 +581,13 @@
       "title": "Affliction Leveling",
       "site": "Forever Guides",
       "href": "https://theforeverguides.com/classes/warlock/affliction-leveling/"
+    }
+  ],
+  "professions": [
+    {
+      "title": "Fishing 練級 1–300",
+      "site": "Horde · 建議 40 級之後先練，可同 Cooking 一齊",
+      "href": "professions/fishing.html"
     }
   ]
 }

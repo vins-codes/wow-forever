@@ -15,6 +15,8 @@ dungeons/
   sfk.html        Shadowfang Keep 攻略（副本頁範本）
   dungeon.js      副本頁共用：checklist 記低剔咗邊項（只記喺瀏覽器）
   img/            副本頁圖片
+professions/
+  fishing.html    Fishing 練級（專業頁；Cooking 之後加喺呢個資料夾）
 .nojekyll         叫 GitHub Pages 唔好用 Jekyll 處理
 ```
 
@@ -48,6 +50,8 @@ dungeons/
    {"title":"Blackfathom Deeps 攻略","site":"Horde · Lv 24","href":"dungeons/bfd.html"}
    ```
    首頁「副本攻略」一節會自動列出。
+
+   **加專業頁**（Fishing、之後嘅 Cooking）：喺 `professions/` 放新 html（樣式、checklist 同副本頁一樣，script 用 `../dungeons/dungeon.js`），再喺 `data.json` 頂層 `professions` 加一項。首頁「專業技能」一節會自動列出。唔好加 First Aid 一節。
 4. 如果 checklist 想記低剔咗邊項，`<ul class="checklist" data-key="獨一無二嘅名">` 並引入 `dungeon.js`（見 sfk.html）。
 
 ## 本機預覽
