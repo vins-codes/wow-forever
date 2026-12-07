@@ -17,6 +17,12 @@ dungeons/
   img/            副本頁圖片
 professions/
   fishing.html    Fishing 練級（專業頁；Cooking 之後加喺呢個資料夾）
+maps/
+  zones.html      各區建議練級等級地圖（pan/zoom viewer + PNG 下載）
+  viewer.js       地圖縮放／拖動（原生 JS）
+  img/            viewer 用嘅背景地圖（AI 放大 4 倍嘅遊戲內大陸地圖）
+  download/       全解像度 PNG（4008×2672，label 同飛行圖示已畫入）
+  fonts/Cinzel.ttf  地圖 label 字型（OFL）
 .nojekyll         叫 GitHub Pages 唔好用 Jekyll 處理
 ```
 

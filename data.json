@@ -1,5 +1,5 @@
 {
-  "_說明": "呢個檔係網站所有內容嘅唯一來源。改文字、天賦、里程、來源：直接改對應位置；加新一節：喺 sections 加一項；加副本：喺 dungeons 加一項。詳見 README.md。",
+  "_說明": "呢個檔係網站所有內容嘅唯一來源。改文字、天賦、里程、來源：直接改對應位置；加新一節：喺 sections 加一項；加副本：喺 dungeons 加一項。詳見 README.md。（地圖頁：maps/zones.html，首頁「地圖」一節由頂層 maps list 自動列出。）",
   "meta": {
     "title": "Vintharos Warlock 攻略速查（WoW: Forever）",
     "summary": "Vintharos Shadowjudge（Orc Warlock，而家 Lv 28 Affliction）喺 WoW: Forever 嘅練級速查：天賦 1–60、打怪 flow、升級要學嘅技能、Legacy 同副本攻略。",
@@ -521,6 +521,20 @@
       ]
     },
     {
+      "id": "maps",
+      "heading": "地圖",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "每個區嘅 Forever 建議練級等級，同 Horde 飛行點位置，疊喺遊戲內大陸地圖上面。可以縮放，亦可以下載全解像度 PNG。"
+        },
+        {
+          "type": "links",
+          "source": "maps"
+        }
+      ]
+    },
+    {
       "id": "sources",
       "heading": "來源",
       "blocks": [
@@ -588,6 +602,13 @@
       "title": "Fishing 練級 1–300",
       "site": "Horde · 建議 40 級之後先練，可同 Cooking 一齊",
       "href": "professions/fishing.html"
+    }
+  ],
+  "maps": [
+    {
+      "title": "各區建議練級等級地圖（Kalimdor／Eastern Kingdoms／Zephras Isle）",
+      "site": "疊喺遊戲內大陸地圖上 · 可縮放 · 有 4008×2672 PNG 下載",
+      "href": "maps/zones.html"
     }
   ]
 }
