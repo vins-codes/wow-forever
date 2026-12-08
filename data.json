@@ -3,7 +3,7 @@
   "meta": {
     "title": "Vintharos Warlock 攻略速查（WoW: Forever）",
     "summary": "Vintharos Shadowjudge（Orc Warlock，而家 Lv 28 Affliction）喺 WoW: Forever 嘅練級速查：天賦 1–60、打怪 flow、升級要學嘅技能、Legacy 同副本攻略。",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-08",
     "character": "Vintharos Shadowjudge",
     "level": 28,
     "spec": "Affliction",
@@ -561,6 +561,11 @@
       "title": "City of Dalaran 準備＋攻略",
       "site": "Horde Warlock · Lv 28–33 · 要 Dalaran Sewer Key · Silverpine 約 68.6, 45.2",
       "href": "dungeons/city-of-dalaran.html"
+    },
+    {
+      "title": "Blackfathom Deeps（BFD）準備＋攻略",
+      "site": "Horde Warlock · Lv 24–32 · Zoram Strand, Ashenvale 約 14.5, 14.6",
+      "href": "dungeons/blackfathom-deeps.html"
     }
   ],
   "sources": [
