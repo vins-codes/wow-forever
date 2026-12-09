@@ -3,7 +3,7 @@
   "meta": {
     "title": "Vintharos Warlock 攻略速查（WoW: Forever）",
     "summary": "Vintharos Shadowjudge（Orc Warlock，而家 Lv 28 Affliction）喺 WoW: Forever 嘅練級速查：天賦 1–60、打怪 flow、升級要學嘅技能、Legacy 同副本攻略。",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-09",
     "character": "Vintharos Shadowjudge",
     "level": 28,
     "spec": "Affliction",
@@ -486,7 +486,7 @@
           "items": [
             "每個 class 喺 25、45、60 各 1 點（新號 Priest 去到 25 就多 1 點；主號 45 同 60）",
             "生產 profession（只計 crafting）150、225、300。銀行號嘅 Enchanting 計入內",
-            "副本 band：打完 15–25、26–45、46–60 各 band 全部 final boss，每個 band 1 點",
+            "副本 band：打完 15–25、26–45、46–60 各 band 全部指定 boss，每個 band 1 點（6＋10＋17 個副本）。順序同入口睇 [Legacy 副本計劃](dungeons/legacy-plan.html)",
             "PvP、探索、raid"
           ]
         }
@@ -547,6 +547,11 @@
     }
   ],
   "dungeons": [
+    {
+      "title": "Legacy 副本計劃（Spelunker 3 個 band，Lv 32→60）",
+      "site": "Horde Warlock · 6＋10＋17 個副本 · 錯過可補 · 順序、入口、key",
+      "href": "dungeons/legacy-plan.html"
+    },
     {
       "title": "Shadowfang Keep（SFK）準備＋攻略",
       "site": "Horde Warlock · Lv 24 · Silverpine Forest",
