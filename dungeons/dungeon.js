@@ -14,3 +14,23 @@
     });
   });
 })();
+
+/* Legacy 計劃：band 進度 (已剔/總數) 同「仲欠 N 個」由 checklist 計出嚟，剔／取消剔即時更新。
+   用法：<span data-band-count="legacy-novice">4/6</span>、<span data-band-remaining="legacy-novice">2</span>（冇 JS 就顯示 HTML 入面嘅後備文字） */
+(function () {
+  function update() {
+    document.querySelectorAll("[data-band-count], [data-band-remaining]").forEach(function (el) {
+      var key = el.dataset.bandCount || el.dataset.bandRemaining;
+      var ul = document.querySelector('ul.checklist[data-key="' + key + '"]');
+      if (!ul) return;
+      var boxes = ul.querySelectorAll("input[type=checkbox]");
+      var done = 0;
+      boxes.forEach(function (cb) { if (cb.checked) done++; });
+      el.textContent = el.hasAttribute("data-band-count") ? done + "/" + boxes.length : String(boxes.length - done);
+    });
+  }
+  update();
+  document.querySelectorAll("ul.checklist[data-key]").forEach(function (ul) {
+    ul.addEventListener("change", update);
+  });
+})();
