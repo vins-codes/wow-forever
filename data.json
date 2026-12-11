@@ -2,13 +2,13 @@
   "_說明": "呢個檔係網站所有內容嘅唯一來源。改文字、天賦、里程、來源：直接改對應位置；加新一節：喺 sections 加一項；加副本：喺 dungeons 加一項。詳見 README.md。（地圖頁：maps/zones.html，首頁「地圖」一節由頂層 maps list 自動列出。）",
   "meta": {
     "title": "Vintharos Warlock 攻略速查（WoW: Forever）",
-    "summary": "Vintharos Shadowjudge（Orc Warlock，而家 Lv 28 Affliction）喺 WoW: Forever 嘅練級速查：天賦 1–60、打怪 flow、升級要學嘅技能、Legacy 同副本攻略。",
+    "summary": "Vintharos Shadowjudge（Orc Warlock，而家 Lv 34 Affliction）喺 WoW: Forever 嘅練級速查：天賦 1–60、打怪 flow、升級要學嘅技能、Legacy 同副本攻略。",
     "lastUpdated": "2026-12-10",
     "character": "Vintharos Shadowjudge",
-    "level": 28,
+    "level": 34,
     "spec": "Affliction",
-    "calloutLead": "而家 Lv 28",
-    "calloutBody": "下一點係 Improved Bane of Agony 2/2（29 級）。跟住 30–31 級點 Pandemic，32–33 級點 Nightfall（32 級係最早合法等級）。已經跳過 Amplify Curse。60 級最終係 40/7/4。",
+    "calloutLead": "而家 Lv 34",
+    "calloutBody": "34 級嗰點係 Pandemic 3/3。跟住 35–36 級點 Suppression 4→5/5，37 級學 Siphon Life。已經跳過 Amplify Curse。60 級最終係 40/7/4。",
     "footer": "內容整理自 Forever 專用攻略來源（見「來源」），唔用 Classic 資料庫。遊戲資料以遊戲內為準。"
   },
   "sections": [
@@ -571,6 +571,11 @@
       "title": "Razorfen Kraul（RFK）準備＋攻略",
       "site": "Horde Warlock · Lv 29–38 · 冇 key · The Barrens 約 42.3, 89.9",
       "href": "dungeons/razorfen-kraul.html"
+    },
+    {
+      "title": "Gnomeregan（諾姆瑞根）準備清單＋路線圖",
+      "site": "Horde Warlock · Lv 29–38 · Goblin Transponder 傳送 · Dun Morogh",
+      "href": "dungeons/gnomeregan.html"
     },
     {
       "title": "Blackfathom Deeps（BFD）準備＋攻略",
