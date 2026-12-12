@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex">
+  <title>Scarlet Monastery（血色修道院）4 個 wing 準備＋攻略 — WoW: Forever</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .gn-floor { margin: 1.2rem 0; }
+    .gn-img img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: var(--radius); }
+    .gn-floor figcaption { color: var(--text); font-size: .95rem; margin-top: 8px; }
+    .gn-flow { padding-left: 1.3rem; }
+    .gn-flow li { margin: .3rem 0; }
+    .src-line { color: var(--muted); font-size: .9rem; }
+    .src-line a { margin-right: .3rem; }
+    h3.sub { color: var(--gold); font-size: 1.05rem; margin: 1.2rem 0 .3rem; }
+    .meta2 { color: var(--muted); }
+    .jump { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: .5rem 0 1rem; }
+    td small { color: var(--muted); }
+  </style>
+</head>
+<body data-dungeon="scarlet-monastery">
+  <header class="site">
+    <div class="crumbs"><a href="../index.html">← 攻略速查</a> / <a href="../index.html#dungeons">副本攻略</a> / <a href="legacy-plan.html">Legacy 副本計劃</a></div>
+    <h1>Scarlet Monastery（血色修道院）準備＋攻略</h1>
+    <p class="meta">Horde Warlock · 4 個獨立 wing（Graveyard → Library → Armory → Cathedral） · 5 人組隊 · Tirisfal Glades 約 85.1, 31.4 · 每小時最多入 5 次副本 · Legacy Experienced：4 個 wing 分開計 · <span class="badge">最後更新 2026-12-12</span></p>
+    <div class="jump"><a href="#prep">準備</a> <a href="#graveyard">Graveyard</a> <a href="#library">Library</a> <a href="#armory">Armory</a> <a href="#cathedral">Cathedral</a> <a href="#wipe">團滅點返入去</a> <a href="#after">打完之後</a> <a href="#gaps">未核實</a></div>
+  </header>
+  <main>
+
+<div class="callout info"><b class="lead">一句話</b>你 Lv 36、組隊：<b>今次先打 Graveyard 同 Library</b>（冇 key），Library 之後你會有 <b>The Scarlet Key</b>；Armory 38 級左右、Cathedral 40 級左右再打。四個 wing 嘅 Legacy 目標：Thalnos（墓地）、Doan（圖書館）、Herod（軍械庫）、Mograine（大教堂）。</div>
+
+<section id="prep"><h2>1. 準備清單</h2>
+<p>剔咗會記喺你呢部機嘅瀏覽器，換機或者清資料就冇。</p>
+<ul class="checklist" data-key="sm-prep">
+<li><label><input type="checkbox"><span>組好 5 人隊（tank、healer、兩三個 DPS）<small>呢個副本 Wowhead 同 Icy Veins 都按 5 人設計。你唔 solo。Armory／Cathedral 要 Scarlet Key；冇 key 嘅話要 Rogue 開鎖或者 Blacksmith 做鑰匙（Icy Veins）。</small></span></label></li>
+<li><label><input type="checkbox"><span>Undercity：Varimathras 接 <b>Into The Scarlet Monastery</b><small><code>/way Undercity 56.6 92.6</code>（Royal Quarter）。要殺 Loksey、Herod、Mograine、Whitemane，之後返呢度交。Lv 34 起。</small></span></label></li>
+<li><label><input type="checkbox"><span>Thunder Bluff：Sage Truthseeker 接 <b>Compendium of the Fallen</b>（要 Orc／Tauren／Troll；你係 Orc 可以）<small><code>/way Thunder Bluff 34.8 47.8</code>。Library 入面撿書，要返 Thunder Bluff 交。獎勵 Omega Orb（Warlock 最佳，WarcraftMaps）。唔想過大陸可以放棄呢條。</small></span></label></li>
+<li><label><input type="checkbox"><span>（可選）Undercity：Faranell 接 <b>Hearts of Zeal</b><small><code>/way Undercity 48.6 69.4</code>。要先做 Razorfen Kraul 嘅 Going, Going, Guano!。你未打 RFK 就跳過。20 個 Heart of Zeal 喺 SM 四個 wing 都有得掉。</small></span></label></li>
+<li><label><input type="checkbox"><span>修好裝備、清袋位<small>留位裝 The Scarlet Key、Heart of Zeal、BoE。</small></span></label></li>
+<li><label><input type="checkbox"><span>Soul Shard、Healthstone、Soulstone<small>Soulstone 入場前落喺 healer 身上。</small></span></label></li>
+<li><label><input type="checkbox"><span>食物、水、減傷用嘅藥水<small>每小時最多入 5 次副本，唔好連續出入太多次（避免被 lockout）。</small></span></label></li>
+<li><label><input type="checkbox"><span>Hearthstone 設喺 Undercity（建議）<small>團滅或者打完直接彈返 Undercity 交任務。</small></span></label></li>
+<li><label><input type="checkbox"><span>讀咗第 3 節「團滅點返入去」</span></label></li>
+</ul>
+<h3 class="sub">點去入口</h3>
+<ol class="steps">
+<li><b>去 Undercity</b><span>由 Orgrimmar 出面搭 zeppelin 去 Tirisfal Glades 嘅 Undercity（Wowhead）。</span></li>
+<li><b>出 Undercity 主門，沿大路向東</b><span>Wowhead Forever 路線：Undercity 出門 → 沿大路向東（或者由 Brill、zeppelin 塔向南）。</span></li>
+<li><b>見到一條向北嘅小徑（唔係大路，唔易見）</b><span>轉去，向東北行去修道院。入口約 <code>/way Tirisfal Glades 85.1 31.4</code>（WarcraftMaps client 資料；其他來源寫 82.6, 32.4／85.3, 32.2／83, 34，差少少，到咗用遊戲地圖對）。</span></li>
+<li><b>爬樓梯入大廳</b><span>大廳最入面有四道門，睇 3. 同下面。每個 wing 係獨立副本。</span></li>
+</ol>
+<div class="callout info"><b class="lead">四個門邊個係邊個</b>企喺大廳入口向住佢哋，<b>由左至右</b>：<b>Graveyard（free portal）→ Cathedral（locked）→ Armory（locked）→ Library（free portal）</b>。Graveyard 最左、Library 最右（Wowhead、Icy Veins、Console PC Gaming 三個來源一致）。</div>
+<p class="src-line">四個 wing 嘅等級範圍各來源唔同：Icy Veins／WarcraftMaps／MetaBot：GY 30–38、Lib 33–41、Arm 36–44、Cath 38–46；Wowhead Forever／Warcraft Forever Wiki：GY 26–36、Lib 29–39、Arm 32–42、Cath 35–45。以遊戲內 Group Finder 為準。</p>
+</section>
+
+<section id="wings"><h2>2. 四個 wing</h2>
+<p class="src-line">地圖用 WarcraftMaps 嘅副本地圖（Forever client 美術），我用 PIL 喺上面畫路線箭咀同 boss 標記。Boss 位置同路線係 WarcraftMaps 按 Classic layout 手畫嘅（來源自己標明 Forever 狀態為「reported」：佢哋睇過 Forever 攻略，冇人話有改 layout，但 Blizzard 未公佈），所以入面如果同圖有出入，以遊戲為準。</p>
+<h3 class="sub">打幾級入邊個（我嘅建議）</h3>
+<div class="table-wrap"><table><thead><tr><th>Wing</th><th>等級</th><th>你幾時打</th><th>Legacy 要殺</th></tr></thead><tbody>
+<tr><td><a href="#graveyard">Graveyard（血色修道院：墓地）</a></td><td>30–38</td><td>而家（Lv 36）</td><td>Bloodmage Thalnos（血法師薩爾諾斯）</td></tr>
+<tr><td><a href="#library">Library（血色修道院：圖書館）</a></td><td>33–41</td><td>而家／接住</td><td>Arcanist Doan（秘法師杜安）</td></tr>
+<tr><td><a href="#armory">Armory（血色修道院：軍械庫）</a></td><td>36–44</td><td>約 38 級</td><td>Herod（赫洛德）</td></tr>
+<tr><td><a href="#cathedral">Cathedral（血色修道院：大教堂）</a></td><td>38–46</td><td>約 40 級</td><td>Scarlet Commander Mograine（血色十字軍指揮官莫格萊尼）</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="graveyard"><h2>2a. Graveyard（血色修道院：墓地）</h2>
+<p class="meta2">Lv 30–38（Icy Veins、WarcraftMaps；Wowhead／Warcraft Forever Wiki 寫 26–36） · 兩個正 boss＋3 隻稀有 · 冇 key · Legacy 要殺 <b>Bloodmage Thalnos（血法師薩爾諾斯）</b></p>
+<figure class="gn-floor"><div class="gn-img"><img loading="lazy" src="img/sm-graveyard.webp" width="1600" height="1067" alt="Scarlet Monastery Graveyard 地圖：由 Graveyard portal 經 Interrogator Vishas 去 Bloodmage Thalnos 嘅路線"></div><figcaption>綠色 E＝Graveyard portal（入口）；<b>1</b>＝Interrogator Vishas；<b>2</b>＝Bloodmage Thalnos；金線＋箭咀＝路線；白圈 R＝3 隻稀有（Azshir／Fallen Champion／Ironspine）六個可能出現點。圖同路線來自 WarcraftMaps，layout 係 Classic 版（見第 5 節）。</figcaption></figure>
+<h3 class="sub">路線（跟圖上箭咀）</h3>
+<ol class="gn-flow"><li><b>入口 → Vishas</b>：入 portal 後沿第一條走廊向北，去到 Chamber of Atonement（細圓室），<b>1 號 Interrogator Vishas（審訊員韋沙斯）</b>喺度。通常同一隻人形怪一齊拉。</li>
+<li><b>Vishas → Forlorn Cloister</b>：由西門出去，入面係露天墳場（綠色草地），沿中間小路一直向西行。呢度有 6 個稀有怪出現點（圖上 R）。</li>
+<li><b>Cloister → Honor's Tomb</b>：路盡頭向西南轉入 Honor's Tomb，<b>2 號 Bloodmage Thalnos（血法師薩爾諾斯）</b>喺最底，殺咗就計 Legacy。</li></ol>
+<h3 class="sub">Boss</h3>
+<div class="table-wrap"><table><thead><tr><th>Boss</th><th>點打（Forever 來源）</th></tr></thead><tbody><tr><td><b>Interrogator Vishas</b><br><small>審訊員韋沙斯</small></td><td>Tank and spank。放 Immolate 同 Shadow Word: Pain（DoT），隊入面有人可以 dispel 就 dispel。Lv 32。（Wowhead Forever、Icy Veins、WarcraftMaps）</td></tr>
+<tr><td><b>Bloodmage Thalnos</b><br><small>血法師薩爾諾斯</small> <span class="badge">Legacy</span></td><td>Lv 34，鬼魂 caster。<b>Flame Spike</b>（地上火柱，約 3 秒施法，起 9 秒持續傷害）：行出範圍；<b>Fire Nova</b>：遠程同 healer 唔好貼住佢；<b>Shadow Bolt</b>：可以打斷。MetaBot：佢免疫 Fear／Charm／Banish 等，所以<b>唔好用 Fear</b>。</td></tr>
+<tr><td><b>3 隻稀有</b>：Azshir the Sleepless、Fallen Champion、Ironspine<br><small>台服譯名未核實</small></td><td>每次最多出一隻，約 5% 機會（Wowhead）；殺落單嘅 Unfettered Spirit 可以催生。Azshir：AoE <b>Terrify</b>（先清周圍怪）、Soul Siphon 可打斷、Call of the Grave 可 decurse；Fallen Champion：Cleave（遠程企後面）；Ironspine：Curse of Weakness（可 decurse）＋ Poison Cloud（唔好企入去）。</td></tr></tbody></table></div>
+<h3 class="sub">Horde 任務</h3>
+<div class="table-wrap"><table><thead><tr><th>任務</th><th>喺邊接／點做</th><th>獎勵</th></tr></thead><tbody>
+<tr><td><b>Vorrel's Revenge</b><br><small>Lv 25 起，Horde</small></td><td>入面開頭一段有個受刑嘅 <b>Vorrel Sengutz</b>（Vishas 附近）俾你接。去 Alterac Mountains <code>/way Alterac Mountains 32.3 32.8</code> 殺精英 <b>Nancy Vishas</b>（山上屋，望住 Lordamere Lake）拎 Vorrel's Wedding Ring，再交俾 Tarren Mill 嘅 <b>Monika Sengutz</b> <code>/way Hillsbrad Foothills 62.7 18.9</code>。Nancy 係精英，要組隊。（Icy Veins、Wowhead、ForG）</td><td>三揀一：<b>Mantle of Woe</b>（布肩 +8 Int、+3 spell damage，Warlock 揀呢件）、Grimsteel Cape、Vorrel's Boots。3,300 XP。</td></tr>
+<tr><td><b>Hearts of Zeal</b><br><small>Lv 30 起</small></td><td>Undercity Apothecarium 嘅 <b>Master Apothecary Faranell</b> <code>/way Undercity 48.6 69.4</code>。<b>要先做 Going, Going, Guano!（Razorfen Kraul 嘅 Kraul Bat 掉 Kraul Guano）</b>。20 個 Heart of Zeal 喺四個 wing 嘅 Scarlet 怪身上都會掉。</td><td>冇裝備，3,300 XP＋ Undercity 聲望。你仲未打 RFK 嘅話可以唔理。</td></tr>
+</tbody></table></div>
+<p class="src-line">Wowhead 嘅 Graveyard 頁列咗 In the Name of the Light，但留言有人指出佢同 Graveyard 無關：啱，佢係 Alliance 任務，同你冇關。</p>
+<h3 class="sub">Warlock 可以留意嘅掉落</h3>
+<ul class="plain">
+<li><b>Bloodmage Thalnos</b>：<b>Orb of the Forgotten Seer</b>（副手，+14 spell power，要 Lv 32）、<b>Bloodmage Mantle</b>（布肩 +9 spell power、+9 Int、+9 HP5，要 Lv 30）。兩件你都着得，最值得追。（WarcraftMaps client 資料；Wowhead／Icy Veins 確認有呢三件）</li>
+<li>Interrogator Vishas：Painwalker Buckler 係 healer 盾，Torturing Poker 係匕首，Warlock 唔需要。</li>
+<li>3 隻稀有：Azshir 掉 Blighted Leggings（布腳）同 Ghostshard Talisman；細節數值我冇核對，睇到先判斷。</li>
+</ul>
+<h3 class="sub">Warlock 小提示</h3>
+<ul class="plain">
+<li>Graveyard 對你 Lv 36 偏低，經驗唔會多，主要係為咗 Legacy 同 Vorrel's Revenge。</li>
+<li>Wowhead 提醒：Graveyard 入面最痛嘅小怪係 <b>Anguished Dead</b>（Veil of Shadow：大幅減治療），同 <b>Haunting Phantasm</b>（會再召一隻 Illusionary Phantasm）；活人 side 嘅 <b>Scarlet Scryer</b> 放 Shadow Bolt，叫 tank 用牆角 LoS 拉。</li>
+<li>Warlock 嘅 Soulstone 入場前落喺 healer 身上（我嘅建議）；Imp／Voidwalker 照平時用，唔好同 tank 搶 aggro。</li>
+</ul>
+</section>
+
+<section id="library"><h2>2b. Library（血色修道院：圖書館）</h2>
+<p class="meta2">Lv 33–41（Icy Veins、WarcraftMaps；Wowhead 寫 29–39） · 兩個 boss · 冇 key · Legacy 要殺 <b>Arcanist Doan（秘法師杜安）</b> · Doan 後面箱出 <b>The Scarlet Key</b>（開 Armory 同 Cathedral）</p>
+<figure class="gn-floor"><div class="gn-img"><img loading="lazy" src="img/sm-library.webp" width="1600" height="1067" alt="Scarlet Monastery Library 地圖：由 Library portal 經 Houndmaster Loksey 去 Arcanist Doan 同 Scarlet Key 箱嘅路線"></div><figcaption>綠色 E＝Library portal；<b>1</b>＝Houndmaster Loksey（要拉，因為 Into The Scarlet Monastery 要殺佢）；<b>2</b>＝Arcanist Doan（後面箱＝The Scarlet Key）。路線同 boss 位置來自 WarcraftMaps（Classic layout）。</figcaption></figure>
+<h3 class="sub">路線（跟圖上箭咀）</h3>
+<ol class="gn-flow"><li><b>入口 → Huntsman's Cloister</b>：入 portal 沿長走廊向南行入 Huntsman's Cloister（中間有個天井）。</li>
+<li><b>Loksey 支線</b>：喺 Cloister 南面細房，<b>1 號 Houndmaster Loksey（馴犬者洛克希）</b>，旁邊 3 隻 hound。殺完行返出嚟。</li>
+<li><b>Gallery of Treasures → Athenaeum</b>：由 Cloister 東門出，經一連串書架大廳向東北、再向東行（路上有任務書，見下面）。</li>
+<li><b>Doan 房</b>：最盡頭圓形房，<b>2 號 Arcanist Doan（秘法師杜安）</b>。殺咗之後打開佢後面個 <b>Doan's Strongbox</b>，拎 The Scarlet Key。</li></ol>
+<h3 class="sub">Boss</h3>
+<div class="table-wrap"><table><thead><tr><th>Boss</th><th>點打（Forever 來源）</th></tr></thead><tbody><tr><td><b>Houndmaster Loksey</b><br><small>馴犬者洛克希</small></td><td>Lv 34，旁邊 <b>3 隻 Scarlet Tracking Hound</b>（精英）。先殺 hound，佢哋死得快但傷害高；hound 係 beast，可以控場。Loksey 低血會 <b>Bloodlust</b>（+30% 攻速），所以 hound 要喺佢低血前殺晒。（Wowhead Forever、Icy Veins、WarcraftMaps）</td></tr>
+<tr><td><b>Arcanist Doan</b><br><small>秘法師杜安</small> <span class="badge">Legacy</span></td><td>Lv 37，caster boss。tank 喺房中間，遠程同 healer 散開企邊。<b>Detonation</b>：佢開始詠唱嗰下全隊（包括 tank）跑去房邊緣，唔好企近；<b>Arcane Explosion</b>：healer 補血；<b>Polymorph</b>、<b>Silence</b> 都係 magic，可以 dispel。有隊伍用前一間大廳嘅柱位 LoS 佢嘅 Detonation（Wowhead）。</td></tr></tbody></table></div>
+<h3 class="sub">Horde 任務</h3>
+<div class="table-wrap"><table><thead><tr><th>任務</th><th>喺邊接／點做</th><th>獎勵</th></tr></thead><tbody>
+<tr><td><b>Compendium of the Fallen</b><br><small>Lv 28 起，Horde（Orc／Tauren／Troll；Undead 接唔到）</small></td><td>Thunder Bluff 嘅 <b>Sage Truthseeker</b> <code>/way Thunder Bluff 34.8 47.8</code>（WarcraftMaps 寫 34.4, 46.9）。入面撿本<b>黑色書 Compendium of the Fallen</b>：喺通去 Doan 嘅最後一個走廊房入口，書架旁。要返 Thunder Bluff 交，係另一個大陸。（Icy Veins、WarcraftMaps、MetaBot）</td><td>三揀一：Vile Protector、Forcestone Buckler、<b>Omega Orb</b>。WarcraftMaps 揀 Omega Orb 做 Warlock 最佳（但數值係 Classic 1.12 資料，入面睇 tooltip）。3,550 XP。</td></tr>
+<tr><td><b>Into The Scarlet Monastery</b><br><small>Lv 34 起，Horde</small></td><td>Undercity Royal Quarter 嘅 <b>Varimathras</b> <code>/way Undercity 56.6 92.6</code>。要殺 <b>Houndmaster Loksey（Library）、Herod（Armory）、Scarlet Commander Mograine 同 High Inquisitor Whitemane（Cathedral）</b>，Graveyard 唔使。返去交俾 Varimathras。</td><td>Sword of Omen、Prophetic Cane（副手）、Dragon's Blood Necklace 三揀一，5,150 XP＋ Undercity 聲望。Icy Veins／Wowhead 都話呢三件未收錄數值，揀之前睇 tooltip（<b>未核實</b>）。</td></tr>
+<tr><td><b>Test of Lore</b>（Parqual Fintallas）</td><td>Undercity <code>/way Undercity 58.0 64.0</code>。係一條長 chain 嘅第 5 步，前面要先做 Test of Faith（起點喺 Thousand Needles）→ Test of Endurance → Test of Strength → Test of Lore 第 1–4 部分。書 <i>Beginnings of the Undead Threat</i> 喺 Loksey 後第一個走廊房左邊枱上。（Icy Veins、WarcraftMaps）</td><td>chain 尾獎勵 Windstorm Hammer／Dancing Flame。路程長，Warlock 唔建議專登做；每步嘅 NPC 位置我冇核對（<b>未核實</b>）。</td></tr>
+<tr><td><b>Hearts of Zeal</b></td><td>同 Graveyard 一樣（Faranell，要先 Going, Going, Guano!）。</td><td>3,300 XP，冇裝備。</td></tr>
+</tbody></table></div>
+<p class="src-line">Mythology of the Titans、Past Due（Alliance）同 Rituals of Power（Mage）同你無關。</p>
+<h3 class="sub">Warlock 可以留意嘅掉落</h3>
+<ul class="plain">
+<li><b>Arcanist Doan</b>（全部要 Lv 34）：<b>Mantle of Doan</b>（布肩 +7 spell power、+6 Int、+8 Spi）、Robe of Doan（布袍 +16 <b>Fire</b> damage，Affliction 唔啱，Destruction 先用到）、Hypnotic Blade（匕首 +8 Int）、Illusionary Rod（法杖 +6 Int、+7 Spi、+10 Sta、+1% crit；WarcraftMaps client 數值，圖鑑冇列 spell power，入面睇）、Library Walkers（布鞋，+13 Healing，偏 healer）。（WarcraftMaps client 資料；Icy Veins 確認有呢啲件）</li>
+<li><b>Houndmaster Loksey</b>：Dog Training Gloves、Loksey's Training Stick（攻擊力）：Warlock 唔需要。</li>
+<li>一般 trash 有 <b>Windweaver Staff</b>（Arcane spellpower 法杖）、<b>Beguiler Robes</b>（布胸，Armory／Cathedral trash，Icy Veins 列表）。</li>
+</ul>
+<h3 class="sub">Warlock 小提示</h3>
+<ul class="plain">
+<li><b>每個人都要 The Scarlet Key？</b>Doan 後面嘅 Doan's Strongbox（WarcraftMaps：Classic 資料，Forever 可能唔同）。我建議全隊每人都開一次箱，各人袋入面都有一條，之後 Armory／Cathedral 唔使靠其中一個人開門，團滅後鬼魂回去都方便。Forever 來源冇講箱係咪每人一份，<b>未核實</b>。</li>
+<li>Library 小怪有 caster 同會逃走嘅怪，Wowhead 話逃走係團滅主因。叫 tank／隊友開減速或者控場去截住佢（我嘅建議）。</li>
+<li>Scarlet Chaplain（自療＋Power Word: Shield）、Scarlet Diviner（Fireball）係優先打斷／優先殺。</li>
+</ul>
+</section>
+
+<section id="armory"><h2>2c. Armory（血色修道院：軍械庫）</h2>
+<p class="meta2">Lv 36–44（Icy Veins、WarcraftMaps；Wowhead 寫 32–42） · 一個 boss · <b>要 The Scarlet Key</b>（或 Rogue 開鎖、Blacksmith 做嘅鑰匙） · Legacy 要殺 <b>Herod（赫洛德）</b></p>
+<figure class="gn-floor"><div class="gn-img"><img loading="lazy" src="img/sm-armory.webp" width="1600" height="1067" alt="Scarlet Monastery Armory 地圖：由 Armory door 經 Training Grounds、Footman's Armory、Crusader's Armory 去 Herod"></div><figcaption>綠色 E＝Armory 門／入口（要 Scarlet Key）；<b>1</b>＝Herod（Hall of Champions）。路線來自 WarcraftMaps（Classic layout）。</figcaption></figure>
+<h3 class="sub">路線（跟圖上箭咀）</h3>
+<ol class="gn-flow"><li><b>門 → Training Grounds</b>：開咗門入去，穿過操練場（有 patrol）。</li>
+<li><b>Footman's Armory → Crusader's Armory</b>：向北逐間軍械庫清，行北面走廊（north gallery）。</li>
+<li><b>Hall of Champions</b>：<b>1 號 Herod（赫洛德）</b>，入面再向北嘅最後大房。WarcraftMaps 話 Herod's Door 都要 Scarlet Key（Classic DB，可能唔同）。</li></ol>
+<h3 class="sub">Boss</h3>
+<div class="table-wrap"><table><thead><tr><th>Boss</th><th>點打（Forever 來源）</th></tr></thead><tbody><tr><td><b>Herod</b><br><small>赫洛德</small> <span class="badge">Legacy</span></td><td>Lv 40。tank 喺房中間，<b>背向隊友</b>（Cleave）；遠程企樓梯／入口，<b>唔好跳落去</b>。佢血量約一半開 <b>Whirlwind</b>（叫 <i>Blades of Light!</i>），期間<b>免疫魔法</b>，近戰同其他人行開，唔好硬頂。死咗之後約 20 隻 <b>Scarlet Trainee</b> 從門湧入，全隊行落去集合、用 AoE 清（Wowhead：非精英，容易 AoE）。有 Rushing Charge。（Wowhead Forever、Icy Veins）</td></tr></tbody></table></div>
+<h3 class="sub">Horde 任務</h3>
+<p>呢個 wing 冇專屬 Horde 任務，但 <b>Into The Scarlet Monastery</b>（Varimathras，見 Library）要殺 Herod，<b>Hearts of Zeal</b> 都可以喺度掉。（Icy Veins Armory quests）</p>
+<h3 class="sub">Warlock 可以留意嘅掉落</h3>
+<ul class="plain">
+<li><b>Herod</b>：Raging Berserker's Helm、Herod's Shoulder、Scarlet Leggings、Ravager 全部係 mail／斧，Warlock 用唔到。<b>Band of Crimson Light</b>（戒指，+18 Healing、+6 spell damage，要 Lv 37）偏 healer，留俾 Priest／Druid。（WarcraftMaps、Icy Veins、Wowhead）</li>
+<li>Trash：<b>Beguiler Robes</b>（布胸）、Windweaver Staff 係少數 caster 件；具體 stat 我冇逐件核對。</li>
+<li>Scarlet Trainee 會掉 <b>Tabard of the Scarlet Crusade</b>（外觀）。</li>
+</ul>
+<h3 class="sub">Warlock 小提示</h3>
+<ul class="plain">
+<li>Armory 好多 patrol，一次過拉 2–3 隻。啲怪低血會逃走（Wowhead），所以俾 tank 開 CC／減速先拉。</li>
+<li><b>Scarlet Conjuror</b>（Fireball ＋火元素）同 <b>Scarlet Evoker</b>（Fireball ＋ Fire Shield）係 caster，優先打斷；Scarlet Guardsman 會 Disarm、Scarlet Defender 會 Shield Bash。</li>
+<li>Herod Whirlwind 期間佢免疫魔法（Wowhead），暫停施法／DoT，等佢停咗先繼續輸出（我嘅建議）。</li>
+</ul>
+</section>
+
+<section id="cathedral"><h2>2d. Cathedral（血色修道院：大教堂）</h2>
+<p class="meta2">Lv 38–46（Icy Veins、WarcraftMaps；Wowhead／Warcraft Forever Wiki 寫 35–45） · 三個 boss · <b>要 The Scarlet Key</b> · Legacy 要殺 <b>Scarlet Commander Mograine（血色十字軍指揮官莫格萊尼）</b></p>
+<figure class="gn-floor"><div class="gn-img"><img loading="lazy" src="img/sm-cathedral.webp" width="1600" height="1067" alt="Scarlet Monastery Cathedral 地圖：由 Cathedral door 經 Chapel Gardens 上 nave，Fairbanks 隱藏房同 Mograine／Whitemane 祭壇"></div><figcaption>綠色 E＝Cathedral 門／入口（要 Scarlet Key）；<b>1</b>＝Fairbanks（可選，隱藏房）；<b>2</b>＝Mograine 同 Whitemane 嘅祭壇房（WarcraftMaps 冇畫 Mograine 位置，呢個點係 Whitemane 出來嘅房，Mograine 喺 Classic 企喺祭壇）。路線來自 WarcraftMaps（Classic layout）。</figcaption></figure>
+<h3 class="sub">路線（跟圖上箭咀）</h3>
+<ol class="gn-flow"><li><b>門 → Chapel Gardens</b>：入口穿過花園（成群小怪貼住，要 LoS 慢慢拉，唔好跑入教堂）。</li>
+<li><b>Nave</b>：沿中間行入教堂。Wowhead：<b>入教堂前先清晒外面</b>，入咗教堂之後所有小怪一定要清晒先拉 boss，否則成間房嘅怪一齊衝過嚟。</li>
+<li><b>1 號 Fairbanks（可選）</b>：喺祭壇右邊細房，隱藏房間，掣開火炬先入到。Legacy 唔使殺。</li>
+<li><b>2 號 Mograine → Whitemane</b>：祭壇。殺 Mograine 後 Whitemane 由後面走出。</li></ol>
+<h3 class="sub">Boss</h3>
+<div class="table-wrap"><table><thead><tr><th>Boss</th><th>點打（Forever 來源）</th></tr></thead><tbody><tr><td><b>High Inquisitor Fairbanks</b><br><small>高等審判官法爾班克斯</small></td><td>隱藏 alcove，撳牆上火炬開（Icy Veins）。Undead Priest：<b>Curse of Blood</b>（增加物理傷害，Mage／Druid 可解）、Power Word: Shield、<b>Heal 要打斷</b>，仲會 Fear／Sleep 隊友。比其他兩個易。（Wowhead、Icy Veins）</td></tr>
+<tr><td><b>Scarlet Commander Mograine</b><br><small>血色十字軍指揮官莫格萊尼</small> <span class="badge">Legacy</span></td><td>Paladin 型：<b>Hammer of Justice</b>（昏 tank）、<b>Divine Shield</b>（免疫，等佢消失先打）、Lay on Hands、Retribution Aura。殺咗之後 Whitemane 加入。</td></tr>
+<tr><td><b>High Inquisitor Whitemane</b><br><small>高等審判官懷特邁恩</small></td><td>Holy Smite。血剩約 30% 時放<b>全隊 Deep Sleep（避唔到）</b>，然後 <b>Scarlet Resurrection</b> 救起 Mograine 兩個都回滿血。Wowhead：<b>tank 接 Mograine、集火 Whitemane</b>（佢較脆），再殺 Mograine。Whitemane 先死而 Mograine 未復活嘅話，Mograine 屍體會掉唔到嘢（Wowhead）；Legacy 計 Mograine，我建議兩個都殺晒，確保計到（<b>未核實</b> 邊個時間點計入）。</td></tr></tbody></table></div>
+<h3 class="sub">Horde 任務</h3>
+<p>冇專屬 Horde 任務。<b>Into The Scarlet Monastery</b> 要殺 Mograine 同 Whitemane，<b>Hearts of Zeal</b> 都可以喺度掉。（Icy Veins Cathedral quests）</p>
+<h3 class="sub">Warlock 可以留意嘅掉落</h3>
+<ul class="plain">
+<li><b>Whitemane</b>（Lv 39）：<b>Whitemane's Chapeau</b>（布帽 +7 spell damage、+20 Healing、+10 Int、+12 Spi、+9 Sta）、<b>Triune Amulet</b>（頸鏈 +8 spell power、+7 Spi、+7 Sta）。Hand of Righteousness 係 healer 錘。你 Lv 36，要 Lv 39 先着得。</li>
+<li><b>Fairbanks</b>（Lv 37）：Inquisitor's Shawl（布肩 +13 Int、+22 Healing、+7 spell damage；偏 healer，但 Warlock 都可以考慮）。</li>
+<li><b>Mograine</b>：Gauntlets of Divinity、Scarlet Leggings（mail）、Aegis、Mograine's Might 全部 Warlock 用唔到。（以上：WarcraftMaps client 資料、Icy Veins）</li>
+</ul>
+<h3 class="sub">Warlock 小提示</h3>
+<ul class="plain">
+<li>Whitemane 放 Deep Sleep 之後會醒，留定 cooldown；Soulstone 放喺 healer 身上。</li>
+<li>Mograine 有 Divine Shield 時唔好放 DoT 浪費 mana；Fairbanks 會 Fear 你，隊入面有 Priest 嘅話叫佢 Fear Ward（Forever 來源冇寫，一般 WoW 做法）。</li>
+<li>Level 38–46 嘅 Cathedral 對 Lv 36 偏高，打 Cathedral 建議等到 38–40 先打（我嘅建議，同 Legacy 計劃一致）。</li>
+</ul>
+</section>
+
+<section id="wipe"><h2>3. 團滅點返入去（wipe recovery）</h2>
+<div class="callout info"><b class="lead">一句話</b>全隊死晒：<b>Release Spirit</b>（唔好解散隊）→ 鬼魂喺 Tirisfal Glades 嘅 Spirit Healer 出現 → 沿小徑向東北跑上修道院 <code>85.1, 31.4</code> → 上樓梯入大廳 → <b>行入你死嗰個 wing 嘅 portal</b> → 即時復活，<b>唔使搵條屍</b>。</div>
+<div class="callout warning"><b class="lead">鬼魂安全</b>修道院外面有 Scarlet Crusade 啲怪。鬼魂狀態一般唔會被怪打（一般 WoW 規則，Forever 來源冇逐點寫）。但如果半路俾人 resurrect 咗，你就變活人喺修道院門口，Scarlet 怪會殺你：<b>跑到 portal 之前唔好撳 Accept</b>。</div>
+<h3 class="sub">路線圖</h3>
+<div class="gn-legend" style="display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.9rem;color:var(--muted);margin:.4rem 0 .8rem">
+  <span><b style="color:#e0503f">S</b>＝Spirit Healer（79.0, 41.0）</span>
+  <span><b style="color:#6fbf73">E</b>＝Monastery entrance（85.1, 31.4）</span>
+  <span><b style="color:#f0b323">金線＋箭咀</b>＝由 Spirit Healer 跑去入口</span>
+</div>
+<figure class="gn-floor"><div class="gn-img"><img loading="lazy" src="img/sm-wipe-route.webp" width="1176" height="1050" alt="Tirisfal Glades 地圖東北角：由 Spirit Healer 79.0, 41.0 沿小徑向東北跑去 Scarlet Monastery 入口 85.1, 31.4 嘅路線"></div><figcaption>Tirisfal Glades 遊戲內世界地圖（WarcraftMaps，Forever client 美術），東北角放大 3 倍，邊緣數字係地圖座標百分比。座標標記按遊戲座標放；金線係我跟地圖上嘅虛線小徑畫嘅大概走法，唔係精確 pathing，距離好短，跟小徑向東北就到。</figcaption></figure>
+<h3 class="sub">邊個 Spirit Healer 最近？</h3>
+<p>Tirisfal Glades 一共有 3 個 Spirit Healer（Forever Codex）：Deathknell 30.8, 64.9、Brill 56.2, 49.4，同一個無名嘅 <b>79.0, 41.0</b>。79.0, 41.0 就喺修道院西南面，離入口最近，通常你會出現喺呢度（遊戲點揀 graveyard，Forever 來源冇寫，我唔肯定）。<b>其他兩個好遠，如果你出現喺 Brill，跟 <code>/way</code> 一路向東北跑</b>。</p>
+<ol class="steps">
+<li><b>Release Spirit，唔好解散隊</b><span>全隊一齊 release，各自跑返去，入面再集合。</span></li>
+<li><b>打 <code>/way</code>，跟箭咀</b><span>設入口做目標。</span></li>
+<li><b>由 Spirit Healer 向東北，跟虛線小徑</b><span>Wowhead：去修道院嘅係一條唔係大路嘅小徑，向北再向東北行。圖上畫咗最短走法：向東 → 向北 → 向東北到門口。</span></li>
+<li><b>爬樓梯入大廳</b><span>大廳入面向前望：<b>左→右 = Graveyard、Cathedral、Armory、Library</b>。</span></li>
+<li><b>行入你個 wing 嘅 portal</b><span>復活喺 wing 起點，條屍唔使搵（Wowhead：「You collect your body when you enter the instance」）。然後返去 boss 房，記得睇下小怪有冇 respawn（Wowhead：太慢清嘅話 SM 會 respawn）。</span></li>
+</ol>
+<pre><code>/way Tirisfal Glades 79.0 41.0   -- Spirit Healer（最近修道院嗰個）
+/way Tirisfal Glades 85.1 31.4   -- Scarlet Monastery 入口（大廳）
+/way Tirisfal Glades 56.2 49.4   -- Spirit Healer: Brill（遠，出現呢度就向東北跑）
+/way Tirisfal Glades 30.8 64.9   -- Spirit Healer: Deathknell（最遠）</code></pre>
+<h3 class="sub">Armory／Cathedral 要 key，團滅後點入</h3>
+<ul class="plain">
+<li>The Scarlet Key 放喺袋入面，死咗都喺袋。我估鬼魂用佢開門應該一樣得，但 Forever 來源冇講過鬼魂開鎖門，<b>未核實</b>。</li>
+<li>如果你哋靠 Rogue 開鎖：全隊死晒嘅話 Rogue 都係鬼魂，開唔到門。所以<b>最好每個人都有條 key</b>（見 Library 提示），或者留一個人唔死。</li>
+<li>入面都有 Chapel Door（Cathedral）同 Herod's Door（Armory）要 Scarlet Key（WarcraftMaps，Classic DB）。</li>
+</ul>
+<h3 class="sub">開波前同隊友講好</h3>
+<ul class="plain">
+<li><b>邊個帶路</b>：揀一個識路嘅人，其他人跟，或者全部開住 <code>/way</code>。</li>
+<li><b>唔好解散隊</b>：每人各自跑返 portal，入面集合。</li>
+<li><b>未死晒</b>：有人活住就叫佢 resurrect（Priest／Shaman 好早有，Paladin 要做任務，Druid 淨係戰鬥中 rez）。Warlock 事前喺 healer 身上放 <b>Soulstone</b>，死咗原地復活，唔使跑。</li>
+</ul>
+<p class="src-line">來源：<a href="https://www.wowhead.com/forever/guide/scarlet-monastery-library-dungeon-overview-location-rewards" target="_blank" rel="noopener noreferrer">Wowhead Forever：SM Library Death and Wipe Recovery</a> · <a href="https://www.wowhead.com/forever/guide/scarlet-monastery-graveyard-dungeon-overview-location-rewards" target="_blank" rel="noopener noreferrer">Wowhead Forever：SM Graveyard（路線 Horde Directions）</a> · <a href="https://forever-codex.com/map/tirisfal-glades/" target="_blank" rel="noopener noreferrer">Forever Codex：Tirisfal Glades Spirit Healer 座標</a> · <a href="https://consolepcgaming.com/wow-forever-scarlet-monastery-entrance-guide/" target="_blank" rel="noopener noreferrer">Console PC Gaming：四個門次序</a> · <a href="https://www.icy-veins.com/wow-forever/scarlet-monastery-armory-guide" target="_blank" rel="noopener noreferrer">Icy Veins Forever：Armory／Cathedral 門</a> · <a href="https://warcraftmaps.com/dungeons/scarlet-monastery" target="_blank" rel="noopener noreferrer">WarcraftMaps：入口 85.1, 31.4、key 門</a>。<b>注意：</b>Forever Codex 話 Spirit Healer 座標係 Classic 1.12 資料（cMaNGOS），可能同 Forever 有出入；Wowhead 只話「Spirit Healer 標喺地圖上」，我睇唔到佢個 pin 座標。你會出現喺邊個 Spirit Healer 係遊戲決定，Forever 來源冇寫。</p>
+</section>
+
+<section id="after"><h2>4. 打完之後提醒</h2>
+<ul class="checklist" data-key="sm-after">
+<li><label><input type="checkbox"><span>Graveyard：Vorrel's Revenge 交俾 Tarren Mill 嘅 Monika Sengutz<small><code>/way Hillsbrad Foothills 62.7 18.9</code>。Warlock 揀 Mantle of Woe。</small></span></label></li>
+<li><label><input type="checkbox"><span>Library：拎咗 The Scarlet Key（Doan's Strongbox）<small>全隊最好每人一條，睇第 2b 節提示。</small></span></label></li>
+<li><label><input type="checkbox"><span>Cathedral 完成後：返 Undercity 交 <b>Into The Scarlet Monastery</b> 俾 Varimathras<small><code>/way Undercity 56.6 92.6</code>。Sword of Omen／Prophetic Cane／Dragon's Blood Necklace 三揀一，睇 tooltip 先揀。</small></span></label></li>
+<li><label><input type="checkbox"><span>Library：Compendium of the Fallen 返 Thunder Bluff 交<small>揀 Omega Orb（睇 tooltip 同 Orb of the Forgotten Seer 比較）。</small></span></label></li>
+<li><label><input type="checkbox"><span>Hearts of Zeal（如有做）返 Undercity 交 Faranell</span></label></li>
+<li><label><input type="checkbox"><span>裝備：自己用唔到嘅 BoE／綠裝賣或者放 AH；Mail 同 Leather 件寄俾朋友／alt<small>Vinpeace 係 Druid，可以用 leather。</small></span></label></li>
+<li><label><input type="checkbox"><span>Legacy 挑戰：四個 wing 各自喺 <a href="legacy-plan.html">Legacy 副本計劃</a> 剔<small>Graveyard（Thalnos）、Library（Doan）、Armory（Herod）、Cathedral（Mograine）要分別剔。Experienced 而家 1/10。</small></span></label></li>
+</ul></section>
+
+<section id="gaps"><h2>5. 資料缺口／未核實</h2>
+<ul class="plain">
+<li>地圖 layout、boss 位置同路線：WarcraftMaps 話按 Classic 手畫，Forever 狀態係「reported」（冇人話有改，但 Blizzard 冇公佈）。Mograine 冇專屬 pin，我用 Whitemane 出嚟嘅祭壇房做標記。</li>
+<li>Spirit Healer 79.0, 41.0：Forever Codex 標明係 Classic 資料，Forever 可能唔同。Wowhead 話有標喺地圖，但我讀唔到 pin 座標。入口座標各來源差少少（85.1, 31.4／82.6, 32.4／85.3, 32.2／83, 34）。</li>
+<li>Wing 等級範圍兩套來源（Wowhead／Warcraft Forever Wiki 較低，Icy Veins／WarcraftMaps／MetaBot 較高）；唔確定邊套係最終版。</li>
+<li>鬼魂用 key 開 Armory／Cathedral 嘅門，同 Doan's Strongbox 係咪每人一份：Forever 來源冇寫。</li>
+<li>Into The Scarlet Monastery 嘅獎勵數值（Icy Veins 話未收錄）、Omega Orb／Compendium 獎勵數值係 Classic 1.12 資料。</li>
+<li>Test of Lore 前面 chain（Test of Faith／Endurance／Strength…）嘅 NPC 同位置我冇逐步核對。</li>
+<li>zhTW 名：4 個 wing 名、Thalnos、Doan、Herod、Mograine、Vishas、Loksey、Fairbanks、Whitemane 都係 Forever client 資料（wago.tools：DungeonEncounter／CriteriaTree，locale zhTW，build 1.60.1.71346）。Azshir the Sleepless、Fallen Champion、Ironspine 嘅台服譯名我搵唔到，標咗「未核實」。</li>
+<li>Warlock 小提示入面「我嘅建議」嗰啲係我按一般 WoW 經驗寫，唔係 Forever 來源。</li>
+</ul></section>
+
+<p class="src-line">來源（只用 Forever 專用來源）：<a href="https://www.wowhead.com/forever/guide/scarlet-monastery-graveyard-dungeon-overview-location-rewards" target="_blank" rel="noopener noreferrer">Wowhead Forever：Graveyard</a> · <a href="https://www.wowhead.com/forever/guide/scarlet-monastery-library-dungeon-overview-location-rewards" target="_blank" rel="noopener noreferrer">Library</a> · <a href="https://www.wowhead.com/forever/guide/scarlet-monastery-armory-dungeon-overview-location-rewards" target="_blank" rel="noopener noreferrer">Armory</a> · <a href="https://www.wowhead.com/forever/guide/scarlet-monastery-cathedral-dungeon-overview-location-rewards" target="_blank" rel="noopener noreferrer">Cathedral</a> · <a href="https://www.icy-veins.com/wow-forever/scarlet-monastery-graveyard-guide" target="_blank" rel="noopener noreferrer">Icy Veins Forever：Graveyard</a> · <a href="https://www.icy-veins.com/wow-forever/scarlet-monastery-library-guide" target="_blank" rel="noopener noreferrer">Library</a> · <a href="https://www.icy-veins.com/wow-forever/scarlet-monastery-armory-guide" target="_blank" rel="noopener noreferrer">Armory</a> · <a href="https://www.icy-veins.com/wow-forever/scarlet-monastery-cathedral-guide" target="_blank" rel="noopener noreferrer">Cathedral</a> · <a href="https://www.icy-veins.com/wow-forever/scarlet-monastery-library-quests" target="_blank" rel="noopener noreferrer">Library quests</a> · <a href="https://warcraftmaps.com/dungeons/scarlet-monastery" target="_blank" rel="noopener noreferrer">WarcraftMaps：SM（地圖、loot）</a> · <a href="https://warcraftmaps.com/guides/scarlet-monastery-guide" target="_blank" rel="noopener noreferrer">WarcraftMaps guide</a> · <a href="https://warcraftmaps.com/quest/1049/compendium-of-the-fallen" target="_blank" rel="noopener noreferrer">WarcraftMaps：Compendium</a> · <a href="https://www.warcraftforever.wiki/wiki/Scarlet_Monastery" target="_blank" rel="noopener noreferrer">Warcraft Forever Wiki</a> · <a href="https://forg.gg/en/forever/dungeons/sm-graveyard" target="_blank" rel="noopener noreferrer">ForG：Graveyard quests</a> · <a href="https://metabot.gg/zh_TW/wow-forever/dungeons/scarlet-monastery" target="_blank" rel="noopener noreferrer">MetaBot</a> · <a href="https://forever-codex.com/map/tirisfal-glades/" target="_blank" rel="noopener noreferrer">Forever Codex：Tirisfal</a> · <a href="https://consolepcgaming.com/wow-forever-scarlet-monastery-entrance-guide/" target="_blank" rel="noopener noreferrer">Console PC Gaming</a> · <a href="https://wago.tools/db2/DungeonEncounter?build=1.60.1.71346&amp;locale=zhTW" target="_blank" rel="noopener noreferrer">wago.tools（zhTW 名）</a>。地圖版權屬 Blizzard Entertainment（來自 warcraftmaps.com）。</p>
+  </main>
+  <footer class="site">
+    資料整理於 2026-12-12，只用 Forever 專用來源。遊戲資料以遊戲內為準。
+  </footer>
+  <a class="top" href="#" aria-label="回到頂部">↑ 頂部</a>
+  <script src="dungeon.js"></script>
+</body>
+</html>

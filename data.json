@@ -3,7 +3,7 @@
   "meta": {
     "title": "Vintharos Warlock 攻略速查（WoW: Forever）",
     "summary": "Vintharos Shadowjudge（Orc Warlock，而家 Lv 34 Affliction）喺 WoW: Forever 嘅練級速查：天賦 1–60、打怪 flow、升級要學嘅技能、Legacy 同副本攻略。",
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-12",
     "character": "Vintharos Shadowjudge",
     "level": 34,
     "spec": "Affliction",
@@ -587,6 +587,12 @@
       "site": "Horde Warlock · Lv 24–32 · Zoram Strand, Ashenvale 約 14.5, 14.6",
       "href": "dungeons/blackfathom-deeps.html",
       "wipe": "generic"
+    },
+    {
+      "title": "Scarlet Monastery（血色修道院）4 個 wing 準備＋攻略",
+      "site": "Horde Warlock · Lv 30–46 · Graveyard → Library → Armory → Cathedral · Tirisfal Glades 約 85.1, 31.4",
+      "href": "dungeons/scarlet-monastery.html",
+      "wipe": "full"
     }
   ],
   "sources": [
