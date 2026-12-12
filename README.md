@@ -13,7 +13,7 @@ style.css         首頁同副本頁共用樣式；改顏色改頂部 :root 變�
 data.json         首頁所有內容（平時淨係改呢個）
 dungeons/
   sfk.html        Shadowfang Keep 攻略（副本頁範本）
-  dungeon.js      副本頁共用：checklist 記低剔咗邊項（只記喺瀏覽器）
+  dungeon.js      副本頁共用：checklist 記低剔咗邊項（只記喺瀏覽器）；Legacy band 進度；自動插入通用「團滅點返入去」
   img/            副本頁圖片
 professions/
   fishing.html    Fishing 練級（專業頁；Cooking 之後加喺呢個資料夾）
@@ -58,7 +58,11 @@ maps/
    首頁「副本攻略」一節會自動列出。
 
    **加專業頁**（Fishing、之後嘅 Cooking）：喺 `professions/` 放新 html（樣式、checklist 同副本頁一樣，script 用 `../dungeons/dungeon.js`），再喺 `data.json` 頂層 `professions` 加一項。首頁「專業技能」一節會自動列出。唔好加 First Aid 一節。
-4. 如果 checklist 想記低剔咗邊項，`<ul class="checklist" data-key="獨一無二嘅名">` 並引入 `dungeon.js`（見 sfk.html）。
+4. **團滅點返入去（wipe recovery）係每個副本頁嘅標準部分**：
+   - 副本頁 `<body>` 加 `data-dungeon="名"`。冇專屬版嘅話，`dungeons/dungeon.js` 會自動插入通用版（Release Spirit → 跑返入口 → 入副本自動復活）。
+   - 專屬版：喺頁面加 `<section id="wipe">`（有 `id="wipe"` 就唔會再插通用版），照 `dungeons/gnomeregan.html` 第 3 節寫：Spirit Healer 座標（Forever 來源）、去副本入口同 portal 嘅 `/way`、一張真嘅區域地圖加路線標記、Horde 提醒、組隊提醒。地圖用 Forever Codex／WarcraftMaps 嘅區域圖，用 PIL 按座標百分比畫標記同箭咀。
+   - 喺 `data.json` 對應嘅 `dungeons` 項加 `"wipe": "full"`（專屬版）或 `"generic"`（淨係通用版）。
+5. 如果 checklist 想記低剔咗邊項，`<ul class="checklist" data-key="獨一無二嘅名">` 並引入 `dungeon.js`（見 sfk.html）。
 
 ## 本機預覽
 

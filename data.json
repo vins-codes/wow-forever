@@ -555,32 +555,38 @@
     {
       "title": "Shadowfang Keep（SFK）準備＋攻略",
       "site": "Horde Warlock · Lv 24 · Silverpine Forest",
-      "href": "dungeons/sfk.html"
+      "href": "dungeons/sfk.html",
+      "wipe": "generic"
     },
     {
       "title": "Excavation Site: Wetlands 準備＋攻略",
       "site": "Horde Warlock · Lv 26–31 · Wetlands 約 47.8, 56.3",
-      "href": "dungeons/excavation-site.html"
+      "href": "dungeons/excavation-site.html",
+      "wipe": "generic"
     },
     {
       "title": "City of Dalaran 準備＋攻略",
       "site": "Horde Warlock · Lv 28–33 · 要 Dalaran Sewer Key · Silverpine 約 68.6, 45.2",
-      "href": "dungeons/city-of-dalaran.html"
+      "href": "dungeons/city-of-dalaran.html",
+      "wipe": "generic"
     },
     {
       "title": "Razorfen Kraul（RFK）準備＋攻略",
       "site": "Horde Warlock · Lv 29–38 · 冇 key · The Barrens 約 42.3, 89.9",
-      "href": "dungeons/razorfen-kraul.html"
+      "href": "dungeons/razorfen-kraul.html",
+      "wipe": "generic"
     },
     {
       "title": "Gnomeregan（諾姆瑞根）準備清單＋路線圖",
       "site": "Horde Warlock · Lv 29–38 · Goblin Transponder 傳送 · Dun Morogh",
-      "href": "dungeons/gnomeregan.html"
+      "href": "dungeons/gnomeregan.html",
+      "wipe": "full"
     },
     {
       "title": "Blackfathom Deeps（BFD）準備＋攻略",
       "site": "Horde Warlock · Lv 24–32 · Zoram Strand, Ashenvale 約 14.5, 14.6",
-      "href": "dungeons/blackfathom-deeps.html"
+      "href": "dungeons/blackfathom-deeps.html",
+      "wipe": "generic"
     }
   ],
   "sources": [
@@ -630,5 +636,6 @@
       "site": "疊喺遊戲內大陸地圖上 · 可縮放 · 有 4008×2672 PNG 下載",
       "href": "maps/zones.html"
     }
-  ]
+  ],
+  "_wipe說明": "dungeons 每項嘅 wipe：full＝頁面有專屬團滅點返入去（Spirit Healer 座標＋真地圖路線）；generic＝只有 dungeon.js 自動插入嘅通用版，之後要補專屬版。legacy-plan 唔係副本頁，唔需要。"
 }
