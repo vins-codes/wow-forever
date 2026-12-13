@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex">
+  <title>The Drowned City（沉沒之城）準備＋攻略 — WoW: Forever</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .gn-floor { margin: 1.2rem 0; }
+    .gn-img img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: var(--radius); }
+    .gn-floor figcaption { color: var(--text); font-size: .95rem; margin-top: 8px; }
+    .gn-flow { padding-left: 1.3rem; }
+    .gn-flow li { margin: .3rem 0; }
+    .src-line { color: var(--muted); font-size: .9rem; }
+    .src-line a { margin-right: .3rem; }
+    h3.sub { color: var(--gold); font-size: 1.05rem; margin: 1.2rem 0 .3rem; }
+    .meta2 { color: var(--muted); }
+    .jump { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: .5rem 0 1rem; }
+    td small { color: var(--muted); }
+  </style>
+</head>
+<body data-dungeon="drowned-city">
+  <header class="site">
+    <div class="crumbs"><a href="../index.html">← 攻略速查</a> / <a href="../index.html#dungeons">副本攻略</a> / <a href="legacy-plan.html">Legacy 副本計劃</a></div>
+    <h1>The Drowned City（沉沒之城）準備＋攻略</h1>
+    <p class="meta">Horde Warlock · Lv 35–40（Blizzard；Wowhead 建議 35–42） · 5 人組隊 · 入口喺水下：Stranglethorn Vale 約 21.4, 27.9 · Legacy Experienced：殺 Min'loth the Serpent（聖蛇米洛斯） · <span class="badge">最後更新 2026-12-13</span></p>
+    <div class="jump"><a href="#prep">準備</a> <a href="#quests">任務</a> <a href="#map">地圖路線</a> <a href="#bosses">Boss</a> <a href="#wipe">團滅點返入去</a> <a href="#after">打完之後</a> <a href="#gaps">未核實</a></div>
+  </header>
+  <main>
+
+<div class="callout info"><b class="lead">一句話</b>你 Lv 37、組隊：入口喺水下，全隊要有水下呼吸（Warlock 你有 <b>Unending Breath</b>，入場前落晒全隊）。Legacy 只計最後 boss <b>Min'loth the Serpent（聖蛇米洛斯）</b>，但去到佢要先殺 Zul'Alai、Var'Taka、Captain Dreadrise，撳兩粒 <b>Glowing Pearl</b> 拆牆，再過 Deathless Marrow。Primeval Elemental 係可選水下 boss，掉 <b>Heart of the Primeval</b>（法術傷害 trinket，Warlock 啱用）。</div>
+
+<section id="prep"><h2>1. 準備清單</h2>
+<p>剔咗會記喺你呢部機嘅瀏覽器，換機或者清資料就冇。</p>
+<ul class="checklist" data-key="dc-prep">
+<li><label><input type="checkbox"><span>組好 5 人隊：tank、healer、控場、中斷、解毒<small>Wowhead 新聞：呢個副本比之前嘅 Forever 副本難好多，要留意機制，小怪組合「唔留情」。Wowhead 同 Warcraft Tavern 都提到好多 Poison 傷害，隊入面有人可以解毒會舒服好多；有 Shaman 放 Tremor Totem 或者其他防 Fear 手段（Warcraft Tavern、Wowhead）。</small></span></label></li>
+<li><label><input type="checkbox"><span>Grom'gol Base Camp 接齊任務（第 2 節）<small><code>/way Stranglethorn Vale 32.2 27.8</code>（Kin'weelay）、<code>/way Stranglethorn Vale 32.2 28.8</code>（Commander Aggro'gosh）。Locating the Lost City 要先做完先開到 The Drowned City。</small></span></label></li>
+<li><label><input type="checkbox"><span>Booty Bay：Krazek 接 Shady Saltseers 同 The Saltseer Captain（要 Lv 34）<small><code>/way Stranglethorn Vale 27.0 77.2</code>。Wowhead 留言：佢喺有 flight master 嗰間 Inn 嘅頂層。</small></span></label></li>
+<li><label><input type="checkbox"><span>全隊水下呼吸：你喺入場前對每個隊友放 Unending Breath<small>Wowhead 建議帶 Warlock 或 Shaman 做水下呼吸；Primeval Elemental 嗰段全程喺水底。Unending Breath 係你嘅 spellbook 技能，遊戲內確認有冇學咗（我冇喺 Forever 來源查到你幾級學）。</small></span></label></li>
+<li><label><input type="checkbox"><span>Soul Shard、Healthstone、Soulstone<small>Soulstone 入場前落喺 healer 身上（我嘅建議）：呢個副本入口喺水下，團滅要由 Stranglethorn 北面跑返嚟（見第 5 節），有 Soulstone 可以慳一次長路。</small></span></label></li>
+<li><label><input type="checkbox"><span>修好裝備、清袋位、食物同水<small>Linken's Boots of Iron 每個 boss 同稀有怪都可能掉，留位。</small></span></label></li>
+<li><label><input type="checkbox"><span>Hearthstone 設喺 Grom'gol Base Camp（建議）<small>Innkeeper Thulbek 喺 Grom'gol <code>31.5, 29.8</code>（Forever Codex）。</small></span></label></li>
+<li><label><input type="checkbox"><span>帶好任務俾嘅 hide and charcoal（做石板 rubbing 用）<small>The Drowned City 任務目標：「Use the hide and charcoal to create rubbings of the tablets」（Icy Veins DB）。入面 4 塊 Tablets of I'lalai 位置見第 3 節 T1–T4。</small></span></label></li>
+<li><label><input type="checkbox"><span>讀咗第 5 節「團滅點返入去」</span></label></li>
+</ul>
+<h3 class="sub">入場資料</h3>
+<div class="table-wrap"><table><thead><tr><th>項目</th><th>內容</th></tr></thead><tbody>
+<tr><td>等級</td><td>Blizzard：35–40。Wowhead 副本攻略：建議 35–42；Wowhead 新聞：37–42；Icy Veins：35–40；WarcraftMaps 話有啲攻略寫到 42。遊戲內以 Group Finder 為準。Boss 等級 37–40（Warcraft Tavern）。</td></tr>
+<tr><td>入口</td><td>Stranglethorn Vale 西面外海、<b>水下</b>，Haunted Isle 南面、Grom'gol 正西：<code>/way Stranglethorn Vale 21.4 27.9</code>（Warcraft Tavern、WarcraftMaps、Wowhead）。ForeverSpec 用 client 資料寫 21.8, 27.6，差 0.4 點，到咗用肉眼搵洞口（旁邊有一塊大石板）。</td></tr>
+<tr><td>Meeting Stone</td><td>我睇咗 Wowhead、Icy Veins、Warcraft Tavern、WarcraftMaps、WoW Forever Leveling 同 Forever Codex 嘅 Stranglethorn Vale 頁，<b>冇一個提到呢個副本有 Meeting Stone</b>。我唔肯定有冇（見第 7 節）；喺入口附近睇小地圖，同埋用 Group Finder 搵人。</td></tr>
+<tr><td>Reset</td><td>每小時最多入 5 次（WoW Forever Leveling 引 11 月 20 日 Blizzard 更新）。小怪死咗 2 小時後 respawn（11 月 13 日 hotfix；之前係 1 小時）。</td></tr>
+</tbody></table></div>
+<h3 class="sub">點去入口</h3>
+<ol class="steps">
+<li><b>搭 zeppelin 去 Grom'gol Base Camp</b><span>Horde 由 Orgrimmar（Durotar）或 Undercity 搭 zeppelin；或者由 Ratchet 坐船去 Booty Bay（Wowhead）。Grom'gol 離入口最近。</span></li>
+<li><b>喺 Grom'gol 接齊任務，同隊友集合</b><span>Warcraft Tavern 引用嘅資料話入口附近有 naga 守，組好隊先潛（WoW Forever Leveling）。</span></li>
+<li><b>由 Grom'gol 沿岸向西落水，游過 The Vile Reef</b><span>目標：Haunted Isle 南面、Vile Reef 西面嘅 Sunken Hollow，水下有個洞口，旁邊有塊大石板（Warcraft Tavern）。</span></li>
+<li><b>全隊 Unending Breath，潛到洞口，行入 portal</b><span>11 月 6 日 hotfix 修好咗 portal 傳送入面（Blizzard hotfix，經 WoW Forever Leveling）。入面係露天城市，打 Min'loth 前會落大雨。</span></li>
+</ol>
+</section>
+
+<section id="quests"><h2>2. 入場前接嘅任務（Horde）</h2>
+<p class="src-line">Icy Veins：呢個副本一共 8 個任務，3 個 Alliance、3 個 Horde（另外 2 個雙方陣營）；Wowhead 新聞：任務唔會一次過做完。XP 係 Wowhead Forever 任務頁寫嘅數字，你 Lv 37 實際可能因為等級差有調整，我冇核實。</p>
+<div class="table-wrap"><table><thead><tr><th>任務</th><th>喺邊接／要做乜</th><th>獎勵</th></tr></thead><tbody>
+<tr><td><b>The Drowned City</b><br><small>Horde · 要 Lv 30 · 8,450 XP</small></td><td>Grom'gol 嘅 <b>Kin'weelay</b> <code>/way Stranglethorn Vale 32.2 27.8</code>。前置鏈（Wowhead 留言＋ForeverSpec）：<b>The Vile Reef → The Gurubashi Legends of Old → Locating the Lost City → The Drowned City</b>。<br>The Gurubashi Legends of Old 要去 Fall of Gurubashi <code>22.9, 12.1</code> 拓印 Third Troll Legend 石板（ForeverSpec）。Locating the Lost City 係喺 Vile Reef 西面搵洞口，3,150 XP。<br>入面要用 hide and charcoal 拓印 <b>4 塊 Tablets of I'lalai</b>：T1 喺打完 Zul'Alai 後向左落樓梯、巨大 troll 骷髏像嗰度；T2 喺 Var'Taka 嗰個平台後面；T3 喺海盜區，半個身埋喺蛇嘴／骷髏入面（Warcraft Tavern 寫喺 Dreadrise 附近一個大蛇嘴）；T4 喺 Min'loth 後面（Icy Veins、Warcraft Tavern）。</td><td>交俾 Kin'weelay 後接 <b>A Tale Spun Around the Fire</b>（2,350 XP）：拎住拓印去 <b>Master Gadrin（Sen'jin Village, Durotar）</b>交，揀 Ceremonial Mallet（2H 錘）／Sacrificial Sword（1H 劍，+8 Sta +5 Spi）／I'lalai Flayer（1H 斧）三揀一。三件都冇 Int 或者 spell power，你自己睇 tooltip 比較。</td></tr>
+<tr><td><b>The Only Good Brinescale...</b><br><small>Horde · 要 Lv 30 · 9,500 XP</small></td><td>Grom'gol 嘅 <b>Commander Aggro'gosh</b> <code>/way Stranglethorn Vale 32.2 28.8</code>。要先完成 <b>Locating the Lost City</b> 同 <b>Enemies in the Water</b>（喺礁石附近殺 Brinescale Skirmisher 拎 10 個 Brinescale Trident，ForeverSpec；Wowhead 留言話掉率低）。目標：殺 <b>Var'Taka</b>。</td><td>Tidesoaked Leggings（leather）／<b>Naga Priestess's Mantle</b>（cloth 肩膀：+8 Sta、+6 Spi、+3 法術傷害）：你揀 Mantle。</td></tr>
+<tr><td><b>Shady Saltseers</b><br><small>雙方陣營 · 要 Lv 34 · 10,450 XP</small></td><td>Booty Bay 嘅 <b>Krazek</b> <code>/way Stranglethorn Vale 27.0 77.2</code>。喺入面殺 Saltseer 海盜，收集 <b>10 個 Voodoo-Infused Artifact</b>（ForeverSpec）。Icy Veins：掉落機會問題，可能要打多次。</td><td>Rusted Troll War Belt（mail）／Saltseer's Helm（leather，+12 Int +8 Spell Power）。Warlock 着唔到 mail／leather（一般 WoW 規則）：Helm 可以留俾 Vinpeace（Druid）；你自己着唔到。</td></tr>
+<tr><td><b>The Saltseer Captain</b><br><small>雙方陣營 · 要 Lv 34 · 10,450 XP</small></td><td>Krazek（同上）。殺 <b>3 個 Saltseer Coroner</b> 同 <b>Captain Dreadrise</b>。</td><td><b>Mutinous Cuffs</b>（cloth 腕甲：+7 Sta、+7 Spell Power）：揀呢件；South Seas Shroud（披風，+3 Defense）唔啱你。</td></tr>
+<tr><td><b>Ancient Gurubashi Idol</b><br><small>Horde · 要 Lv 30 · 8,800 XP</small></td><td><b>Mazu'kon</b>，Mulgore 嘅 Skywatcher Plateau <code>/way Mulgore 32.6 20.6</code>（Icy Veins；Wowhead 表寫 32.2, 27.8，同 Kin'weelay 座標一樣，應該係打錯）。殺 <b>Deathless Marrow</b> 拎 <b>Ancient Gurubashi Idol</b>，返 Mazu'kon 交。Wowhead 留言：路徑起點約 <code>40.2, 17.4</code>。</td><td>冇裝備（Icy Veins）。要先去 Kalimdor 接任務，好遠；想做就先接，免得 Idol 拎唔到（呢件 quest item 冇接任務都掉唔掉，Forever 來源冇寫）。</td></tr>
+</tbody></table></div>
+<p class="src-line">Alliance 任務（Magics of the Drowned City、Take Two With Water）同 Ancient Gurubashi Secrets（Dalaran, Alterac Mountains 嘅 Archmage Timear，Wowhead 冇標陣營）同你無關，我冇逐個核實 Horde 接唔接到 Timear 嗰條。</p>
+</section>
+
+<section id="map"><h2>3. 副本地圖同路線</h2>
+<p class="src-line">地圖用 Icy Veins 嘅 Drowned City 副本地圖（Forever 專用；圖冇寫作者，Wowhead 話佢哋用 cartographer Santiago Reyes 畫嘅 Forever 副本地圖，兩者係咪同一來源我冇核實）。我用 PIL 喺上面畫路線箭咀、boss 編號同石板位置，下面「路線」係 Warcraft Tavern 嘅步行描述加 Icy Veins 嘅位置。WarcraftMaps 話遊戲檔案仍然隱藏副本地圖，同埋「唔同攻略寫嘅 boss 次序有出入」，所以入面如果同圖有出入，以遊戲為準。</p>
+<div class="gn-legend" style="display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.9rem;color:var(--muted);margin:.4rem 0 .8rem">
+  <span><b style="color:#6fbf73">E</b>＝副本入口（portal 出生點）</span>
+  <span><b style="color:#e0503f">1–5</b>＝我建議嘅 boss 次序</span>
+  <span><b style="color:#5ac8e6">P</b>＝Primeval Elemental（可選，水下）</span>
+  <span><b style="color:#ffaa96">T1–T4</b>＝Tablets of I'lalai</span>
+  <span><b style="color:#f0b323">金線＋箭咀</b>＝主路線；<b style="color:#5ac8e6">藍色虛線</b>＝可選水下支線</span>
+</div>
+<figure class="gn-floor"><div class="gn-img"><img loading="lazy" src="img/drowned-city-map.webp" width="1577" height="1108" alt="The Drowned City 副本地圖：由東面入口經 Zul'Alai、Var'Taka、Captain Dreadrise、Deathless Marrow 去最西面 Min'loth the Serpent 嘅路線，並標出 4 塊石板同 Primeval Elemental 支線"></div><figcaption>原圖：Icy Veins 嘅 Drowned City map，我放大 2.2 倍再畫上路線。圖上英文標籤（Umbra、Gill、"Pyromancer" Braxton 三隻稀有怪，同紅點石板）係原圖自帶。兩粒 Glowing Pearl（Var'Taka 平台同 Dreadrise 嗰隻擱淺船下面）冇喺原圖標出，我唔亂畫位置。金線係我按平台同走廊畫嘅大概走法，唔係精確 pathing。</figcaption></figure>
+<h3 class="sub">路線（跟圖上箭咀）</h3>
+<ol class="gn-flow">
+<li><b>入口 → Zul'Alai</b>：行過洞穴，清野生怪（Makrura Snapper 疊 Sunder Armor、Chasm Crawler 成組同打人好痛，Wowhead 叫你慢慢拉、等 tank 起好 threat），上到山頂見 <b>1 號 Zul'Alai（祖爾阿萊）</b>。</li>
+<li><b>Zul'Alai → T1 → 南面</b>：落樓梯向左，最後一段樓梯前有隻大 troll 骷髏像，<b>T1</b> 喺度。繼續落去，右手邊個大水池有隻有名嘅鯊魚 <b>Zin'aka</b>：唔係 boss、冇掉落，Wowhead 新聞話佢「幾乎一定會滅你全隊」，Warcraft Tavern 話跌落水池就會俾鯊魚食，<b>唔好跌落水池，直接跳過</b>。見到第一個轉彎就向左入 naga 區。</li>
+<li><b>可選：Primeval Elemental（水下）</b>：第一條走廊盡頭，左邊水池入面係水下支線；經水下隧道去圓形房，殺晒浮住嘅 <b>Undying Offering</b> 先會出 boss（<b>P</b>）。Gill（稀有）喺去 P 嘅路上。冇水下呼吸就跳過。</li>
+<li><b>Var'Taka 平台</b>：樓梯向上、右手邊就係 naga 平台，<b>2 號 Var'Taka（伐塔卡）</b>。後面有 <b>T2</b>，旁邊有可以撳嘅 <b>Glowing Pearl</b>：撳咗佢，之後先拆到去最後 boss 嘅牆。Umbra（稀有）喺去 Var'Taka 嘅樓梯附近。</li>
+<li><b>跳返中央，向北</b>：Var'Taka 平台右邊有個跳落去嘅位，跳返中央池邊；<b>順時針沿西面行向北</b>，暫時唔好入西面通道。北面係海盜區，"Pyromancer" Braxton（稀有）喺度，<b>3 號 Captain Dreadrise（懼湧船長）</b>喺海盜區北面。打之前要清晒附近，因為有巡邏怪。殺咗佢，撳擱淺嗰隻船下面嘅 <b>Glowing Pearl</b>；<b>T3</b> 喺附近蛇嘴入面。區入面有 <b>Unstable Crystal</b>，打爆會炸傷同擊退附近嘅人（Warcraft Tavern）。</li>
+<li><b>兩粒 Pearl 都撳咗 → 西面</b>：行西面通道，<b>4 號 Deathless Marrow</b>（Eternal Amphitheater）。殺咗之後緊接 <b>5 號 Min'loth the Serpent（聖蛇米洛斯）</b>（Abyssal Dais），<b>T4</b> 喺佢後面。殺 Min'loth 就完成副本，Legacy 計呢隻。</li></ol>
+<p class="src-line">次序備註：Warcraft Tavern 話 Primeval Elemental 嗰個水池喺 Var'Taka 之前；Icy Veins 寫「Var'Taka 之後」；ForeverSpec 同 MetaBot 按 client boss 列表寫 Zul'Alai → Var'Taka → Dreadrise → Deathless Guardians → Primeval Elemental → Min'loth。我按地形次序排，Primeval 係可選，Var'Taka 前後打都得。</p>
+</section>
+
+<section id="bosses"><h2>4. Boss 同打法</h2>
+<div class="table-wrap"><table><thead><tr><th>Boss</th><th>點打（Forever 來源）</th></tr></thead><tbody>
+<tr><td><b>1. Zul'Alai</b><br><small>祖爾阿萊 · Lv 37</small></td><td>近戰傷害好痛，tank 要穩。<b>Monstrous Slam</b>：佢唔郁，睇到詠唱就行開，遠程企遠啲（昏迷 3 秒）。<b>Rotted Strike</b>（減移速同攻速）要 dispel，tank 優先。血量剩 30% 會開 <b>Undying Oath</b>（+30% 攻速、每 5 秒回血約 3%），所以要留爆發喺尾段。（Wowhead、Warcraft Tavern、Icy Veins）</td></tr>
+<tr><td><b>2. Var'Taka</b><br><small>伐塔卡 · Lv 38</small></td><td>身邊兩隻 <b>Brinescale Priestess</b> 會幫佢同自己補血，仲放 Frostbolt：先殺或者控場（Polymorph、Sap 等）。<b>Cleave</b>：tank 面向佢轉開，其他人唔好企前面。<b>Harpoon</b> 會拉隨機一個人過去，被拉到就即刻行出 cleave 範圍。殺咗之後撳 Glowing Pearl。（Wowhead、Icy Veins）</td></tr>
+<tr><td><b>P. Primeval Elemental（可選）</b><br><small>原初元素 · Lv 38</small></td><td>水下房。殺晒 <b>Undying Offering</b> 先出。只有 <b>Waterbolt</b>（打 tank，可以打斷）同 <b>Freeze Water</b>（AoE＋減速，要打斷）。最難係氣：隊入面 Warlock／Shaman 要先放水下呼吸，房有水面可以浮上去透氣（Icy Veins、Wowhead）。掉 <b>Heart of the Primeval</b>。</td></tr>
+<tr><td><b>3. Captain Dreadrise</b><br><small>懼湧船長 · Lv 38</small></td><td>先清晒附近巡邏怪。<b>Embrine</b>：隨機一個人（tank 都得）俾水泡包住會溺水，要即刻打爆 <b>Abyssal Bubble</b>。<b>Waterbolt Volley</b> 全隊傷害，要打斷。11 月 16 日 hotfix 後佢可以被 stun，泡泡亦唔再 block／dodge／parry。殺咗之後撳 Glowing Pearl。The Saltseer Captain 要佢＋3 個 Saltseer Coroner。（Wowhead、Icy Veins、WoW Forever Leveling）</td></tr>
+<tr><td><b>4. Deathless Marrow</b><br><small>台服譯名未核實；client 嘅戰鬥名：Deathless Guardians＝不滅的守護者</small></td><td>全副本最難。<b>Bloodbolt</b> 打全隊，戰鬥中不斷湧 <b>Deathless Guardian</b>、<b>Sorcerer</b>、<b>Watcher</b>：Guardian 會 <b>Shield Slam</b> 昏迷，優先殺；殺一隻小怪，Marrow 就疊 20% 受傷 debuff（Warcraft Tavern、ForeverSpec）。邊打小怪邊 cleave 住 boss，累積夠 debuff 先集火 boss。控場有用：Wowhead 明確寫 <b>Fear</b>、Polymorph 同 AoE Fear，Warlock 你嘅 Fear 可以用喺失控嘅小怪上（用之前同隊友講，免得 Fear 到 healer）。11 月 9 日 hotfix 已經減咗 boss 血量等。掉 <b>Ancient Gurubashi Idol</b>（Mazu'kon 任務）。</td></tr>
+<tr><td><b>5. Min'loth the Serpent</b><br><small>聖蛇米洛斯 · Lv 40 · <span class="badge">Legacy</span></small></td><td>兩階段。第一階段人形，兩招：<b>Drench</b> 同 <b>Deluge</b>。Wowhead、WoW Forever Leveling：Drench 打 tank、Deluge 係 channel 全隊 AoE；Icy Veins 剛好相反，話 Deluge 打主目標、Drench 係全隊大 AoE 要打斷。<b>來源衝突</b>，睇施法條，AoE 嗰招就打斷。Wowhead：tank 面向佢轉開。打到 0% 佢會<b>回滿血、變大蛇</b>。第二階段蛇形：<b>Fear</b>（隨機一個人）、<b>Poison Bolt Volley</b>（全隊中毒，要 cleanse 或者 AoE 醫）。解毒留返呢個時間用。（Wowhead、Icy Veins、ForeverSpec）<br>你嘅輸出（我嘅建議）：階段一爆發，階段二穩定維持 DoT；對 Fear 嘅建議見準備清單，Shaman 嘅 Tremor Totem 有用。</td></tr>
+<tr><td><b>3 隻稀有</b>：Umbra、Gill、"Pyromancer" Braxton<br><small>台服譯名未核實</small></td><td>唔係每次都出。<b>Umbra</b>：喺去 Var'Taka 樓梯旁，帶 5 隻 Saltscale Murloc，會流血，最難係小怪壓死 tank。<b>Gill</b>：喺去 Primeval 嘅路，Throw Dynamite（散開打）。<b>"Pyromancer" Braxton</b>：喺去 Dreadrise 嘅海盜區，Head Smash 昏迷 tank 2 秒，同普通小怪差唔多。稀有怪都有 Linken's Boots of Iron 掉落機會。（Wowhead、Icy Veins、Warcraft Tavern）</td></tr>
+</tbody></table></div>
+<h3 class="sub">值得留意嘅小怪</h3>
+<ul class="plain">
+<li><b>Risen Sentry ＋ Profane Necro</b>：Sentry 會衝鋒擊退，Necro 召 Drowned Spirit。全隊企埋一齊避衝鋒，先殺 Necro（Wowhead）。</li>
+<li><b>Brinescale Sorcerer</b>：Frostbolt 好痛，仲會 Fear。用 LoS 拉返嚟，有限打斷就先打 Fear（Wowhead）。</li>
+<li>每次拉怪都要睇清楚有冇巡邏怪，逃走嘅怪會拉多隊（Warcraft Tavern）。</li>
+</ul>
+<h3 class="sub">Warlock 值得追嘅掉落（Wowhead／WarcraftMaps Forever 資料，冇公佈掉率）</h3>
+<div class="table-wrap"><table><thead><tr><th>物品</th><th>邊度掉</th><th>點樣</th></tr></thead><tbody>
+<tr><td><b>Heart of the Primeval</b></td><td>Primeval Elemental</td><td>Trinket，要 Lv 35。Use：30 秒內法術傷害同治療 +19。（Icy Veins 寫 Spellpower trinket）</td></tr>
+<tr><td><b>Robe of the Drowned</b></td><td>Primeval Elemental</td><td>Cloth 胸甲，Lv 35：+11 Int、+15 Sta、+4 mana/5 秒。</td></tr>
+<tr><td><b>Bloodspine Staff</b></td><td>Deathless Marrow</td><td>2H 法杖，Lv 36：+11 Int、+12 Sta、+12 Spi。</td></tr>
+<tr><td><b>Briny Sash</b></td><td>Captain Dreadrise</td><td>Cloth 腰帶，Lv 35：+9 Int、+9 法術傷害（同 +26 治療）、+30 Armor。</td></tr>
+<tr><td>Knucklebone Ring</td><td>Deathless Marrow</td><td>戒指，Lv 36：+7 Sta、另有 1 個未識別 stat。</td></tr>
+<tr><td>Tidebound Dagger／Flamestarter's Signet</td><td>Gill／"Pyromancer" Braxton（稀有）</td><td>Dagger 係 +56 <b>Frost</b> 法術傷害；Ring 係 +9 <b>Fire</b> 法術傷害 +10 Int。你係 Affliction，主要吃 Shadow：兩件都唔啱，Destruction 先用到。</td></tr>
+</tbody></table></div>
+<p class="src-line">Warcraft Tavern 列出但我未查 stats 嘅：Deep-Dweller's Grips（Umbra，cloth 手套）、Depth-Risen Leggings（cloth 腿，trash）。到遊戲內睇 tooltip。</p>
+</section>
+
+<section id="wipe"><h2>5. 團滅點返入去（wipe recovery）</h2>
+<div class="callout info"><b class="lead">一句話</b>全隊死晒：<b>Release Spirit</b>（唔好解散隊）→ 鬼魂喺 Stranglethorn Vale 北面 <b>Nesingwary's Expedition 附近嘅 Spirit Healer（38.4, 9.0）</b>出現 → 向南跑到 Grom'gol Base Camp <code>32.2, 28.0</code> → 沿岸向西落水，去 <code>21.4, 27.9</code> 嘅水下洞口 → 行入 portal 返入副本。<b>呢條路好長：Spirit Healer 喺北面，副本入口喺西南面</b>。</div>
+<div class="callout warning"><b class="lead">注意</b>半路如果有人幫你 resurrect，你就變成活人喺 Stranglethorn 北面，要自己行去入口，路上有野怪：寧願跑到 Grom'gol 先決定接受。鬼魂狀態一般唔會被怪打（一般 WoW 規則，Forever 來源冇逐點寫）。</div>
+<h3 class="sub">路線圖</h3>
+<div class="gn-legend" style="display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.9rem;color:var(--muted);margin:.4rem 0 .8rem">
+  <span><b style="color:#e0503f">S</b>＝Spirit Healer（38.4, 9.0）</span>
+  <span><b style="color:#5ac8e6">G</b>＝Grom'gol Base Camp（32.2, 28.0）</span>
+  <span><b style="color:#6fbf73">E</b>＝副本入口（水下，21.4, 27.9）</span>
+  <span><b style="color:#f0b323">金線＋箭咀</b>＝由 Spirit Healer 跑去入口</span>
+</div>
+<figure class="gn-floor"><div class="gn-img"><img loading="lazy" src="img/drowned-city-wipe-route.webp" width="1200" height="840" alt="Stranglethorn Vale 地圖西北部：由 Spirit Healer 38.4, 9.0 向南跑去 Grom'gol Base Camp，再向西落水去 Drowned City 入口 21.4, 27.9 嘅路線"></div><figcaption>Stranglethorn Vale 遊戲內世界地圖（WarcraftMaps，Forever client 美術），西北部放大 4 倍，邊緣數字係地圖座標百分比。S、G、E 三點按遊戲座標放；金線係我按地圖上嘅河同地形畫嘅大概走法，唔係精確 pathing，跑嘅時候跟 <code>/way</code> 箭咀。</figcaption></figure>
+<h3 class="sub">邊個 Spirit Healer？</h3>
+<p>Forever Codex 列出 Stranglethorn Vale 有 2 個 Spirit Healer：<b>38.4, 9.0</b>（WarcraftMaps 寫 38.3, 9.0）同 Booty Bay 30.4, 73.3。Wowhead 副本攻略：呢個副本嘅 Spirit Healer 喺 <b>Nesingwary's Camp</b> 附近（Nesingwary's Expedition 35.8, 10.7），「要行一段路」。Booty Bay 嗰個更遠（南面）。<b>注意兩個來源衝突</b>：WoW Forever Leveling（11 月 22 日）寫「Spirit Healer 就喺入口外面」，但 Wowhead（12 月 1 日更新）同座標資料都顯示入口附近冇 Spirit Healer；我採用 Wowhead／座標資料。你死咗之後睇地圖，鬼魂喺邊個位置就跟邊個位置（遊戲點揀 graveyard，Forever 來源冇寫，我唔肯定）。</p>
+<ol class="steps">
+<li><b>Release Spirit，唔好解散隊</b><span>全隊一齊 release，各自跑返去，喺 Grom'gol 集合。</span></li>
+<li><b>設 <code>/way</code></b><span>先設 Grom'gol <code>/way Stranglethorn Vale 32.2 28.0</code>，到咗再設入口 <code>/way Stranglethorn Vale 21.4 27.9</code>。</span></li>
+<li><b>由 Spirit Healer 向南，沿河邊／小路去 Grom'gol</b><span>約 19 個座標百分點，Lake Nazferiti 喺東邊，Grom'gol 喺 Vile Reef 嘅東岸。</span></li>
+<li><b>喺 Grom'gol 集合，沿岸向西行落水</b><span>Haunted Isle 喺入口北面。鬼魂喺水面行定游、會唔會溺水，一般 WoW 規則係鬼魂唔受呼吸限制，但 Forever 來源冇寫，我未核實；你死咗之後試一試，如果見到呼吸條就同隊友講。</span></li>
+<li><b>潛到洞口，行入 portal</b><span>洞口旁邊有塊大石板。入咗去就喺副本入口出生；鬼魂入副本即時復活係一般 WoW 規則（Wowhead 喺 Gnomeregan／SM 攻略寫過，Drowned City 頁冇逐點寫）。</span></li>
+<li><b>入面睇返 Pearl 同 respawn</b><span>非 boss 小怪 2 小時先 respawn，所以清咗嘅路唔使重打。Glowing Pearl 撳過後拆咗嘅牆會唔會保留，Forever 來源冇寫（未核實）：上到去睇，唔好假設。</span></li>
+</ol>
+<pre><code>/way Stranglethorn Vale 38.4 9.0    -- Spirit Healer（Nesingwary's Camp 附近）
+/way Stranglethorn Vale 32.2 28.0   -- Grom'gol Base Camp（集合）
+/way Stranglethorn Vale 21.4 27.9   -- Drowned City 入口（水下）
+/way Stranglethorn Vale 30.4 73.3   -- Spirit Healer: Booty Bay（遠，出現呢度就向北跑去 Grom'gol）</code></pre>
+<h3 class="sub">開波前同隊友講好</h3>
+<ul class="plain">
+<li><b>邊個帶路</b>：入口喺水下，揀識路嘅人帶，其他人跟，或者全部開 <code>/way</code>。</li>
+<li><b>未死晒</b>：有人活住就叫佢 resurrect（Priest／Shaman 好早有，Paladin 要做任務，Druid 淨係戰鬥中 rez）。你事前喺 healer 身上放 <b>Soulstone</b>，死咗原地復活，唔使跑呢條長路。</li>
+<li><b>Unending Breath</b>：返入去前，你再對全隊放一次。</li>
+</ul>
+<p class="src-line">來源：<a href="https://www.wowhead.com/forever/guide/the-drowned-city-dungeon-overview-location-rewards" target="_blank" rel="noopener noreferrer">Wowhead Forever：The Drowned City Death and Wipe Recovery</a> · <a href="https://forever-codex.com/map/stranglethorn-vale/" target="_blank" rel="noopener noreferrer">Forever Codex：Stranglethorn Vale（Spirit Healer 座標）</a> · <a href="https://warcraftmaps.com/npc/6491/spirit-healer" target="_blank" rel="noopener noreferrer">WarcraftMaps：Spirit Healer NPC</a> · <a href="https://wowforeverleveling.com/guides/drowned-city-wow-forever" target="_blank" rel="noopener noreferrer">WoW Forever Leveling（與 Wowhead 衝突嘅「入口外面」講法）</a></p>
+</section>
+
+<section id="after"><h2>6. 打完之後提醒</h2>
+<ul class="checklist" data-key="dc-after">
+<li><label><input type="checkbox"><span>殺咗 Min'loth the Serpent → 去 <a href="legacy-plan.html">Legacy 副本計劃</a> 剔 The Drowned City<small>Experienced Spelunker 而家 7/10，打完呢個先到 8/10。</small></span></label></li>
+<li><label><input type="checkbox"><span>Kin'weelay：交 The Drowned City（4 塊石板 rubbing，8,450 XP）<small>Grom'gol <code>/way Stranglethorn Vale 32.2 27.8</code>。之後接 A Tale Spun Around the Fire，拎住拓印去 Master Gadrin（Sen'jin Village, Durotar）交，揀 Ceremonial Mallet／Sacrificial Sword／I'lalai Flayer。Gadrin 嘅座標我冇喺 Forever 來源查到，用遊戲地圖。</small></span></label></li>
+<li><label><input type="checkbox"><span>Commander Aggro'gosh：交 The Only Good Brinescale...（9,500 XP）<small><code>/way Stranglethorn Vale 32.2 28.8</code>。揀 Naga Priestess's Mantle。</small></span></label></li>
+<li><label><input type="checkbox"><span>Krazek：交 Shady Saltseers 同 The Saltseer Captain（各 10,450 XP）<small>Booty Bay <code>/way Stranglethorn Vale 27.0 77.2</code>（Inn 頂層）。Saltseer Captain 揀 Mutinous Cuffs；Shady Saltseers 嘅 Saltseer's Helm 留俾 Vinpeace。</small></span></label></li>
+<li><label><input type="checkbox"><span>Mazu'kon：交 Ancient Gurubashi Idol（如果你有接，8,800 XP）<small>Mulgore, Skywatcher Plateau <code>/way Mulgore 32.6 20.6</code>。</small></span></label></li>
+<li><label><input type="checkbox"><span>比較 Heart of the Primeval、Robe of the Drowned、Bloodspine Staff、Briny Sash 同你現有裝備<small>睇 tooltip，再決定要唔要換。自己用唔到嘅 BoE／綠裝賣或者放 AH。</small></span></label></li>
+<li><label><input type="checkbox"><span>下一步<small>Krol'dok Stronghold（克羅多克要塞）約 40+ 級、Riverglades 任務之後；SM Armory／Cathedral 要 The Scarlet Key；BFD 你話 50 後先 solo。</small></span></label></li>
+</ul></section>
+
+<section id="gaps"><h2>7. 資料缺口／未核實</h2>
+<ul class="plain">
+<li><b>Meeting Stone</b>：我睇過嘅 Forever 來源都冇提呢個副本有冇，我唔肯定。</li>
+<li><b>Spirit Healer 位置衝突</b>：Wowhead＋座標資料（38.4, 9.0，Nesingwary's 附近）對上 WoW Forever Leveling 話「就喺入口外面」。我採用 Wowhead；遊戲內到底出現喺邊個，要你自己死咗先知。路線圖金線係大概走法。</li>
+<li><b>鬼魂游水／呼吸、入副本即時復活、鬼魂唔會被怪打</b>：用一般 WoW 規則寫，Drowned City 嘅 Forever 來源冇逐點寫。</li>
+<li><b>Boss 次序</b>：Primeval Elemental 喺 Var'Taka 前定後，Warcraft Tavern 同 Icy Veins 寫法唔同；WarcraftMaps 話唔同攻略次序有出入，副本地圖仲未喺遊戲檔案出現。我按 Warcraft Tavern 嘅步行描述加 Icy Veins 嘅地圖畫路線。</li>
+<li><b>入口座標</b>：Warcraft Tavern／WarcraftMaps／Wowhead／Icy Veins 21.4, 27.9；ForeverSpec（client 資料）21.8, 27.6。Mazu'kon 座標：Icy Veins 32.6, 20.6，Wowhead 表寫 32.2, 27.8（疑似錯）。</li>
+<li><b>等級範圍</b>：Blizzard／Icy Veins／WarcraftMaps 35–40，Wowhead 35–42（新聞寫 37–42），ForeverSpec 話任務／boss 37–40。</li>
+<li><b>任務鏈細節</b>：The Vile Reef → The Gurubashi Legends of Old → Locating the Lost City 嘅次序來自 Wowhead 用家留言同 ForeverSpec，Wowhead／Icy Veins 任務頁淨係寫「要先做 Locating the Lost City」。Enemies in the Water 嘅 Brinescale Trident 掉率、Voodoo-Infused Artifact 要打幾多次，未核實。Ancient Gurubashi Idol 冇接任務會唔會掉，亦冇寫。Master Gadrin 座標冇查到。</li>
+<li><b>Glowing Pearl</b> 嘅確實位置、拆咗嘅牆會唔會保留：Forever 來源冇寫，地圖冇標。</li>
+<li><b>zhTW 名</b>：副本 沉沒之城、Zul'Alai 祖爾阿萊、Var'Taka 伐塔卡、Captain Dreadrise 懼湧船長、Primeval Elemental 原初元素、Min'loth the Serpent 聖蛇米洛斯，都係 Forever client 資料（wago.tools：DungeonEncounter／LFGDungeons，locale zhTW，build 1.60.1.71346；MetaBot 台灣繁中頁一致）。Deathless Marrow 嘅 NPC 台服名搵唔到，client 嘅 encounter 叫 Deathless Guardians＝不滅的守護者（MetaBot 用呢個）；Umbra、Gill、"Pyromancer" Braxton 台服名搵唔到，標咗「未核實」。</li>
+<li><b>掉落</b>：Forever 掉率冇公佈（WarcraftMaps：「No drop chances are published」）；物品數值來自 WarcraftMaps／Wowhead Forever 嘅 client 資料；Wowhead 嘅掉落表仲未齊。</li>
+<li>Warlock 提示入面寫「我嘅建議」嗰啲係我按一般 WoW 經驗寫，唔係 Forever 來源。</li>
+<li>來源有冇寫「資料來自 Classic」：呢頁用到嘅 Forever 來源冇寫過；WarcraftMaps 寫明 Drowned City 係 Forever 新副本，冇 Classic 資料可參考。</li>
+</ul></section>
+
+<p class="src-line">來源（只用 Forever 專用來源）：<a href="https://www.wowhead.com/forever/guide/the-drowned-city-dungeon-overview-location-rewards" target="_blank" rel="noopener noreferrer">Wowhead Forever：Drowned City 副本攻略</a> · <a href="https://www.wowhead.com/forever/news/explore-the-drowned-city-new-dungeon-in-wow-forever-383825" target="_blank" rel="noopener noreferrer">Wowhead Forever 新聞</a> · <a href="https://www.icy-veins.com/wow-forever/drowned-city-guide" target="_blank" rel="noopener noreferrer">Icy Veins：Drowned City（地圖來源）</a> · <a href="https://www.icy-veins.com/wow-forever/drowned-city-quests" target="_blank" rel="noopener noreferrer">Icy Veins：任務</a> · <a href="https://www.warcrafttavern.com/forever/guides/the-drowned-city/" target="_blank" rel="noopener noreferrer">Warcraft Tavern Forever</a> · <a href="https://warcraftmaps.com/guides/drowned-city-guide" target="_blank" rel="noopener noreferrer">WarcraftMaps 副本頁</a> · <a href="https://wowforeverleveling.com/guides/drowned-city-wow-forever" target="_blank" rel="noopener noreferrer">WoW Forever Leveling</a> · <a href="https://foreverspec.com/zh/dungeons/the-drowned-city/" target="_blank" rel="noopener noreferrer">ForeverSpec</a> · <a href="https://metabot.gg/zh_TW/wow-forever/dungeons/the-drowned-city" target="_blank" rel="noopener noreferrer">MetaBot（zh-TW）</a> · <a href="https://forever-codex.com/map/stranglethorn-vale/" target="_blank" rel="noopener noreferrer">Forever Codex：Stranglethorn Vale</a> · <a href="https://warcraftmaps.com/npc/6491/spirit-healer" target="_blank" rel="noopener noreferrer">WarcraftMaps：Spirit Healer</a> · <a href="https://www.wowhead.com/forever/quest=95775/the-drowned-city" target="_blank" rel="noopener noreferrer">Wowhead Forever 任務頁</a></p>
+  </main>
+  <footer class="site">
+    資料整理於 2026-12-13，只用 Forever 專用來源。遊戲資料以遊戲內為準。
+  </footer>
+  <a class="top" href="#" aria-label="回到頂部">↑ 頂部</a>
+  <script src="dungeon.js"></script>
+</body>
+</html>
