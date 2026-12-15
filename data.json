@@ -233,6 +233,16 @@
             "如果好少用 Shadow Bolt，可以把 Improved Shadow Bolt 換成 Improved Sayaad 或者 Demonic Embrace。Nightfall 已經提早喺 32–33 級攞，建議保留。",
             "如果 wand 傷害仍然高過 Drain Life，可以繼續 wand；Improved Drains 已經點滿。"
           ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "title": "Spec 2 – Affliction 副本 Build（40 級後）",
+              "site": "Dual spec · 44 級 35/0/0 · 40–44 點數次序、副本打法 flow",
+              "href": "talents/spec2-dungeon.html"
+            }
+          ]
         }
       ]
     },
