@@ -2,12 +2,12 @@
   "_說明": "呢個檔係網站所有內容嘅唯一來源。改文字、天賦、里程、來源：直接改對應位置；加新一節：喺 sections 加一項；加副本：喺 dungeons 加一項。詳見 README.md。（地圖頁：maps/zones.html，首頁「地圖」一節由頂層 maps list 自動列出。）",
   "meta": {
     "title": "Vintharos Warlock 攻略速查（WoW: Forever）",
-    "summary": "Vintharos Shadowjudge（Orc Warlock，而家 Lv 39 Affliction）喺 WoW: Forever 嘅練級速查：天賦 1–60、打怪 flow、升級要學嘅技能、Legacy 同副本攻略。",
-    "lastUpdated": "2026-12-13",
+    "summary": "Vintharos Shadowjudge（Orc Warlock，而家 Lv 40 Affliction）喺 WoW: Forever 嘅練級速查：天賦 1–60、打怪 flow、升級要學嘅技能、Legacy 同副本攻略。",
+    "lastUpdated": "2026-12-17",
     "character": "Vintharos Shadowjudge",
-    "level": 39,
+    "level": 40,
     "spec": "Affliction",
-    "calloutLead": "而家 Lv 39",
+    "calloutLead": "而家 Lv 40",
     "calloutBody": "37 級學咗 Siphon Life。跟住 38–40 級點 Soul Siphon 1→3/3，到 40 級拎 Wrack。已經跳過 Amplify Curse。60 級最終係 40/7/4。",
     "footer": "內容整理自 Forever 專用攻略來源（見「來源」），唔用 Classic 資料庫。遊戲資料以遊戲內為準。"
   },
