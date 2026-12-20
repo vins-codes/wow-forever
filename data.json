@@ -609,6 +609,12 @@
       "site": "Horde Warlock · Lv 35–40 · Stranglethorn Vale 水下入口約 21.4, 27.9 · 殺 Min'loth（聖蛇米洛斯）",
       "href": "dungeons/drowned-city.html",
       "wipe": "full"
+    },
+    {
+      "title": "Krol'dok Stronghold（克羅多克要塞）準備＋攻略",
+      "site": "Horde Warlock · Lv 40–45 · Riverglades 山洞入口約 37.5, 37.5 · 殺 Overlord Mugg（霸主馬戈）",
+      "href": "dungeons/kroldok-stronghold.html",
+      "wipe": "full"
     }
   ],
   "sources": [
