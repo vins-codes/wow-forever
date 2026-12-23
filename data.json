@@ -522,7 +522,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Vincent 計劃 **40 級之後**先練 Fishing 同 Cooking。而家得 Fishing 攻略；之後加 Cooking 會一併列喺呢一節。"
+          "text": "呢度列出所有專業技能攻略：Fishing，同埋 Vinblitz 嘅 Blacksmithing、Engineering 1 → 150。"
         },
         {
           "type": "links",
@@ -656,6 +656,16 @@
       "title": "Fishing Plan：183 → 225 + Artisan Fishing",
       "site": "Lv 40 · STV Floating Wreckage 路線圖 · Nat Pagle 任務 · 附 1–300 參考",
       "href": "professions/fishing.html"
+    },
+    {
+      "title": "Blacksmithing 1 → 150（訓練師路線）",
+      "site": "Vinblitz · 買咩材料（全部 Auction House）· 升級流程",
+      "href": "professions/blacksmithing-150.html"
+    },
+    {
+      "title": "Engineering 1 → 150（買 schematic 路線）",
+      "site": "Vinblitz · 買咩 schematic 同材料（全部 Auction House）· 升級流程",
+      "href": "professions/engineering-150.html"
     }
   ],
   "maps": [
