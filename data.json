@@ -2,16 +2,36 @@
   "_說明": "呢個檔係網站所有內容嘅唯一來源。改文字、天賦、里程、來源：直接改對應位置；加新一節：喺 sections 加一項；加副本：喺 dungeons 加一項。詳見 README.md。（地圖頁：maps/zones.html，首頁「地圖」一節由頂層 maps list 自動列出。）",
   "meta": {
     "title": "Vintharos Warlock 攻略速查（WoW: Forever）",
-    "summary": "Vintharos Shadowjudge（Orc Warlock，而家 Lv 40 Affliction）喺 WoW: Forever 嘅練級速查：天賦 1–60、打怪 flow、升級要學嘅技能、Legacy 同副本攻略。",
-    "lastUpdated": "2026-12-17",
+    "summary": "Vintharos Shadowjudge（Orc Warlock，而家 Lv 43 Affliction）喺 WoW: Forever 嘅練級速查：天賦 1–60、打怪 flow、升級要學嘅技能、Legacy 同副本攻略。",
+    "lastUpdated": "2026-12-24",
     "character": "Vintharos Shadowjudge",
-    "level": 40,
+    "level": 43,
     "spec": "Affliction",
-    "calloutLead": "而家 Lv 40",
-    "calloutBody": "37 級學咗 Siphon Life。跟住 38–40 級點 Soul Siphon 1→3/3，到 40 級拎 Wrack。已經跳過 Amplify Curse。60 級最終係 40/7/4。",
+    "calloutLead": "而家 Lv 43",
+    "calloutBody": "Vintharos 喺 2026-12-24 朝早升到 43 級。天賦計劃（唔 respec）：41 級先點 Improved Life Tap 1/2，令 Affliction 夠 25 點、開到第 6 行；42–46 級點 Shadow Mastery 1→5/5；47 級拎 Wrack。照呢個計劃，43 級有 34 點，Shadow Mastery 點到 2/5。已經跳過 Amplify Curse。60 級最終係 40/7/4。43 級之後點升級、幾時打邊個 Legacy 副本，睇 [Lv 43 之後升級方式](leveling/lv43-route.html)。",
     "footer": "內容整理自 Forever 專用攻略來源（見「來源」），唔用 Classic 資料庫。遊戲資料以遊戲內為準。"
   },
   "sections": [
+    {
+      "id": "leveling",
+      "heading": "升級路線（Lv 43 之後）",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "由 43 級開始，將夏一可嘅部落打怪升級路線（world buff＋rested XP，任務順手做）同 [Legacy 副本計劃](dungeons/legacy-plan.html) 合併：用條片嘅區域次序做主線（Tanaris → Azshara／Felwood → Un'Goro Crater → Winterspring），再將仲未打嘅 Legacy 副本插入啱等級嘅段落。"
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "title": "Lv 43 之後升級方式（打怪升級＋Legacy 副本）",
+              "site": "Lv 43 → 60 · 路線表 · 預早做嘅 key chain · 注意事項",
+              "href": "leveling/lv43-route.html"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "talents",
       "heading": "天賦路線 1–60",
@@ -133,36 +153,36 @@
                 "37",
                 "Siphon Life",
                 "28",
-                "here"
+                "done"
               ],
-              "status": "here"
+              "status": "done"
             },
             {
               "cells": [
                 "38–40",
                 "Soul Siphon 1→3/3",
                 "31",
-                "upcoming"
+                "done"
               ],
-              "status": "upcoming"
+              "status": "done"
             },
             {
               "cells": [
-                "41–45",
-                "Shadow Mastery 1→5/5",
-                "36",
-                "upcoming"
-              ],
-              "status": "upcoming"
-            },
-            {
-              "cells": [
-                "46",
+                "41",
                 "Improved Life Tap 1/2",
-                "37",
-                "upcoming"
+                "32",
+                "done"
               ],
-              "status": "upcoming"
+              "status": "done"
+            },
+            {
+              "cells": [
+                "42–46",
+                "Shadow Mastery 1→5/5",
+                "37",
+                "here"
+              ],
+              "status": "here"
             },
             {
               "cells": [
@@ -213,13 +233,13 @@
         },
         {
           "type": "text",
-          "text": "呢條係比較咗 5 個 Forever Affliction 練級 build 之後嘅最終計劃。已經跳過 Amplify Curse。Nightfall 最早合法等級係 32（第 4 行要 15 點 Affliction）。Wrack 喺保留 7 點 Demonology、唔 respec 嘅情況下最早係 47 級。60 級共 51 點，最終係 40/7/4（Affliction 40、Demonology 7、Destruction 4）。表入面嘅等級係未計 Legacy 嘅 Talented perk 時嘅最早等級。"
+          "text": "呢條係比較咗 5 個 Forever Affliction 練級 build 之後嘅最終計劃。已經跳過 Amplify Curse。Nightfall 最早合法等級係 32（第 4 行要 15 點 Affliction）。Wrack 喺保留 7 點 Demonology、唔 respec 嘅情況下最早係 47 級。60 級共 51 點，最終係 40/7/4（Affliction 40、Demonology 7、Destruction 4）。表入面嘅等級係未計 Legacy 嘅 Talented perk 時嘅最早等級。2026-12-17 發現 41 級點唔到 Shadow Mastery，因為 Affliction 差 1 點先夠 25 點：所以計劃改為 41 級先點 Improved Life Tap 1/2（唔使 respec），再 42–46 級點 Shadow Mastery，48 級之後不變。"
         },
         {
           "type": "callout",
           "tone": "info",
-          "lead": "40 級 respec 選項",
-          "text": "可選：40 級 reset，31 點全放 Affliction，就可以喺 40 級拎到 Wrack（早 7 級）。代價係暫時冇 Unholy Power 同 Demonic Energies，demon 傷害同被治療會減少，之後要再攞返呢 7 點。"
+          "lead": "40 級 respec 選項（已經過咗）",
+          "text": "之前嘅可選方案：40 級 reset，31 點全放 Affliction，就可以喺 40 級拎到 Wrack（早 7 級）。代價係暫時冇 Unholy Power 同 Demonic Energies，demon 傷害同被治療會減少，之後要再攞返呢 7 點。而家已經 43 級，計劃係唔 respec，照上面修正後嘅次序點，47 級拎 Wrack。"
         },
         {
           "type": "subheading",
@@ -248,7 +268,7 @@
     },
     {
       "id": "flow",
-      "heading": "而家嘅打怪 flow（Lv25–29）",
+      "heading": "打怪 flow（Lv 25–29 參考）",
       "blocks": [
         {
           "type": "subheading",
@@ -327,7 +347,7 @@
         },
         {
           "type": "text",
-          "text": "短戰裏面，Bane of Agony 後段最痛嘅 tick 未必打得及；開場加 curse 同 Immolate 會再慢幾個 GCD。Forever 嘅 wand 傷害唔吃 Spell Power，所以 filler 靠把 wand 本身嘅 DPS。而家支 wand 約 20 DPS（Lv 21 item），25 級夠用。"
+          "text": "短戰裏面，Bane of Agony 後段最痛嘅 tick 未必打得及；開場加 curse 同 Immolate 會再慢幾個 GCD。Forever 嘅 wand 傷害唔吃 Spell Power，所以 filler 靠把 wand 本身嘅 DPS。Lv 25 前後用緊嘅 wand 約 20 DPS（Lv 21 item）。"
         },
         {
           "type": "text",
@@ -343,7 +363,7 @@
             "30 級起：學到 Drain Life Rank 3 之後，用 drain 做 filler，取代 wand。滿血就先 Life Tap；怪快死先轉返 wand。",
             "37 級起：Siphon Life 用喺會活夠久嘅怪。",
             "40 級起：Curse of the Elements Rank 3（+8% Magic damage taken）用喺血多嘅怪。",
-            "47 級起（或 40 級 respec 之後）：health 同 mana 都夠、唔使靠 Drain Life 回血時，先用 Wrack。channel 期間 Corruption、Bane of Agony 同 Siphon Life 會跳快一倍。"
+            "47 級起：health 同 mana 都夠、唔使靠 Drain Life 回血時，先用 Wrack。channel 期間 Corruption、Bane of Agony 同 Siphon Life 會跳快一倍。"
           ]
         }
       ]
@@ -432,7 +452,7 @@
             [
               "Gravestone Scepter",
               "BFD 任務 Blackfathom Villainy",
-              "而家最就手嘅升級"
+              "BFD 任務獎勵，Lv 24–32 嗰陣最就手嘅升級"
             ],
             [
               "Dancing Flame",
@@ -458,7 +478,7 @@
         },
         {
           "type": "text",
-          "text": "而家支 wand 約 20 DPS（Lv 21 item），25 級夠用。Forever 嘅 wand 傷害唔吃 Spell Power，升級睇把 wand 本身 DPS。"
+          "text": "Lv 25 前後用緊嘅 wand 約 20 DPS（Lv 21 item）。43 級可以留意 Peacekeeper Wand（Lv 43）。Forever 嘅 wand 傷害唔吃 Spell Power，升級睇把 wand 本身 DPS。"
         }
       ]
     },
@@ -468,14 +488,14 @@
       "blocks": [
         {
           "type": "text",
-          "text": "主號優先頂 Well Rested，再 Talented，然後算 Thrill of Adventure。Bountiful Harvest 留到之後 farm gold 先考慮。而家 Well Rested 已放咗 1 點。每個角色最多用 16 點；整個 Legacy 系統共 65 個 challenge。"
+          "text": "主號優先頂 Well Rested，再 Talented，然後算 Thrill of Adventure。Bountiful Harvest 留到之後 farm gold 先考慮。之前記錄 Well Rested 已放咗 1 點（之後有冇再加，以遊戲內為準）。每個角色最多用 16 點；整個 Legacy 系統共 65 個 challenge。"
         },
         {
           "type": "steps",
           "items": [
             {
               "title": "Well Rested 5/5",
-              "detail": "練級優先攞完。而家已放咗 1 點。"
+              "detail": "練級優先攞完。之前記錄已放咗 1 點。"
             },
             {
               "title": "Talented 5/5",
@@ -654,7 +674,7 @@
   "professions": [
     {
       "title": "Fishing Plan：183 → 225 + Artisan Fishing",
-      "site": "Lv 40 · STV Floating Wreckage 路線圖 · Nat Pagle 任務 · 附 1–300 參考",
+      "site": "Lv 40 起 · STV Floating Wreckage 路線圖 · Nat Pagle 任務 · 附 1–300 參考",
       "href": "professions/fishing.html"
     },
     {
