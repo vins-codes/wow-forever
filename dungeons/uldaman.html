@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex">
+  <title>Uldaman（奧達曼）準備＋攻略 — WoW: Forever</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .gn-floor { margin: 1.2rem 0; }
+    .gn-img img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: var(--radius); }
+    .gn-floor figcaption { color: var(--text); font-size: .95rem; margin-top: 8px; }
+    .gn-flow { padding-left: 1.3rem; }
+    .gn-flow li { margin: .3rem 0; }
+    .src-line { color: var(--muted); font-size: .9rem; }
+    .src-line a { margin-right: .3rem; }
+    h3.sub { color: var(--gold); font-size: 1.05rem; margin: 1.2rem 0 .3rem; }
+    .meta2 { color: var(--muted); }
+    .jump { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: .5rem 0 1rem; }
+    td small { color: var(--muted); }
+  </style>
+</head>
+<body data-dungeon="uldaman">
+  <header class="site">
+    <div class="crumbs"><a href="../index.html">← 攻略速查</a> / <a href="../index.html#dungeons">副本攻略</a> / <a href="legacy-plan.html">Legacy 副本計劃</a></div>
+    <h1>Uldaman（奧達曼）準備＋攻略</h1>
+    <p class="meta">Horde Warlock · Lv 41–51（Group Finder；Wowhead 建議 40–45） · 5 人組隊 · 入口：Badlands（荒蕪之地）The Maker's Terrace 洞口約 44.2, 12.2，portal 喺外洞西端約 35.2, 10.3 · Legacy Master：殺 Archaedas（阿札達斯） · <span class="badge">最後更新 2026-12-25</span></p>
+    <div class="jump"><a href="#prep">準備</a> <a href="#quests">前置＋任務</a> <a href="#map">地圖路線</a> <a href="#bosses">Boss</a> <a href="#wipe">團滅點返入去</a> <a href="#after">打完之後</a> <a href="#gaps">未核實</a></div>
+  </header>
+  <main>
+
+<div class="callout info"><b class="lead">一句話</b>你 Lv 44、要組 5 人隊，唔好計劃 44 級單刷全清。Legacy Master 只計最後 boss <b>Archaedas（阿札達斯）</b>。第一次全清行<b>前門</b>：飛 Kargath（卡加斯），向東北去 The Maker's Terrace 洞口，沿外洞向西行到 portal。入場前接齊 Horde 任務，外洞入面先做 <b>Reclaimed Treasures（尋找寶物）</b>、<b>Solution to Doom（化解災難）</b> 同執 <b>Magenta Fungus Cap（紫色蘑菇）</b>，先入 portal。三個石頭 boss（Ironaya（艾隆納亞）、Obsidian Sentinel（黑曜石哨兵）、Ancient Stone Keeper（古代的石頭看守者））免疫 DoT，改用 Shadow Bolt 同魔杖。打完 Archaedas 唔好即刻走，後面有 <b>Discs of Norgannon（諾甘農圓盤）</b>。</div>
+
+<section id="prep"><h2>1. 準備清單</h2>
+<p>剔咗會記喺你呢部機嘅瀏覽器，換機或者清資料就冇。</p>
+<ul class="checklist" data-key="ul-prep">
+<li><label><input type="checkbox"><span>組好 5 人隊：tank、healer，最好有控場同打斷<small>Method 估計全清約 40–50 分鐘，副本好長。後半段 boss 去到 Lv 44–47，低級隊打最後 boss 會辛苦（wowfwiki 引 Method）。</small></span></label></li>
+<li><label><input type="checkbox"><span>唔好 44 級單刷全清<small>mmonster 估計：喺副本設計等級單刷唔實際，要明顯高過 47 級先值得試，而且佢哋未喺 Forever 試過單刷。有個 Lv 44 Gnome Warlock 經後門只清咗去 Annora（安諾拉）嗰段學 Artisan Enchanting，死咗好多次，冇殺 Archaedas（Reddit r/wowforever）。</small></span></label></li>
+<li><label><input type="checkbox"><span>Orgrimmar：Dran Droffers 接 <b>Necklace Recovery（搜尋項鏈）</b><small>The Drag 約 <code>59.5, 36.6</code>（mmonster 寫 59.5, 36.7）。詳情見第 2 節，部落呢條鏈喺 Forever 會提早停。</small></span></label></li>
+<li><label><input type="checkbox"><span>Undercity：Patrick Garrett 接 <b>Reclaimed Treasures（尋找寶物）</b><small>約 <code>62.5, 48.5</code>。</small></span></label></li>
+<li><label><input type="checkbox"><span>Kargath：Jarkal Mossmeld 接 <b>Uldaman Reagent Run（奧達曼的蘑菇）</b><small>約 <code>2.5, 46.0</code>。要先做完 <b>Badlands Reagent Run（荒蕪之地的試劑）</b>：5 Buzzard Gizzard（禿鷲的胃囊）、10 Crag Coyote Fang（峭壁山狗的牙齒）、5 Rock Elemental Shard（石元素的碎片）。未做完就先做，或者今次唔接呢條。</small></span></label></li>
+<li><label><input type="checkbox"><span>Badlands：Rigglefuzz 接 <b>Power Stones（能量石）</b>；Theldurin the Lost 接 <b>Solution to Doom（化解災難）</b><small>Rigglefuzz 約 <code>42.5, 52.7</code>（Valley of Fangs）。Theldurin the Lost 約 <code>51.5, 76.5</code>（南面 Agmond's End）。</small></span></label></li>
+<li><label><input type="checkbox"><span>Soul Shard、Healthstone、Soulstone<small>我嘅建議：Soulstone 入場前放喺 healer 身上。Healthstone 留俾 Archaedas 尾段。</small></span></label></li>
+<li><label><input type="checkbox"><span>修好裝備、清袋位、帶食物同水<small>副本長，外洞同入面都會執任務物品。</small></span></label></li>
+<li><label><input type="checkbox"><span>留任務欄位俾入面先開始嘅任務<small>Archaedas 後面嘅 Discs of Norgannon 會開 The Platinum Discs（白金圓盤）。</small></span></label></li>
+<li><label><input type="checkbox"><span>讀咗第 5 節「團滅點返入去」</span></label></li>
+</ul>
+<h3 class="sub">入場資料</h3>
+<div class="table-wrap"><table><thead><tr><th>項目</th><th>內容</th></tr></thead><tbody>
+<tr><td>等級</td><td>Group Finder／client：41–51（Icy Veins、WarcraftMaps、wowfwiki、Method）。Wowhead 建議 40–45。30 級起可以入場（WarcraftMaps、wowfwiki），但 boss 由 Lv 40 去到 Archaedas Lv 47。</td></tr>
+<tr><td>前門</td><td>洞口喺 Badlands 北面 The Maker's Terrace，約 <code>44.2, 12.2</code>（mmonster、WarcraftMaps、Forever Codex 地圖標記）。入洞之後沿外洞向西，portal 喺西端約 <code>35.2, 10.3</code>（WarcraftMaps、ForeverSpec；wowfwiki 叫呢點做鬼魂入口點）。兩個座標係唔同位置：一個係洞口，一個係入面嘅 portal。Legacy 計劃頁寫嘅約 45, 12 係 Spyglass 嘅洞口位置，同 44.2, 12.2 差唔多。</td></tr>
+<tr><td>後門</td><td>Dustwind Gulch 約 <code>65.5, 43.3</code>（mmonster）。Method 同 wowfwiki 將地名串做 Dustwing Gulch。後門會跳過前面嘅任務同 Ironaya，第一次全清行前門。</td></tr>
+<tr><td>Key</td><td>入場唔使 key。<b>Staff of Prehistoria（史前法杖）</b>只係開 Ironaya 間房，唔係入場條件。</td></tr>
+<tr><td>陣營</td><td><b>The Lost Dwarves（失蹤的矮人）</b>對 Alliance 友善，對 Horde 係敵人，所以 Horde 要打（Wowhead、Icy Veins、Method）。</td></tr>
+<tr><td>Reset</td><td>2026-11-20 起每個副本每小時最多 reset 同入場 5 次（wowfwiki 引 Blizzard hotfix）。</td></tr>
+</tbody></table></div>
+<h3 class="sub">點去前門</h3>
+<ol class="steps">
+<li><b>飛去 Kargath</b><span>Kargath 飛行點約 <code>4.1, 44.9</code>。未開飛行點：Method 建議由 Tanaris 嘅 Steamwheedle Port 搭船去 Riverglades 嘅 Powderfuse，向西經過 Twilight's Shroud，再向北入 Badlands。</span></li>
+<li><b>喺 Kargath 睇 Jarkal Mossmeld</b><span>如果 Badlands Reagent Run 已完成，接 Uldaman Reagent Run。</span></li>
+<li><b>向東北行去 The Maker's Terrace 洞口</b><span><code>/way Badlands 44.2 12.2</code>。</span></li>
+<li><b>入洞，沿外洞向西行到 portal</b><span><code>/way Badlands 35.2 10.3</code>。外洞唔屬於副本，路上做第 2 節嘅外洞任務。</span></li>
+</ol>
+</section>
+
+<section id="quests"><h2>2. 前置任務鏈＋副本任務（Horde）</h2>
+<div class="callout warning"><b class="lead">重點</b>部落項鍊鏈喺 Forever 會提早停：mmonster 寫明 <b>Necklace Recovery, Take 3（項鏈任務的終結）</b>係部落最後一步，Classic 之後嗰步先會俾 <b>Jarkal's Enhancing Necklace</b>，Forever 冇呢一步，所以部落做完都冇項鍊。Wowhead 攻略仍然寫最後會得到 Jarkal's Enhancing Necklace，兩個來源唔同。做呢條鏈主要係經驗，唔好預期有項鍊。</div>
+
+<h3 class="sub">A. 入場前接嘅任務</h3>
+<div class="table-wrap"><table><thead><tr><th>任務</th><th>喺邊接／要做乜</th><th>獎勵</th></tr></thead><tbody>
+<tr><td><b>Necklace Recovery（搜尋項鏈）</b><br><small>Horde · 37 級起</small></td><td>Dran Droffers，Orgrimmar The Drag 約 <code>59.5, 36.6</code>（ForeverSpec、mmonster）。要喺 Uldaman 挖掘場搵 <b>Shattered Necklace（破碎的項鏈）</b>，Stonevault trogg 同 Shadowforge dwarf 會掉，外洞都可能掉（ForeverSpec）。Wowhead 同 Method 就寫呢條任務由掉落嘅 Shattered Necklace 開始。如果 Dran 度接唔到，就留意有冇執到條項鍊。</td><td>之後接 Necklace Recovery, Take 2（搜尋項鏈，再來一次）。</td></tr>
+<tr><td><b>Reclaimed Treasures（尋找寶物）</b><br><small>Horde · 33 級起</small></td><td>Patrick Garrett，Undercity 約 <code>62.5, 48.5</code>。箱喺外洞 <b>South Common Hall</b>，約 <code>34.2, 18.6</code>，喺 portal 之前（ForeverSpec）。面向前門 portal 時，呢個 hall 喺左邊，有 trogg 圍住個箱（Wowhead）。</td><td>60s，Undercity 聲望（Wowhead）。</td></tr>
+<tr><td><b>Uldaman Reagent Run（奧達曼的蘑菇）</b><br><small>Horde · 36 級起 · 要先做 Badlands Reagent Run</small></td><td>Jarkal Mossmeld，Kargath 約 <code>2.5, 46.0</code>。收集 <b>12 Magenta Fungus Cap（紫色蘑菇）</b>，外洞同副本入面都有，mmonster 話大部分喺外洞。</td><td>Restorative Potion（滋補藥水）、55s（Wowhead）。</td></tr>
+<tr><td><b>Power Stones（能量石）</b><br><small>雙方 · 30 級起</small></td><td>Rigglefuzz，Badlands 約 <code>42.5, 52.7</code>。要 <b>8 Dentrium Power Stone（德提亞姆能量石）</b>同 <b>8 An'Alleum Power Stone（安納洛姆能量石）</b>。副本外挖掘場嘅 Shadowforge dwarf 都會掉（Wowhead、ForeverSpec）。</td><td>揀一：Energized Stone Circle（能量石環）、Duracin Bracers（杜拉辛護腕）、Everlast Boots（持久長靴）、Charged Leather Bracers（ForeverSpec、mmonster）。</td></tr>
+<tr><td><b>Solution to Doom（化解災難）</b><br><small>雙方 · 30 級起</small></td><td>Theldurin the Lost，Badlands 南面約 <code>51.5, 76.5</code>。攞 <b>Tablet of Ryun'eh（雷烏納石板）</b>，喺外洞 Ancient Chest。ForeverSpec 寫外洞 Ancient Chest 喺 Badlands <code>39.3, 18.8</code>，portal 之前。Wowhead 就寫 Sealed Hall 喺副本外 <code>53, 61</code>，兩個座標差好遠，見第 7 節。</td><td>揀一：Doomsayer's Robe（末日預言者長袍）、Doomcaller's Pants（厄運召喚者的束褲）、Fists of Impending Doom。Wowhead 提醒 Doomsayer's Robe 有負 stamina。</td></tr>
+</tbody></table></div>
+
+<h3 class="sub">B. 副本入面繼續嘅部落項鍊鏈</h3>
+<div class="table-wrap"><table><thead><tr><th>步驟</th><th>要做乜</th></tr></thead><tbody>
+<tr><td><b>Necklace Recovery, Take 2（搜尋項鏈，再來一次）</b></td><td>交咗 Necklace Recovery 之後喺 Dran Droffers 接。入副本搵 <b>Remains of a Paladin</b>：打完 Revelosh（魯維羅什）之後，屍體喺佢後面間房（Wowhead）。攞 Untranslated Journal（未翻譯的日記）。</td></tr>
+<tr><td><b>Translating the Journal</b><br><small>台服譯名未核實</small></td><td>將日記交俾 Kargath 嘅 Jarkal Mossmeld，佢翻譯（mmonster、ForeverSpec）。</td></tr>
+<tr><td><b>Find the Gems and Power Source</b><br><small>台服譯名未核實</small></td><td>Jarkal Mossmeld 接。三粒寶石加能量源：<b>Shattered Necklace Ruby</b> 喺 Galgann Firehammer（加加恩·火錘）間房嘅 Shadowforge Cache；<b>Shattered Necklace Topaz</b> 喺 Dig Two、Lost Dwarves 同一間房嘅瓮；<b>Shattered Necklace Sapphire</b> 由 Grimlok（格瑞姆洛克）掉；<b>Shattered Necklace Power Source</b> 由 Archaedas 掉（Wowhead、mmonster）。</td></tr>
+<tr><td><b>Deliver the Gems（運送寶石）</b> → <b>Necklace Recovery, Take 3（項鏈任務的終結）</b></td><td>交俾 Jarkal 之後去 Orgrimmar 交 Dran Droffers，再返 Kargath。mmonster：Take 3 係部落最後一步，冇 Jarkal's Enhancing Necklace。</td></tr>
+</tbody></table></div>
+
+<h3 class="sub">C. 副本入面先開始嘅任務</h3>
+<div class="table-wrap"><table><thead><tr><th>任務</th><th>喺邊接／要做乜</th><th>獎勵</th></tr></thead><tbody>
+<tr><td><b>The Platinum Discs（白金圓盤）</b><br><small>雙方 · 40 級起</small></td><td>殺咗 Archaedas 之後，後面房間有 <b>Discs of Norgannon（諾甘農圓盤）</b>。聽完 Lore Keeper of Norgannon 講嘅內容，再啟動圓盤（ForeverSpec、mmonster）。部落之後將迷你白金圓盤交俾 <b>Thunder Bluff（雷霆崖）</b>嘅 <b>Sage Truthseeker</b>，約 <code>34.5, 47.6</code>（mmonster）。</td><td>Wowhead：5 Superior Healing Potion（超強治療藥水）或 5 Greater Mana Potion（強效法力藥水），加 <b>Thawpelt Sack（軟皮袋）</b>，14 格袋。</td></tr>
+</tbody></table></div>
+<p class="src-line">同你無關：Alliance 任務包括 The Lost Dwarves、The Hidden Chamber、Agmond's Fate、The Lost Tablets of Will 同 Alliance 版項鍊鏈。法師任務 Power in Uldaman 要 Obsidian Sentinel 掉嘅 Obsidian Power Source。</p>
+</section>
+
+<section id="map"><h2>3. 副本地圖同路線</h2>
+<p class="src-line">地圖係 Method 嘅 Forever Uldaman 攻略圖：第一張係 portal 前嘅外洞，第二張係副本主層，第三張係最底嘅 Khaz'goroth's Seat。圖上骷髏頭係 Method 標嘅位置，我冇另外改圖。</p>
+<figure class="gn-floor"><div class="gn-img"><img loading="lazy" src="img/uldaman-outer-cave.webp" width="1200" height="800" alt="Uldaman 外洞地圖：上面係洞口同 Excavation Center，左邊有 Dig One 同 Common South Hall，下面有 North Common Hall，右邊有 The Sealed Hall"></div><figcaption>外洞（portal 之前，唔屬於副本）。South Common Hall 有 Reclaimed Treasures 嘅箱。The Sealed Hall 係 Wowhead 講 Solution to Doom 石板嘅地方。原圖：Method。</figcaption></figure>
+<figure class="gn-floor"><div class="gn-img"><img loading="lazy" src="img/uldaman-map.webp" width="1200" height="800" alt="Uldaman 副本主層：東面 Hall of the Keepers，南面 Dig Two，西面 Map Chamber 同 Echomok Cavern，北面 Temple Hall、Dig Three、The Stone Vault 同 Hall of the Crafters"></div><figcaption>副本主層。前門 portal 喺 Hall of the Keepers 東面；後門喺 Echomok Cavern 西面。原圖：Method。</figcaption></figure>
+<figure class="gn-floor"><div class="gn-img"><img loading="lazy" src="img/uldaman-khazgoroth.webp" width="1200" height="800" alt="Uldaman 最底層 Khaz'goroth's Seat，Archaedas 所在嘅圓形房間"></div><figcaption>最底層 Khaz'goroth's Seat，Archaedas（阿札達斯）喺呢度。原圖：Method。</figcaption></figure>
+<h3 class="sub">路線（跟 boss 次序）</h3>
+<ol class="gn-flow">
+<li><b>外洞 → 前門 portal</b>：先做 South Common Hall 嘅 Reclaimed Treasures、Ancient Chest 嘅 Solution to Doom，同埋執紫色蘑菇。</li>
+<li><b>Hall of the Keepers：Revelosh（魯維羅什）</b>：portal 入到嚟東端 Dig One，長廳向西。Revelosh 身邊有兩隻 Stonevault Rockchewer。佢後面間房有 Remains of a Paladin。</li>
+<li><b>Dig Two：The Lost Dwarves（失蹤的矮人）</b>：南面，Horde 要打。後面枱上個箱有 Gni'kiv Medallion（尼基夫徽章）。如果想打 Ironaya，同一個角色要攞齊呢個徽章同 Revelosh 掉嘅 The Shaft of Tsol（索爾之杖）。</li>
+<li><b>Map Chamber：Ironaya（艾隆納亞）</b>，可選。合成 Staff of Prehistoria（史前法杖），放喺城市模型旁邊嘅 keystone 先開到門。</li>
+<li><b>Echomok Cavern：Obsidian Sentinel（黑曜石哨兵）</b>：喺後門旁邊。由前門入嘅隊可以唔打佢，除非有法師要任務物品（mmonster）。Annora（安諾拉）係 Artisan Enchanting 訓練師，喺 Map Chamber 同 Temple Hall 之間，後門過去比較近（Wowhead）。</li>
+<li><b>Temple Hall：Ancient Stone Keeper（古代的石頭看守者）</b>：佢喺廳入面巡邏，先清周圍小怪（Method）。</li>
+<li><b>Dig Three：Galgann Firehammer（加加恩·火錘）</b>：項鍊紅寶石喺佢間房。</li>
+<li><b>The Stone Vault：Grimlok（格瑞姆洛克）</b>：項鍊藍寶石喺佢身上。</li>
+<li><b>Hall of the Crafters → Khaz'goroth's Seat：Archaedas（阿札達斯）</b>。打完留低做 Discs of Norgannon。</li>
+</ol>
+<p class="src-line">client 嘅 encounter 次序係 Revelosh、The Lost Dwarves、Ironaya、Obsidian Sentinel、Ancient Stone Keeper、Galgann Firehammer、Grimlok、Archaedas（wowfwiki）。Wowhead 就先寫 Lost Dwarves 再寫 Revelosh。實際邊個先行，跟隊長同地圖。</p>
+</section>
+
+<section id="bosses"><h2>4. Boss 同打法</h2>
+<div class="table-wrap"><table><thead><tr><th>Boss</th><th>點打（Forever 來源）</th><th>Warlock 提示</th></tr></thead><tbody>
+<tr><td><b>Revelosh</b><br><small>魯維羅什 · Lv 40</small></td><td>同兩隻 Stonevault Rockchewer 一齊拉，分唔開。Rockchewer 低血會 Enrage。控一隻，或者先殺 Revelosh 再殺小怪（Method）。打斷 <b>Chain Lightning</b>（Wowhead）。</td><td>我嘅建議：唔好將 DoT 放晒喺 Rockchewer 身上令佢提早 Enrage，除非隊決定先殺小怪。</td></tr>
+<tr><td><b>The Lost Dwarves</b><br><small>失蹤的矮人 · Horde 先要打 · Baelog（巴爾洛戈）Lv 41、Eric "The Swift"（埃瑞克）Lv 40、Olaf（奧拉夫）Lv 40</small></td><td>Baelog 會射擊；Eric 用 Intercept 昏迷人；Olaf 嘅 Shield Slam 昏迷 tank 2 秒。三個都可以控。Method 建議控 Eric，或者全隊企喺 tank 身邊令佢用唔到 Intercept。Wowhead 就建議控 Baelog，tank 拉 Olaf，先殺 Eric。</td><td>我嘅建議：Fear 要小心，驚佢跑去引其他怪。跟隊長講好控邊個。</td></tr>
+<tr><td><b>Ironaya</b><br><small>艾隆納亞 · Lv 40 · 可選 · 免疫 DoT</small></td><td>要 Staff of Prehistoria 先開到。高護甲、高血，免疫 DoT，會擊退。<b>Arcing Smash</b> 打前面扇形，tank 背向牆、面向離開隊伍。<b>War Stomp</b> 係擊退，遠程同 healer 企遠（Wowhead、Method）。Method：Forever 嘅擊退會減仇恨，tank 要準備嘲諷。</td><td>改用 <b>Shadow Bolt</b> 同魔杖，唔好靠 DoT。</td></tr>
+<tr><td><b>Obsidian Sentinel</b><br><small>黑曜石哨兵 · 後門旁邊 · 免疫 DoT</small></td><td>66% 同 33% 血會分別出兩隻非精英 Obsidian Shard（黑曜石碎片）。先殺碎片，再打 boss（Wowhead、Icy Veins）。11 月 23 日 hotfix 之後佢先正常掉裝備（wowfwiki）。</td><td>改用 Shadow Bolt 同魔杖。碎片可以用 DoT 或範圍技清。</td></tr>
+<tr><td><b>Ancient Stone Keeper</b><br><small>古代的石頭看守者 · Lv 44 · 免疫 DoT</small></td><td>先清佢周圍小怪。<b>Sand Storms</b> 會沉默同減速打中嘅人，行出沙塵（Method、Wowhead）。</td><td>改用 Shadow Bolt 同魔杖。見到沙塵就行開。</td></tr>
+<tr><td><b>Galgann Firehammer</b><br><small>加加恩·火錘 · 身邊兩個 Shadowforge Geologist</small></td><td>三個一齊有好多火焰範圍傷害。控一個 Geologist，殺另一個，再殺返被控嗰個，最後打 Galgann。有人可以驅散就驅散 <b>Amplify Flames</b>。遠程離開 <b>Fire Nova</b>（Wowhead、Method）。</td><td>我嘅建議：行出地上嘅火焰，留意自己血。</td></tr>
+<tr><td><b>Grimlok</b><br><small>格瑞姆洛克 · 身邊 Stonevault Geomancer、Stonevault Brawler、Jadespine Basilisk</small></td><td>Icy Veins 同 Wowhead：先殺 Grimlok，避免佢放群體 <b>Shrink</b>，之後殺 Geomancer。Method 就建議先殺 basilisk，因為 Crystalline Slumber 會昏迷 15 秒。兩個講法唔同。</td><td>我嘅建議：跟隊長叫嘅目標。basilisk 開 Reflection 反彈法術嗰陣停手（Method 小怪段）。</td></tr>
+<tr><td><b>Archaedas</b><br><small>阿札達斯 · Lv 47 · <span class="badge">Legacy</span></small></td><td>清晒圓形房間，用中間嘅 pedestal 喚醒佢（mmonster）。<b>Ground Tremor</b> 昏迷附近嘅人，遠程企遠。戰鬥中會喚醒非精英小怪，快手清。20% 血會出 4 隻精英小怪，佢死咗呢啲小怪都會死，所以尾段集中打佢（Wowhead、Icy Veins）。Method：44 級或以下，可以叫一個遠程將佢拉上上一層房間，爭取喺小怪追到之前由 20% 打到 0。</td><td>我嘅建議：企遠避開 Ground Tremor，DoT 照放，尾段用 Healthstone。拉上樓梯係 Method 嘅建議，要隊長決定。</td></tr>
+</tbody></table></div>
+<h3 class="sub">值得留意嘅小怪</h3>
+<ul class="plain">
+<li><b>Stonevault Oracle</b>：會 Healing Wave，會放 Lava Spout Totem。先殺佢，圖騰一出就拆（Method）。</li>
+<li><b>Jadespine Basilisk（玉脊蜥蜴）</b>：Reflection 反彈法術 5 秒；Crystalline Slumber 昏迷 15 秒，有人可以驅散就即刻驅散（Method）。</li>
+<li><b>Shadowforge Darkcaster</b>：Spell Bomb 令目標 10 秒內每次施法受 300+ 傷害，當沉默處理，停手等佢完（Wowhead）。</li>
+<li><b>Shadowforge Relic Hunter</b>：打斷 Heal；佢嘅 Silence 係即時、維持 6 秒（Method）。</li>
+<li><b>Earthen 組合</b>：後面會五隻或以上一組，先殺施法嘅（Wowhead）。Earthen Sculptor 嘅 Flame Buffet 會越疊越痛（Method）。</li>
+<li><b>Shadowforge Darkcaster 以外</b>：好多怪低血會逃跑叫人，準備減速（Wowhead）。</li>
+</ul>
+<h3 class="sub">Warlock 值得留意嘅掉落</h3>
+<div class="table-wrap"><table><thead><tr><th>物品</th><th>邊度掉</th><th>數值</th></tr></thead><tbody>
+<tr><td><b>Grimlok's Tribal Vestments</b></td><td>Grimlok（格瑞姆洛克）</td><td>布胸，要 Lv 42：+5 Int、+14 Spi、+10 Sta、+10 spell damage（MetaBot Forever）。</td></tr>
+<tr><td><b>Stoneweaver Leggings</b></td><td>Ironaya（艾隆納亞）</td><td>布腿，要 Lv 37：+12 Spi、+9 Sta、+8 Int、+7 spell damage（GameMaps Forever；wowsrc 同樣數值）。Ironaya 係可選 boss。</td></tr>
+<tr><td><b>White Obsidian Wand</b></td><td>Obsidian Sentinel（黑曜石哨兵）</td><td>魔杖，要 Lv 39：法術傷害同治療 +6（Wowhead Forever）。石頭 boss 改用魔杖時用得著，但加得唔多。</td></tr>
+<tr><td><b>Revelosh's Gloves</b></td><td>Revelosh（魯維羅什）</td><td>布手，要 Lv 37，MetaBot 列嘅 Forever 數值只有 38 armor，冇屬性。</td></tr>
+<tr><td>Flameseer Mantle</td><td>Galgann Firehammer（加加恩·火錘）</td><td>布肩，要 Lv 42：+10 Spi、火焰傷害 +14（MetaBot）。係火焰傷害，唔係暗影。</td></tr>
+<tr><td>Miner's Hat of the Deep</td><td>小怪（Icy Veins 列做 trash）</td><td>布頭：+7 Sta、+17 Int、spell power +12（wowsrc）。</td></tr>
+</tbody></table></div>
+<p class="src-line">冇公佈穩定掉率可以當保證。Archaedas 嘅 The Rockpounder、Stoneslayer 係力量武器，唔啱你。</p>
+</section>
+
+<section id="wipe"><h2>5. 團滅點返入去（wipe recovery）</h2>
+<div class="callout info"><b class="lead">一句話</b>全隊死晒：<b>Release Spirit</b>（唔好解散隊）→ 用鬼魂由 Spirit Healer 跑返入口 → 入 portal 就返到副本。Wowhead：由 Spirit Healer 跑返副本，入 instance 嗰陣先取回屍體。最近嘅 Spirit Healer，mmonster 報 Badlands 約 <b>56.9, 24.5</b>。</div>
+<div class="callout warning"><b class="lead">注意</b>喺副本入面死，會唔會一定喺 56.9, 24.5 出現，<b>未有 Forever 報告</b>（mmonster）。死咗先開地圖，睇鬼魂喺邊，再揀返前門定後門。第一次全清通常由前門返。如果已經打到西面後半段，mmonster 話後門會近啲，但後門會跳過前面。</div>
+<h3 class="sub">路線圖</h3>
+<div class="gn-legend" style="display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.9rem;color:var(--muted);margin:.4rem 0 .8rem">
+  <span><b style="color:#e0503f">S</b>＝Spirit Healer（約 56.9, 24.5）</span>
+  <span><b style="color:#6fbf73">E</b>＝前門洞口，The Maker's Terrace（44.2, 12.2）</span>
+  <span><b style="color:#5ac8e6">P</b>＝前門 portal，外洞西端（35.2, 10.3）</span>
+  <span><b style="color:#be8cf0">B</b>＝後門，Dustwind Gulch（65.5, 43.3）</span>
+  <span><b style="color:#f0b323">金線＋箭咀</b>＝由 Spirit Healer 去前門洞口</span>
+  <span><b style="color:#5ac8e6">藍虛線</b>＝洞口入外洞去 portal</span>
+  <span><b style="color:#be8cf0">紫虛線</b>＝由 Spirit Healer 去後門</span>
+</div>
+<figure class="gn-floor"><div class="gn-img"><img loading="lazy" src="img/uldaman-wipe-route.webp" width="1383" height="1041" alt="Badlands 地圖北部：由 Spirit Healer 約 56.9, 24.5 向西北去 Uldaman 前門洞口 44.2, 12.2，再入外洞去 portal 35.2, 10.3；另一條虛線向東南去後門 65.5, 43.3"></div><figcaption>Badlands（荒蕪之地）遊戲內區域地圖（Forever Codex，Forever client 美術，build 1.60.2.71567），北部放大 3 倍，邊緣數字係地圖座標百分比。S、E、P、B 按上面座標放。金線、藍虛線同紫虛線係我按地圖地形畫嘅大概走法，唔係精確 pathing。副本入面死之後鬼魂實際喺邊個 Spirit Healer 出現，未有 Forever 報告；如果唔係 S，就由你見到嘅位置跑去入口。</figcaption></figure>
+<h3 class="sub">點行</h3>
+<ol class="steps">
+<li><b>Release Spirit，唔好解散隊</b><span>全隊一齊 release。</span></li>
+<li><b>開地圖，確認鬼魂喺邊</b><span>如果喺 S（約 56.9, 24.5），跟金線向西北去前門洞口。</span></li>
+<li><b>入洞口，沿外洞向西去 portal</b><span>設 <code>/way Badlands 44.2 12.2</code>，入洞後改 <code>/way Badlands 35.2 10.3</code>。</span></li>
+<li><b>行入 portal</b><span>Wowhead：入 instance 嗰陣取回屍體。鬼魂入副本即復活係一般做法，Uldaman 頁冇再逐點寫。</span></li>
+<li><b>如果改行後門</b><span>由 S 向東南去 <code>/way Badlands 65.5 43.3</code>（紫虛線）。後門入到西面，會跳過前面。</span></li>
+</ol>
+<pre><code>/way Badlands 56.9 24.5   -- Spirit Healer（mmonster；入面死會唔會喺呢度出現未有報告）
+/way Badlands 44.2 12.2   -- 前門洞口，The Maker's Terrace
+/way Badlands 35.2 10.3   -- 前門 portal，外洞西端
+/way Badlands 65.5 43.3   -- 後門，Dustwind Gulch</code></pre>
+<h3 class="sub">開波前同隊友講好</h3>
+<ul class="plain">
+<li><b>邊個帶路</b>：入面路多，揀識路嘅人帶。</li>
+<li><b>未死晒</b>：有人活住就叫佢救。Priest、Shaman 好早有復活；Paladin 要做任務；Druid 只有戰鬥中復活（Wowhead）。你事前喺 healer 身上放 <b>Soulstone</b>。</li>
+<li><b>石頭 boss</b>：提前提醒自己，Ironaya、Obsidian Sentinel、Ancient Stone Keeper 免疫 DoT。</li>
+</ul>
+<p class="src-line">來源：<a href="https://www.wowhead.com/forever/guide/uldaman-dungeon-overview-location-rewards" target="_blank" rel="noopener noreferrer">Wowhead Forever：Death and Wipe Recovery</a> · <a href="https://mmonster.co/wow-forever/guides/dungeons/uldaman" target="_blank" rel="noopener noreferrer">mmonster：After a wipe</a> · <a href="https://forever-codex.com/map/badlands/" target="_blank" rel="noopener noreferrer">Forever Codex：Badlands 地圖</a></p>
+</section>
+
+<section id="after"><h2>6. 打完之後提醒</h2>
+<ul class="checklist" data-key="ul-after">
+<li><label><input type="checkbox"><span>殺咗 Archaedas 之後留低，做 Discs of Norgannon 嘅 The Platinum Discs<small>之後交 Thunder Bluff 嘅 Sage Truthseeker，約 <code>34.5, 47.6</code>。獎勵有 14 格 Thawpelt Sack（Wowhead）。</small></span></label></li>
+<li><label><input type="checkbox"><span>Legacy Master：Uldaman 計殺 Archaedas（阿札達斯）<small>打完先去 <a href="legacy-plan.html">Legacy 副本計劃</a> 自己剔。呢頁唔會幫你剔。</small></span></label></li>
+<li><label><input type="checkbox"><span>交外洞任務：Reclaimed Treasures 返 Undercity 交 Patrick Garrett；Solution to Doom 交 Theldurin the Lost；Power Stones 交 Rigglefuzz；Uldaman Reagent Run 交 Kargath 嘅 Jarkal Mossmeld</span></label></li>
+<li><label><input type="checkbox"><span>項鍊鏈如果做到 Take 3，唔好預期有 Jarkal's Enhancing Necklace<small>mmonster 話 Forever 部落鏈停喺呢度。Wowhead 仍然寫有呢條項鍊，以遊戲內為準。</small></span></label></li>
+<li><label><input type="checkbox"><span>比較 Grimlok's Tribal Vestments、Stoneweaver Leggings、White Obsidian Wand 同你現有裝備<small>睇 tooltip 再決定。</small></span></label></li>
+</ul></section>
+
+<section id="gaps"><h2>7. 資料缺口／未核實</h2>
+<ul class="plain">
+<li><b>副本入面死之後嘅 Spirit Healer</b>：mmonster 話最近嘅係約 56.9, 24.5，但入面團滅會唔會喺呢度出現，未有 Forever 報告。Forever Codex 列嘅 56.7, 23.7 標明係 Classic 位置，所以冇用。</li>
+<li><b>Solution to Doom 個箱</b>：ForeverSpec 寫外洞 Ancient Chest，Badlands 39.3, 18.8。Wowhead 寫 Sealed Hall，副本外 53, 61。兩個座標對唔上，入到外洞用地圖同任務提示搵 Ancient Chest。</li>
+<li><b>Necklace Recovery 點開始</b>：ForeverSpec 同 mmonster 寫去 Dran Droffers 接。Wowhead 同 Method 寫由掉落嘅 Shattered Necklace 開始。</li>
+<li><b>部落項鍊獎勵</b>：mmonster 話 Take 3 之後冇 Jarkal's Enhancing Necklace。Wowhead 仍然寫最後有呢條項鍊。</li>
+<li><b>入口座標</b>：洞口 44.2, 12.2，portal 35.2, 10.3。Spyglass 寫約 45, 12，係洞口附近。</li>
+<li><b>後門地名</b>：Dustwind Gulch（mmonster、Wowhead、Forever Codex）對 Dustwing Gulch（Method、wowfwiki）。</li>
+<li><b>等級</b>：Group Finder 41–51，Wowhead 建議 40–45。</li>
+<li><b>Grimlok 擊殺次序</b>：Icy Veins／Wowhead 先殺 Grimlok；Method 先殺 basilisk。</li>
+<li><b>台服譯名</b>：副本 奧達曼（Forever client Map／AreaTable）。Boss：魯維羅什、失蹤的矮人、艾隆納亞、黑曜石哨兵、古代的石頭看守者、加加恩·火錘、格瑞姆洛克、阿札達斯（Forever client DungeonEncounter）。巴爾洛戈、埃瑞克、奧拉夫、安諾拉、諾甘農圓盤（Wowhead Forever TW）。任務：搜尋項鏈、尋找寶物、奧達曼的蘑菇、能量石、化解災難、白金圓盤（Wowhead Forever TW）。Translating the Journal、Find the Gems and Power Source 嘅台服譯名未核實，所以只寫英文。</li>
+<li>mmonster 同 WarcraftMaps 有部分打法標明來自 Classic，呢頁冇用嗰啲段落，打法跟 Wowhead、Icy Veins、Method 嘅 Forever 頁。</li>
+<li>Warlock 提示入面寫「我嘅建議」嗰啲係我按一般 WoW 經驗寫，唔係 Forever 來源。</li>
+</ul></section>
+
+<p class="src-line">來源（只用 Forever 專用來源）：<a href="https://www.wowhead.com/forever/guide/uldaman-dungeon-overview-location-rewards" target="_blank" rel="noopener noreferrer">Wowhead Forever：Uldaman 攻略</a> · <a href="https://www.wowhead.com/forever/tw/guide/uldaman-dungeon-overview-location-rewards" target="_blank" rel="noopener noreferrer">Wowhead Forever TW（中文名）</a> · <a href="https://foreverspec.com/zh/dungeons/uldaman/quests/" target="_blank" rel="noopener noreferrer">ForeverSpec：奧達曼任務</a> · <a href="https://www.icy-veins.com/wow-forever/uldaman-guide" target="_blank" rel="noopener noreferrer">Icy Veins：Uldaman</a> · <a href="https://www.method.gg/wow-forever/dungeons/uldaman" target="_blank" rel="noopener noreferrer">Method：Uldaman（地圖）</a> · <a href="https://mmonster.co/wow-forever/guides/dungeons/uldaman" target="_blank" rel="noopener noreferrer">mmonster：Uldaman</a> · <a href="https://wowfwiki.com/wiki/Uldaman" target="_blank" rel="noopener noreferrer">wowfwiki：Uldaman</a> · <a href="https://warcraftmaps.com/guides/uldaman-guide" target="_blank" rel="noopener noreferrer">WarcraftMaps：Uldaman</a> · <a href="https://forever-codex.com/map/badlands/" target="_blank" rel="noopener noreferrer">Forever Codex：Badlands</a> · <a href="https://www.wowhead.com/forever/item=274425" target="_blank" rel="noopener noreferrer">Wowhead：White Obsidian Wand</a> · <a href="https://metabot.gg/en/wow-forever/items/grimloks-tribal-vestments" target="_blank" rel="noopener noreferrer">MetaBot：Grimlok's Tribal Vestments</a> · <a href="https://www.reddit.com/r/wowforever/comments/1y97ub5/i_solod_part_of_uldaman_for_artisan_enchanting_at/" target="_blank" rel="noopener noreferrer">Reddit：Lv 44 Warlock 單刷部分 Uldaman</a></p>
+  </main>
+  <footer class="site">
+    資料整理於 2026-12-25，只用 Forever 專用來源。遊戲資料以遊戲內為準。
+  </footer>
+  <a class="top" href="#" aria-label="回到頂部">↑ 頂部</a>
+  <script src="dungeon.js"></script>
+</body>
+</html>

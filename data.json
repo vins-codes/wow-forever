@@ -635,6 +635,12 @@
       "site": "Horde Warlock · Lv 40–45 · Riverglades 山洞入口約 37.5, 37.5 · 殺 Overlord Mugg（霸主馬戈）",
       "href": "dungeons/kroldok-stronghold.html",
       "wipe": "full"
+    },
+    {
+      "title": "Uldaman（奧達曼）準備＋攻略",
+      "site": "Horde Warlock · Lv 41–51 · Badlands 前門洞口約 44.2, 12.2 · 殺 Archaedas（阿札達斯）",
+      "href": "dungeons/uldaman.html",
+      "wipe": "full"
     }
   ],
   "sources": [
