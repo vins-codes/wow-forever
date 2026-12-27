@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex">
+  <title>Zul'Farrak（祖爾法拉克）準備＋攻略 — WoW: Forever</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .gn-floor { margin: 1.2rem 0; }
+    .gn-img img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: var(--radius); }
+    .gn-floor figcaption { color: var(--text); font-size: .95rem; margin-top: 8px; }
+    .gn-flow { padding-left: 1.3rem; }
+    .gn-flow li { margin: .3rem 0; }
+    .src-line { color: var(--muted); font-size: .9rem; }
+    .src-line a { margin-right: .3rem; }
+    h3.sub { color: var(--gold); font-size: 1.05rem; margin: 1.2rem 0 .3rem; }
+    .meta2 { color: var(--muted); }
+    .jump { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: .5rem 0 1rem; }
+    td small { color: var(--muted); }
+  </style>
+</head>
+<body data-dungeon="zulfarrak">
+  <header class="site">
+    <div class="crumbs"><a href="../index.html">← 攻略速查</a> / <a href="../index.html#dungeons">副本攻略</a> / <a href="legacy-plan.html">Legacy 副本計劃</a></div>
+    <h1>Zul'Farrak（祖爾法拉克）準備＋攻略</h1>
+    <p class="meta">Horde Warlock · Lv 44–54（Group Finder） · 5 人組隊 · 入口：Tanaris（塔納利斯）西北，城門約 38.7, 19.9 · Legacy Master：殺 Chief Ukorz Sandscalp（烏克茲·沙頂） · <span class="badge">最後更新 2026-12-27</span></p>
+    <div class="jump"><a href="#prep">準備</a> <a href="#quests">前置＋任務</a> <a href="#map">地圖路線</a> <a href="#bosses">Boss</a> <a href="#wipe">團滅點返入去</a> <a href="#after">打完之後</a> <a href="#gaps">未核實</a></div>
+  </header>
+  <main>
+
+<div class="callout info"><b class="lead">一句話</b>你 Lv 45，副本建議 44–54，組 5 人隊。飛 Gadgetzan（加基森），喺度接 <b>Troll Temper（食人妖調和劑）</b>、<b>Divino-matic Rod（探水棒）</b>，同埋已做完 Tran'rek 先接得到嘅 <b>Scarab Shells（聖甲蟲的殼）</b>，再向西北騎去城門。入面次序：Theka the Martyr（殉教者塞卡）→ 側洞 Antu'sul（安圖蘇爾）→ Witch Doctor Zum'rah（巫醫祖穆拉恩）→ 金字塔樓梯事件 → 先同 Weegli Blastfuse 講完先打 Sergeant Bly（布萊中士）→ Chief Ukorz Sandscalp（烏克茲·沙頂）→ 水池 Hydromancer Velratha（水占師維蕾薩）。Theka 30% 血會免疫暗影，你嘅 DoT 同 Shadow Bolt 嗰陣冇效。Legacy 只計殺 Chief Ukorz Sandscalp，Gahz'rilla（加茲瑞拉）唔使打。</div>
+
+<section id="prep"><h2>1. 準備清單</h2>
+<p>剔咗會記喺你呢部機嘅瀏覽器，換機或者清資料就冇。</p>
+<ul class="checklist" data-key="zf-prep">
+<li><label><input type="checkbox"><span>組好 5 人隊：tank、healer，最好有人可以驅散同打斷<small>樓梯事件同 Zum'rah 會一次過嚟好多怪。Sandfury Shadowhunter（沙怒暗影獵手）嘅 Hex（妖術）可以搞到團滅（Wowhead）。</small></span></label></li>
+<li><label><input type="checkbox"><span>The Spider God（蜘蛛之神）鏈：確認已經做到 Master Gadrin 接 <b>The Spider God</b><small>Sen'jin Village，Durotar 約 <code>56.0, 74.6</code>。前面三步見第 2 節。</small></span></label></li>
+<li><label><input type="checkbox"><span>The Prophecy of Mosh'aru（摩沙魯的預言）：先做完 <b>Screecher Spirits（尖嘯者的靈魂）</b>，再喺 Yeh'kinya 接呢條<small>Steamwheedle Port（熱砂港），Tanaris 約 <code>67.0, 22.4</code>。</small></span></label></li>
+<li><label><input type="checkbox"><span>Gadgetzan 三條：Trenton Lighthammer 接 <b>Troll Temper</b>；Chief Engineer Bilgewhizzle 接 <b>Divino-matic Rod</b>；Tran'rek 接 <b>Scarab Shells</b><small>Trenton 約 <code>51.4, 28.6</code>，Bilgewhizzle 約 <code>52.4, 28.4</code>，Tran'rek 約 <code>51.6, 26.8</code>。Scarab Shells 要先做完 Booty Bay 嘅 Tran'rek，冇做就跳過。</small></span></label></li>
+<li><label><input type="checkbox"><span>可選：Tabetha 接 <b>Tiara of the Deep（深淵皇冠）</b><small>Dustwallow Marsh（塵泥沼澤）約 <code>46.0, 57.0</code>。前面嘅 Tabetha's Task（塔貝薩的任務）喺 Thunder Bluff（雷霆崖）嘅 Ursyn Ghull（奧松·格盧爾），約 <code>25.7, 14.2</code>。可以直接去 Tabetha，唔使一定做前一步。</small></span></label></li>
+<li><label><input type="checkbox"><span>Horde：Mazu'kon（瑪庫可）接 <b>Zum'rah's Head（祖穆拉恩的頭顱）</b><small>Skywatcher Plateau，Mulgore 約 <code>32.4, 20.6</code>。Forever 新加，42 級起。冇前置。</small></span></label></li>
+<li><label><input type="checkbox"><span>可選：Wizzle Brassbolts（維茲爾·銅栓）接 <b>Gahz'rilla（加茲瑞拉）</b>，同埋準備 Mallet of Zul'Farrak（祖爾法拉克之槌）<small>Shimmering Flats，Thousand Needles（千針石林）約 <code>78.0, 77.0</code>。冇槌就召喚唔到 Gahz'rilla。Legacy 唔使呢個 boss。</small></span></label></li>
+<li><label><input type="checkbox"><span>Soul Shard、Healthstone、Soulstone<small>我嘅建議：Soulstone 入場前放喺 healer 身上。樓梯事件留 Healthstone。</small></span></label></li>
+<li><label><input type="checkbox"><span>修好裝備、清袋位、帶食物同水<small>Troll Temper 要 20 個，Scarab Shells 要 5 個，會佔袋。</small></span></label></li>
+<li><label><input type="checkbox"><span>讀咗第 5 節「團滅點返入去」</span></label></li>
+</ul>
+<h3 class="sub">入場資料</h3>
+<div class="table-wrap"><table><thead><tr><th>項目</th><th>內容</th></tr></thead><tbody>
+<tr><td>等級</td><td>Group Finder：44–54（Wowhead、Icy Veins、wowfwiki、WarcraftMaps）。39 級起可以入場（wowfwiki 引 Forever Guide 同 client 門口訊息；WarcraftMaps 同樣寫 39）。Spyglass 寫最低 35，同 client 訊息唔同。</td></tr>
+<tr><td>入口</td><td>Tanaris 西北，Gadgetzan 西北面峽谷盡頭嘅城門，約 <code>38.7, 19.9</code>（wowfwiki 引 Forever Guide 嘅鬼魂入口點；WarcraftMaps、mmonster）。Spyglass 寫約 39, 20，差唔多。Forever Codex 地圖標記 37.4, 12.7 係地名標籤，唔係城門。</td></tr>
+<tr><td>Key</td><td>入場唔使 key。Mallet of Zul'Farrak 只係召喚 Gahz'rilla。</td></tr>
+<tr><td>坐騎</td><td>wowfwiki：大部分地方係露天，攻略話入面可以騎坐騎。</td></tr>
+<tr><td>Reset</td><td>2026-11-20 起每個副本每小時最多 reset 同入場 5 次（wowfwiki）。</td></tr>
+</tbody></table></div>
+<h3 class="sub">點去入口（Horde）</h3>
+<ol class="steps">
+<li><b>飛去 Gadgetzan</b><span>Horde flight master 約 <code>51.6, 25.5</code>（mmonster）。未開飛行點：由 Freewind Post 向東南經 Shimmering Flats 入 Tanaris，順路開 Gadgetzan 飛行點（mmonster）。</span></li>
+<li><b>喺 Gadgetzan 接任務</b><span>Troll Temper、Divino-matic Rod，同埋 Scarab Shells（如果 Tran'rek 已交）。</span></li>
+<li><b>向西再向北，騎過沙漠去城門</b><span><code>/way Tanaris 38.7 19.9</code>。城門喺峽谷盡頭（wowforever.be）。</span></li>
+</ol>
+</section>
+
+<section id="quests"><h2>2. 前置任務鏈＋副本任務（Horde）</h2>
+<div class="callout warning"><b class="lead">對過今日清單</b>地點同步驟同你今日收到嘅清單一致。只有幾處座標差 0.1，同埋 Tabetha's Task 嘅起始 NPC 有其他來源寫另一個法師訓練師。詳情見第 7 節。Alliance 嘅 Nekrum's Medallion（耐克魯姆的徽章）同 The Witch Doctor's Head 唔使理。</div>
+
+<h3 class="sub">A. The Spider God（蜘蛛之神）· Horde</h3>
+<div class="table-wrap"><table><thead><tr><th>步驟</th><th>喺邊接／要做乜</th></tr></thead><tbody>
+<tr><td><b>1. Venom Bottles（毒液瓶）</b></td><td>撳 Zun'watha（祖瓦沙）嘅 Venom Bottle，The Hinterlands（辛特蘭）<code>23.5, 58.8</code>（MetaBot）。交俾 Tarren Mill（塔倫米爾）嘅 Apothecary Lydon（藥劑師林度恩），<code>61.4, 19.1</code>。</td></tr>
+<tr><td><b>2. Undamaged Venom Sac（完好無損的毒囊）</b></td><td>Apothecary Lydon 接同交，<code>61.4, 19.1</code>。喺 Hinterlands 殺 Witherbark Broodguard（枯木巢穴守衛）攞 1 個 Undamaged Venom Sac。MetaBot 標 Shadra'lor 一帶約 <code>30.7, 69.7</code>，掉率約 15%，唔係每次都掉。</td></tr>
+<tr><td><b>3. Consult Master Gadrin</b><br><small>台服譯名未核實</small></td><td>同一個 Apothecary Lydon 接，<code>61.4, 19.1</code>。去 Sen'jin Village（森金村）同 Master Gadrin（加德林大師）講嘢就完成（Fextralife Forever、MetaBot）。</td></tr>
+<tr><td><b>4. The Spider God（蜘蛛之神）</b></td><td>Master Gadrin 接，Durotar 約 <code>56.0, 74.6</code>（Icy Veins；MetaBot 寫 55.9, 74.7）。入 Zul'Farrak，喺 Theka the Martyr 身邊讀 <b>Tablet of Theka（塞卡石板）</b>（Wowhead）。之後返 Sen'jin Village 交返 Master Gadrin。</td></tr>
+</tbody></table></div>
+<p class="src-line">由 Orgrimmar 最快去 Venom Bottle：出 Orgrimmar 大門搭去 Tirisfal 嘅 zeppelin，Undercity flight master 飛 Tarren Mill，向東南去 Durnholde Keep，經東北山口入 The Hinterlands，轉右沿南邊山腳去 Zun'watha。唔使經 Revantusk Village。</p>
+
+<h3 class="sub">B. The Prophecy of Mosh'aru（摩沙魯的預言）</h3>
+<div class="table-wrap"><table><thead><tr><th>步驟</th><th>喺邊接／要做乜</th></tr></thead><tbody>
+<tr><td><b>1. Screecher Spirits（尖嘯者的靈魂）</b></td><td>Yeh'kinya（葉基亞），Steamwheedle Port，Tanaris <code>67.0, 22.4</code>。佢會俾 Yeh'kinya's Bramble。去 Feralas 殺 vale screecher，用 bramble 收集 3 個 Screecher Spirit，返嚟交 Yeh'kinya（MetaBot）。</td></tr>
+<tr><td><b>2. The Prophecy of Mosh'aru（摩沙魯的預言）</b></td><td>同一個 Yeh'kinya。Theka the Martyr 掉 <b>First Mosh'aru Tablet（第一塊摩沙魯石板）</b>；Hydromancer Velratha 掉 <b>Second Mosh'aru Tablet（第二塊摩沙魯石板）</b>（Icy Veins、MetaBot）。交返 Yeh'kinya。之後仲有 Sunken Temple 嘅後續，今次唔使做。</td></tr>
+</tbody></table></div>
+
+<h3 class="sub">C. 其他 Horde 可以做嘅副本任務</h3>
+<div class="table-wrap"><table><thead><tr><th>任務</th><th>喺邊接／要做乜</th><th>獎勵</th></tr></thead><tbody>
+<tr><td><b>Tran'rek（特蘭雷克）</b> → <b>Scarab Shells（聖甲蟲的殼）</b><br><small>可選前置</small></td><td>Krazek（克拉茲克），Booty Bay（藏寶海灣），Stranglethorn Vale（荊棘谷）<code>26.9, 77.2</code>，叫你去搵 Tran'rek。Tran'rek 喺 Gadgetzan <code>51.6, 26.8</code>，交咗先接 Scarab Shells。要 <b>5 Uncracked Scarab Shell（完整的聖甲蟲殼）</b>，Theka 嗰個甲蟲場嘅 Scarab 會掉（Wowhead、Icy Veins）。</td><td>經驗同銀幣（Wowhead）。</td></tr>
+<tr><td><b>Tabetha's Task（塔貝薩的任務）</b> → <b>Tiara of the Deep（深淵皇冠）</b><br><small>可選前置</small></td><td>Ursyn Ghull（奧松·格盧爾），Thunder Bluff Spirit Rise <code>25.7, 14.2</code>，叫你去同 Tabetha 講嘢（MetaBot）。Tabetha（塔貝薩），Dustwallow Marsh <code>46.0, 57.0</code>。Hydromancer Velratha 掉 Tiara of the Deep。可以直接去 Tabetha 接，唔使一定做前一步（mmonster）。</td><td>Icy Veins：Gemshale Pauldrons、Dank Shoulderpads、Spellshifter Rod。Wowhead 只列 Spellshifter Rod 同 Gemshale Pauldrons。</td></tr>
+<tr><td><b>Zum'rah's Head（祖穆拉恩的頭顱）</b><br><small>Horde · Forever 新加 · 42 級起 · 冇前置</small></td><td>Mazu'kon（瑪庫可），Skywatcher Plateau，Mulgore <code>32.4, 20.6</code>（Icy Veins）。殺 Witch Doctor Zum'rah，交 Zum'rah's Head（Wowhead quest 96775）。</td><td>Wowhead：65s、經驗、Earthen Ring 同 Darkspear Trolls 聲望。</td></tr>
+<tr><td><b>Troll Temper（食人妖調和劑）</b></td><td>Trenton Lighthammer（特倫頓·輕錘），Gadgetzan <code>51.4, 28.6</code>。副本入面嘅 Sandfury troll 掉 <b>20 Troll Temper</b>（Wowhead、Icy Veins）。</td><td>經驗同銀幣（Wowhead）。</td></tr>
+<tr><td><b>Divino-matic Rod（探水棒）</b></td><td>Chief Engineer Bilgewhizzle（首席工程師沙克斯·比格維茲），Gadgetzan <code>52.4, 28.4</code>。樓梯事件之後，Sergeant Bly 會掉 Divino-matic Rod（Wowhead、Icy Veins）。</td><td>揀一：Masons Fraternity Ring、Engineer's Guild Headpiece（Wowhead）。Icy Veins 同 mmonster 仲列 Magister Cowl。</td></tr>
+<tr><td><b>Gahz'rilla（加茲瑞拉）</b></td><td>Wizzle Brassbolts，Shimmering Flats，Thousand Needles <code>78.0, 77.0</code>。要有 Mallet of Zul'Farrak 先召喚到。Gahz'rilla 掉 Gahz'rilla's Electrified Scale（加茲瑞拉的鱗片）。</td><td><b>Carrot on a Stick（棍子上的胡蘿蔔）</b>，加坐騎速度（Wowhead）。</td></tr>
+</tbody></table></div>
+
+<h3 class="sub">D. Mallet of Zul'Farrak（祖爾法拉克之槌）</h3>
+<ol class="steps">
+<li><b>Altar of Zul 殺 Qiaga the Keeper（守護者奇爾加）</b><span>The Hinterlands 約 <code>48.6, 68.2</code>，掉 Sacred Mallet（神聖之槌）。Qiaga 同附近 troll 係精英，Wowhead 話要組隊。</span></li>
+<li><b>上 Jintha'Alor 山頂</b><span>喺 Vile Priestess Hexx 旁邊嘅祭壇用 Sacred Mallet，變成 Mallet of Zul'Farrak。Hexx 約 <code>59.6, 78.0</code>（Icy Veins）。Wowhead 話上山要一隊 46 級以上，因為成座神廟都係精英。</span></li>
+<li><b>入 Zul'Farrak，喺水池水道前面敲鑼</b><span>一隊得一個人有槌就得（Wowhead）。先清走水池周圍嘅怪。</span></li>
+</ol>
+</section>
+
+<section id="map"><h2>3. 副本地圖同路線</h2>
+<p class="src-line">底圖係 Icy Veins 嘅 Forever Zul'Farrak 地圖，紫色點同英文名係原圖標嘅 boss。金色箭咀、藍色虛線同號碼係我按街道畫上去嘅路線。</p>
+<figure class="gn-floor"><div class="gn-img"><img loading="lazy" src="img/zulfarrak-map.webp" width="1200" height="1530" alt="Zul'Farrak 地圖：入口喺南面，路線向北經 Zerillis 去 Theka the Martyr，東面側洞係 Antu'sul，再向西北去 Witch Doctor Zum'rah、金字塔同 Sergeant Bly，落樓梯去 Chief Ukorz Sandscalp，最後向西去水池"></div><figcaption>1 入口 → 2 Theka the Martyr（殉教者塞卡）→ 3 Antu'sul（安圖蘇爾，側洞，打完返 Theka）→ 4 Witch Doctor Zum'rah（巫醫祖穆拉恩）→ 5 金字塔樓梯，Nekrum Gutchewer（耐克魯姆）同 Shadowpriest Sezz'ziz（暗影祭司塞瑟斯）→ 6 Sergeant Bly（布萊中士）→ 7 Chief Ukorz Sandscalp（烏克茲·沙頂）同 Ruuzlu（盧茲魯）→ 8 水池，Hydromancer Velratha（水占師維蕾薩）同 Gahz'rilla（加茲瑞拉）。Zerillis（澤雷利斯）、Dustwraith、Sandarr Dunereaver 係稀有，可選。原圖：Icy Veins Forever。</figcaption></figure>
+<h3 class="sub">路線（跟 boss 次序）</h3>
+<ol class="gn-flow">
+<li><b>入口 → 北面街道</b>：南門入，沿峽谷向北，轉入城。路邊嘅怪拉返去門口打，唔好引多（mmonster 路線描述；佢標明路線係 Classic 佈局）。</li>
+<li><b>Theka the Martyr（殉教者塞卡）</b>：東面甲蟲場。Scarabs 掉 Uncracked Scarab Shell。Tablet of Theka 喺佢身邊。Theka 掉 First Mosh'aru Tablet。</li>
+<li><b>Antu'sul（安圖蘇爾）</b>：Theka 間房右邊裂開嘅牆後面，側洞盡頭。可選，但順路。打完返 Theka。</li>
+<li><b>Witch Doctor Zum'rah（巫醫祖穆拉恩）</b>：北面墓地。Zum'rah's Head 喺佢身上。</li>
+<li><b>金字塔樓梯事件</b>：西北面金字塔頂，殺 Sandfury Executioner 攞 Executioner's Key，開籠放出 Sergeant Bly 一行。守住樓梯頂。最後一波係 Nekrum Gutchewer 同 Shadowpriest Sezz'ziz。</li>
+<li><b>Sergeant Bly（布萊中士）</b>：事件完，<b>先同 Weegli Blastfuse 講完</b>，佢會去炸開去 Chief Ukorz 嘅門。之後先同 Bly 講嘢，佢一行會變敵人。Bly 掉 Divino-matic Rod。</li>
+<li><b>Chief Ukorz Sandscalp（烏克茲·沙頂）</b>：炸開嘅門後面，同 Ruuzlu 一齊。Legacy 計呢個。</li>
+<li><b>水池：Hydromancer Velratha（水占師維蕾薩）</b>：西面。佢掉 Second Mosh'aru Tablet 同 Tiara of the Deep。有槌就敲鑼叫 Gahz'rilla。水池可以喺金字塔之前或者之後打，城係一個圈（mmonster）。</li>
+</ol>
+<p class="src-line">wowfwiki 嘅常用次序係 Theka、Antu'sul、Zum'rah、樓梯事件、Sergeant Bly、Chief Ukorz，然後先去水池。Icy Veins 地圖將 Velratha 同 Gahz'rilla 標喺同一個水池。</p>
+</section>
+
+<section id="bosses"><h2>4. Boss 同打法</h2>
+<div class="table-wrap"><table><thead><tr><th>Boss</th><th>點打（Forever 來源）</th><th>Warlock 提示</th></tr></thead><tbody>
+<tr><td><b>Theka the Martyr</b><br><small>殉教者塞卡 · Lv 46</small></td><td>Fevered Plague（熱疫），有人可以驅散就驅散。30% 血會 Theka Transform（塞卡變形），30 秒內免疫物理同暗影，並會引附近 Scarab（Wowhead、Icy Veins、wowfwiki）。先清或者避開周圍 Scarab，唔好用範圍技亂拉（Icy Veins）。</td><td>變身期間你嘅暗影 DoT 同 Shadow Bolt 冇效。等佢變返，或者轉用非暗影傷害。我嘅建議：變身前唔好將 DoT 當主要傷害。</td></tr>
+<tr><td><b>Antu'sul</b><br><small>安圖蘇爾 · Lv 48 · 側洞</small></td><td>開場有 Sul'lithuz Broodling（小蘇利薩斯），75% 同 25% 血再嚟 add（wowfwiki）。會放 Earthgrab Totem（陷地圖騰）同 Healing Ward（治療結界），20% 血用 Healing Wave of Antu'sul（安圖蘇爾的治療波）。即刻拆圖騰同結界，打斷治療（Wowhead、wowfwiki）。拉出洞口打會易啲（wowfwiki）。</td><td>我嘅建議：add 出嚟就轉去清 add。圖騰要拆。</td></tr>
+<tr><td><b>Witch Doctor Zum'rah</b><br><small>巫醫祖穆拉恩 · Lv 46</small></td><td>你行近之前佢唔會主動打你。Ward of Zum'rah（祖穆拉恩結界）會不斷出骷髏，墳墓會爬出 zombie。佢會 Shadow Bolt、Shadow Bolt Volley（暗影箭雨）同 Healing Wave。先拆結界，打斷，清 zombie（Wowhead、wowfwiki）。Icy Veins 建議開打前先清晒啲墳。</td><td>我嘅建議：結界一出就打結界。打斷 Shadow Bolt Volley。</td></tr>
+<tr><td><b>樓梯事件：Nekrum Gutchewer 同 Shadowpriest Sezz'ziz</b><br><small>耐克魯姆 · Lv 46 · 暗影祭司塞瑟斯 · Lv 47</small></td><td>放出 Bly 一行之後，一波波 troll 衝上樓梯。最後 Nekrum 同 Sezz'ziz 一齊嚟。先殺 Nekrum。打斷 Sezz'ziz 嘅治療。Sezz'ziz 有 Psychic Scream（心靈尖嘯），healer 企遠啲（Wowhead、Icy Veins、wowfwiki）。</td><td>我嘅建議：範圍清樓梯上嘅小怪。Fear 小心將怪推去其他方向。</td></tr>
+<tr><td><b>Sergeant Bly</b><br><small>布萊中士 · Lv 45 · 同 Murta Grimgut、Oro Eyegouge、Raven</small></td><td>先同 Weegli Blastfuse 講完，佢先會去炸門。如果 Weegli 仲喺度就開打，要連佢一齊殺，去 Chief Ukorz 嘅路就開唔到（wowfwiki、Icy Veins）。先殺治療嘅 Murta Grimgut，再殺 Oro Eyegouge，Raven 可以控，Bly 最後（Icy Veins）。</td><td>Bly 掉 Divino-matic Rod，記得執。</td></tr>
+<tr><td><b>Chief Ukorz Sandscalp 同 Ruuzlu</b><br><small>烏克茲·沙頂 · Lv 48 · 盧茲魯 · Lv 46</small></td><td>兩個都會順劈。面向牆，背向隊伍。先殺 Ruuzlu（Wowhead、wowfwiki）。wowfwiki：60% 血會激怒，30% 血叫 Sandfury Slaves。</td><td>企喺佢哋後面或者側面，唔好企正面。</td></tr>
+<tr><td><b>Hydromancer Velratha</b><br><small>水占師維蕾薩 · Lv 46</small></td><td>喺水池周圍巡邏，附近好多精英。一定要單獨拉佢，唔係好易團滅（Wowhead）。打斷 Healing Wave，拆 Ward of Zum'rah（Icy Veins、wowfwiki）。</td><td>我嘅建議：等佢行離其他怪先拉。</td></tr>
+<tr><td><b>Gahz'rilla</b><br><small>加茲瑞拉 · Lv 46 · 要槌先召喚</small></td><td>先清召喚位置周圍。Gahz'rilla Slam（加茲瑞拉猛擊）會將附近嘅人拋起。tank 背貼牆，其他人企埋 tank 身邊，減少被拋起（Wowhead）。或者喺水池邊打，跌落水減少跌傷（Icy Veins、wowfwiki）。Freeze Solid（冰霜凝固）可以驅散（Icy Veins）。</td><td>Legacy 唔使打。想要 Carrot on a Stick 先打。</td></tr>
+</tbody></table></div>
+<h3 class="sub">值得留意嘅小怪同稀有</h3>
+<ul class="plain">
+<li><b>Sandfury Shadowhunter（沙怒暗影獵手）</b>：Hex（妖術）會令附近嘅怪唔再打被妖術嘅人。如果中招嘅係 tank，其他怪會轉打其他人。Priest 要即刻驅散；有 Mage 可以先變羊 Shadowhunter（Wowhead）。</li>
+<li><b>Zerillis（澤雷利斯）</b>：Lv 45 稀有，喺去 Theka 之前嘅路口巡邏。用 Net 定住 tank，然後走遠射。拉佢入近戰，必要時用轉角卡視線（Wowhead、Icy Veins）。</li>
+<li><b>Dustwraith</b>（台服譯名未核實）：稀有，Icy Veins 話佢喺 Zum'rah 同金字塔之間巡邏，有 Virulent Poison。</li>
+<li><b>Sandarr Dunereaver</b>（台服譯名未核實）：稀有，水池南面。施法者要小心佢嘅 Pummel（Icy Veins）。</li>
+</ul>
+<h3 class="sub">Warlock 值得留意嘅掉落</h3>
+<div class="table-wrap"><table><thead><tr><th>物品</th><th>邊度掉</th><th>備註</th></tr></thead><tbody>
+<tr><td><b>Peacekeeper Wand</b></td><td>Ruuzlu（盧茲魯）</td><td>Icy Veins 列做法術傷害魔杖。首頁裝備段都提過 43 級可以留意呢把 wand。</td></tr>
+<tr><td><b>Zum'rah's Vexing Cane</b></td><td>Witch Doctor Zum'rah（巫醫祖穆拉恩）</td><td>Icy Veins 列做 spellpower 法杖。mmonster 話 Forever 將佢改成施法者法杖。</td></tr>
+<tr><td><b>Bad Mojo Mask</b></td><td>Shadowpriest Sezz'ziz（暗影祭司塞瑟斯）</td><td>布頭。mmonster 話 Forever 加咗暗影傷害。</td></tr>
+<tr><td><b>Farraki Kris</b></td><td>Sergeant Bly（布萊中士）</td><td>Icy Veins 列做 spellpower 匕首。</td></tr>
+<tr><td><b>The Desert Rose</b></td><td>Sergeant Bly（布萊中士）</td><td>Icy Veins 列做加坐騎速度嘅飾品。</td></tr>
+<tr><td><b>Theka's Last Breath</b></td><td>Theka the Martyr（殉教者塞卡）</td><td>Icy Veins 列做回魔飾品。</td></tr>
+</tbody></table></div>
+<p class="src-line">掉落名單來源之間唔一致。mmonster 話 Forever 資料入面，Jumanza Grips、Spellshock Leggings、Flaming Incinerator 等舊物品已經冇咗，但 Icy Veins 同 Wowhead 仍然列出部分。以遊戲內 loot 為準。冇公佈可以當保證嘅掉率。</p>
+</section>
+
+<section id="wipe"><h2>5. 團滅點返入去（wipe recovery）</h2>
+<div class="callout info"><b class="lead">一句話</b>全隊死晒：<b>Release Spirit</b>（唔好解散隊）→ 用鬼魂由 Spirit Healer 跑返入口 → 入副本就取回屍體。Wowhead：由 Spirit Healer 跑返副本，入 instance 嗰陣先取回屍體。mmonster：Tanaris 唯一嘅 Spirit Healer 喺 Gadgetzan，約 <b>54.0, 28.6</b>，跑返城門大約 1,000 碼。</div>
+<div class="callout warning"><b class="lead">注意</b>喺副本入面死，會唔會一定喺 54.0, 28.6 出現，<b>未有 Forever 報告</b>（mmonster）。死咗先開地圖，睇鬼魂喺邊，再跑去城門。Forever Codex 列嘅 Spirit Healer 座標標明係 Classic 位置，所以冇用。</div>
+<h3 class="sub">路線圖</h3>
+<div class="gn-legend" style="display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.9rem;color:var(--muted);margin:.4rem 0 .8rem">
+  <span><b style="color:#e0503f">S</b>＝Spirit Healer，Gadgetzan（約 54.0, 28.6）</span>
+  <span><b style="color:#6fbf73">E</b>＝Zul'Farrak 城門（38.7, 19.9）</span>
+  <span><b style="color:#f0b323">金線＋箭咀</b>＝由 Spirit Healer 向西北穿過沙漠去城門</span>
+</div>
+<figure class="gn-floor"><div class="gn-img"><img loading="lazy" src="img/zulfarrak-wipe-route.webp" width="973" height="756" alt="Tanaris 地圖北部：由 Gadgetzan 嘅 Spirit Healer 約 54.0, 28.6 向西北穿過沙漠，去 Zul'Farrak 城門 38.7, 19.9"></div><figcaption>Tanaris（塔納利斯）遊戲內區域地圖（Forever Codex），北部放大。邊緣數字係地圖座標。S 同 E 按上面座標放。金線係我按沙漠地形畫嘅大概走法，唔係精確 pathing。副本入面死之後鬼魂實際喺邊個 Spirit Healer 出現，未有 Forever 報告；如果唔係 S，就由你見到嘅位置跑去城門。</figcaption></figure>
+<h3 class="sub">點行</h3>
+<ol class="steps">
+<li><b>Release Spirit，唔好解散隊</b><span>全隊一齊 release。</span></li>
+<li><b>開地圖，確認鬼魂喺邊</b><span>如果喺 S（約 54.0, 28.6），跟金線向西北穿過沙漠。</span></li>
+<li><b>去城門</b><span>設 <code>/way Tanaris 38.7 19.9</code>。城門喺峽谷盡頭。</span></li>
+<li><b>行入副本入口</b><span>Wowhead：入 instance 嗰陣取回屍體。</span></li>
+</ol>
+<pre><code>/way Tanaris 54.0 28.6   -- Spirit Healer，Gadgetzan（mmonster；入面死會唔會喺呢度出現未有報告）
+/way Tanaris 38.7 19.9   -- Zul'Farrak 城門</code></pre>
+<h3 class="sub">開波前同隊友講好</h3>
+<ul class="plain">
+<li><b>邊個帶路</b>：城入面係一個圈，揀識路嘅人帶。</li>
+<li><b>未死晒</b>：有人活住就叫佢救。Priest、Shaman 好早有復活；Paladin 要做任務；Druid 只有戰鬥中復活（Wowhead）。你事前喺 healer 身上放 <b>Soulstone</b>。</li>
+<li><b>Weegli</b>：提前提醒，樓梯事件之後先同 Weegli Blastfuse 講完，先好同 Sergeant Bly 講嘢。</li>
+</ul>
+<p class="src-line">來源：<a href="https://www.wowhead.com/forever/guide/zulfarrak-dungeon-overview-location-rewards" target="_blank" rel="noopener noreferrer">Wowhead Forever：Death and Wipe Recovery</a> · <a href="https://mmonster.co/wow-forever/guides/dungeons/zulfarrak" target="_blank" rel="noopener noreferrer">mmonster：After a wipe</a> · <a href="https://forever-codex.com/map/tanaris/" target="_blank" rel="noopener noreferrer">Forever Codex：Tanaris 地圖</a></p>
+</section>
+
+<section id="after"><h2>6. 打完之後提醒</h2>
+<ul class="checklist" data-key="zf-after">
+<li><label><input type="checkbox"><span>Legacy Master：Zul'Farrak 計殺 Chief Ukorz Sandscalp（烏克茲·沙頂）<small>打完先去 <a href="legacy-plan.html">Legacy 副本計劃</a> 自己剔。呢頁唔會幫你剔。</small></span></label></li>
+<li><label><input type="checkbox"><span>讀咗 Tablet of Theka 先算 The Spider God 完成<small>之後返 Sen'jin Village 交 Master Gadrin，約 <code>56.0, 74.6</code>。</small></span></label></li>
+<li><label><input type="checkbox"><span>The Prophecy of Mosh'aru：兩塊石板齊咗先交<small>返 Steamwheedle Port 交 Yeh'kinya，<code>67.0, 22.4</code>。First 喺 Theka，Second 喺 Velratha。</small></span></label></li>
+<li><label><input type="checkbox"><span>Gadgetzan 交：Troll Temper 交 Trenton Lighthammer；Divino-matic Rod 交 Chief Engineer Bilgewhizzle；Scarab Shells 交 Tran'rek</span></label></li>
+<li><label><input type="checkbox"><span>Zum'rah's Head 交返 Mulgore 嘅 Mazu'kon，約 <code>32.4, 20.6</code></span></label></li>
+<li><label><input type="checkbox"><span>Tiara of the Deep 交返 Dustwallow Marsh 嘅 Tabetha；Gahz'rilla 交返 Shimmering Flats 嘅 Wizzle Brassbolts<small>兩條都係可選。Gahz'rilla 獎勵係 Carrot on a Stick。</small></span></label></li>
+<li><label><input type="checkbox"><span>比較 Peacekeeper Wand、Zum'rah's Vexing Cane、Bad Mojo Mask 同你現有裝備<small>睇 tooltip 再決定。</small></span></label></li>
+</ul></section>
+
+<section id="gaps"><h2>7. 資料缺口／未核實</h2>
+<ul class="plain">
+<li><b>同今日清單對過</b>：各條鏈嘅步驟、NPC 同任務物品都對得上 Forever 來源。座標只有小數差：Master Gadrin 清單寫 56.0, 74.6，MetaBot 寫 55.9, 74.7，mmonster 寫 55.8, 74.4。Tabetha 清單寫 46.0, 57.0，MetaBot 寫 46.1, 57.1。Mazu'kon 清單寫 32.4, 20.6，Wowhead 留言寫 32.5, 20.6。</li>
+<li><b>Tabetha's Task 邊個俾</b>：清單同 MetaBot 寫 Thunder Bluff 嘅 Ursyn Ghull，25.7, 14.2。mmonster 寫 Horde 可以由 Orgrimmar 嘅 Deino 接，約 37.8, 86.6，亦都話可以直接去 Tabetha。wowfwiki 寫 Undercity 嘅 Anastasia Hartwell。三個講法唔同，如果你已經喺 Ursyn Ghull 接到，就跟呢個。</li>
+<li><b>副本入面死之後嘅 Spirit Healer</b>：mmonster 話 Tanaris 唯一嘅 Spirit Healer 喺 Gadgetzan 約 54.0, 28.6，但入面團滅會唔會喺呢度出現，未有 Forever 報告。</li>
+<li><b>入口座標</b>：38.7, 19.9（Forever Guide、WarcraftMaps、mmonster）同約 39, 20（Spyglass）係同一個城門附近。</li>
+<li><b>入場最低等級</b>：client 門口訊息寫 39（wowfwiki、WarcraftMaps）。Spyglass 寫 35。</li>
+<li><b>Group Finder 等級</b>：多數來源寫 44–54。mmonster 11 月 14 日寫 Group Finder 列 42，同其他來源唔同。</li>
+<li><b>打法來源</b>：mmonster 同 WarcraftMaps 寫明佢哋嘅 ZF 打法跟 Classic，wowforever.be 亦都話跟 Classic。呢頁打法跟 Wowhead、Icy Veins 同 wowfwiki 嘅 Forever 頁。wowforever.be 只用嚟對入口位置同樓梯事件要先同 Weegli 講嘢。</li>
+<li><b>Divino-matic Rod 獎勵</b>：Wowhead 列兩樣。Icy Veins 同 mmonster 多列 Magister Cowl。</li>
+<li><b>台服譯名</b>：副本 祖爾法拉克；Boss 殉教者塞卡、安圖蘇爾、巫醫祖穆拉恩、耐克魯姆、暗影祭司塞瑟斯、布萊中士、烏克茲·沙頂、盧茲魯、水占師維蕾薩、加茲瑞拉、澤雷利斯（Wowhead Forever TW）。任務：毒液瓶、完好無損的毒囊、蜘蛛之神、尖嘯者的靈魂、摩沙魯的預言、特蘭雷克、聖甲蟲的殼、塔貝薩的任務、深淵皇冠、祖穆拉恩的頭顱、食人妖調和劑、探水棒、加茲瑞拉（Wowhead Forever TW、MetaBot 繁中）。Consult Master Gadrin、Dustwraith、Sandarr Dunereaver、Weegli Blastfuse 嘅台服譯名未核實，所以只寫英文。</li>
+<li>Warlock 提示入面寫「我嘅建議」嗰啲係我按一般 WoW 經驗寫，唔係 Forever 來源。</li>
+</ul></section>
+
+<p class="src-line">來源（只用 Forever 專用來源）：<a href="https://www.wowhead.com/forever/guide/zulfarrak-dungeon-overview-location-rewards" target="_blank" rel="noopener noreferrer">Wowhead Forever：Zul'Farrak 攻略</a> · <a href="https://www.wowhead.com/forever/tw/guide/zulfarrak-dungeon-overview-location-rewards" target="_blank" rel="noopener noreferrer">Wowhead Forever TW（中文名）</a> · <a href="https://www.icy-veins.com/wow-forever/zulfarrak-guide" target="_blank" rel="noopener noreferrer">Icy Veins：Zul'Farrak（地圖）</a> · <a href="https://www.icy-veins.com/wow-forever/zul-farrak-quests" target="_blank" rel="noopener noreferrer">Icy Veins：Zul'Farrak 任務</a> · <a href="https://wowfwiki.com/wiki/Zul%27Farrak" target="_blank" rel="noopener noreferrer">wowfwiki：Zul'Farrak</a> · <a href="https://mmonster.co/wow-forever/guides/dungeons/zulfarrak" target="_blank" rel="noopener noreferrer">mmonster：Zul'Farrak</a> · <a href="https://warcraftmaps.com/guides/zulfarrak-guide" target="_blank" rel="noopener noreferrer">WarcraftMaps：Zul'Farrak</a> · <a href="https://forever-codex.com/map/tanaris/" target="_blank" rel="noopener noreferrer">Forever Codex：Tanaris</a> · <a href="https://metabot.gg/zh_TW/wow-forever/quests/venom-bottles-2933" target="_blank" rel="noopener noreferrer">MetaBot：Venom Bottles</a> · <a href="https://metabot.gg/en/wow-forever/quests/tabethas-task-2861" target="_blank" rel="noopener noreferrer">MetaBot：Tabetha's Task</a> · <a href="https://www.wowhead.com/forever/quest=96775/zumrahs-head" target="_blank" rel="noopener noreferrer">Wowhead：Zum'rah's Head</a> · <a href="https://wowforever.wiki.fextralife.com/Consult_Master_Gadrin" target="_blank" rel="noopener noreferrer">Fextralife：Consult Master Gadrin</a></p>
+  </main>
+  <footer class="site">
+    資料整理於 2026-12-27，只用 Forever 專用來源。遊戲資料以遊戲內為準。
+  </footer>
+  <a class="top" href="#" aria-label="回到頂部">↑ 頂部</a>
+  <script src="dungeon.js"></script>
+</body>
+</html>
